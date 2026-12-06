@@ -1,17 +1,11 @@
-# Checks every push and pull request for validity, integrity and bugs in the datafiles.
-# Based on the BSData template; see https://github.com/BSData/check-datafiles
+# Checks every push and pull request: schema validity, id/reference integrity and sample build costs.
+# (The BSData template's check-datafiles action is no longer available on GitHub.)
 name: CI
 on: [ push, pull_request ]
 jobs:
-  build:
+  validate:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
-
-    - uses: BSData/check-datafiles@v1
-      id: check
-
-    - uses: actions/upload-artifact@v4
-      with:
-        name: artifact
-        path: ${{ steps.check.outputs.staging-path }}
+    - run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+    - run: tools/validate.sh

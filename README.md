@@ -40,11 +40,14 @@ Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the re
   of copying Warlord's text, because the PDFs are licensed for personal use only. Run `./build.sh` without
   `--public` to put the full text in a private copy for your own use.
 
-## Releases
+## Checks and releases
 
-New Recruit and BattleScribe download the data from **GitHub releases**, not from the branch. Publishing a release
-(e.g. `v0.1.0`) runs `.github/workflows/publish-catpkg.yml`, which adds the packaged files and index to that release.
-Every push is also checked by `.github/workflows/ci.yml` ([BSData/check-datafiles](https://github.com/BSData/check-datafiles)).
+Every push and pull request runs `.github/workflows/ci.yml`, which calls `tools/validate.sh`: BattleScribe 2.03 schema
+validation, unique ids and resolvable references, and the sample build costs.
+
+The BSData template's GitHub Actions (`check-datafiles`, `publish-catpkg`) are no longer available: the BSData
+organisation on GitHub has no public repositories as of November 2026. How New Recruit now picks up community data
+is being confirmed with the New Recruit community, so the repo has no release packaging yet.
 
 ## Rebuilding
 
@@ -56,12 +59,11 @@ Needs `pdftotext` (poppler) and Python 3. Put the army list PDFs and the Quick R
 
 Pipeline: `pdftotext -layout` → `tools/parse_lists.py` (PDF text → `source/units.json`) →
 `tools/parse_weapons.py` (Quick Reference → `source/weapons.json`) → `tools/generate.py` (JSON → `.gst`/`.cat`,
-weapon names matched by `tools/weapons.py`) → `tools/check_refs.py` (IDs unique, references resolve) →
-`tools/simulate.py` (prices sample builds from the XML and compares them with hand-totalled PDF costs).
+weapon names matched by `tools/weapons.py`) → `tools/validate.sh` (schema, then `tools/check_refs.py` for unique IDs and resolvable references, then
+`tools/simulate.py`, which prices sample builds from the XML and compares them with hand-totalled PDF costs).
 IDs come from a hash of each unit's and option's name, so they don't change between rebuilds; existing
 rosters keep working when the points change.
 
-The files also validate against the BattleScribe 2.03 XSD (`Catalogue.xsd` from WarHub/wham).
 
 ### Fixes applied to the source
 

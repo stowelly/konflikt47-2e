@@ -13,5 +13,4 @@ for qr in source/Konflikt47_Quick_Reference_*.pdf; do
   python3 -I tools/parse_weapons.py "${qr%.pdf}.txt" source/weapons.json > /dev/null
 done
 python3 -I tools/generate.py source/units.json . "$@"
-python3 -I tools/check_refs.py .
-python3 -I tools/simulate.py
+tools/validate.sh
