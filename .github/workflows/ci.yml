@@ -1,0 +1,17 @@
+# Checks every push and pull request for validity, integrity and bugs in the datafiles.
+# Based on the BSData template; see https://github.com/BSData/check-datafiles
+name: CI
+on: [ push, pull_request ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: BSData/check-datafiles@v1
+      id: check
+
+    - uses: actions/upload-artifact@v4
+      with:
+        name: artifact
+        path: ${{ steps.check.outputs.staging-path }}

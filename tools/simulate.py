@@ -42,7 +42,7 @@ def price(cat, unit, picks):
     return total
 
 if __name__ == '__main__':
-    D = 'data'
+    D = '.'
     tests = [
         ('United_States', 'Rifle Squad', {'Veteran': 1, 'Additional Soldiers (No Mixed Quality)': 4,
           'Replace Rifle with SMG': 2, 'Anti-tank Grenades (whole unit)': 1}, 78 + 4*13 + 2*4 + 2*10),

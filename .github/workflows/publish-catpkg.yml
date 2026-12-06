@@ -1,0 +1,14 @@
+# Adds the packaged data (.bsr and index files) that BattleScribe and New Recruit download to every release.
+# Based on the BSData template; see https://github.com/BSData/publish-catpkg
+name: Publish catpkg
+on:
+  release:
+    types: [ published, edited ]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: BSData/publish-catpkg@v1

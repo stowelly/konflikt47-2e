@@ -13,7 +13,7 @@ free army lists published in **November 2026**:
 
 Weapon profiles come from Warlord's free **Konflikt '47 Quick Reference** (7 October 2025, v2).
 
-Game system: `data/Konflikt_47_2e.gst`. Built from scratch, not from the first-edition BSData files.
+Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the repo, following the BSData template. Built from scratch, not from the first-edition BSData files.
 
 ## What's in it
 
@@ -39,6 +39,12 @@ Game system: `data/Konflikt_47_2e.gst`. Built from scratch, not from the first-e
 - **Rules text.** The published data (`./build.sh --public`) names each rule and points to the army list instead
   of copying Warlord's text, because the PDFs are licensed for personal use only. Run `./build.sh` without
   `--public` to put the full text in a private copy for your own use.
+
+## Releases
+
+New Recruit and BattleScribe download the data from **GitHub releases**, not from the branch. Publishing a release
+(e.g. `v0.1.0`) runs `.github/workflows/publish-catpkg.yml`, which adds the packaged files and index to that release.
+Every push is also checked by `.github/workflows/ci.yml` ([BSData/check-datafiles](https://github.com/BSData/check-datafiles)).
 
 ## Rebuilding
 

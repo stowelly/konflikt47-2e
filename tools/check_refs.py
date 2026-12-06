@@ -1,7 +1,7 @@
 """Check that ids are unique and every targetId/childId/typeId/scope reference resolves."""
 import glob, sys, xml.etree.ElementTree as ET
 from collections import Counter
-d = sys.argv[1] if len(sys.argv) > 1 else 'data'
+d = sys.argv[1] if len(sys.argv) > 1 else '.'
 gst = ET.parse(glob.glob(f'{d}/*.gst')[0]).getroot()
 gst_ids = {e.get('id') for e in gst.iter() if e.get('id')}
 ok = True
