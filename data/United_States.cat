@@ -231,19 +231,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="8ea9-26f9-1abe-b7f6" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2dd3-1568-f06d-20cd" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="52f3-3813-c224-62ab" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="9aee-fa38-56aa-d63f" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -283,6 +270,23 @@
             <selectionEntry id="2f75-0ed7-33a8-1903" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="78"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="0f5c-5d76-86ed-8794" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c4c-41c3-5f24-d2b8" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="91c7-5f42-362c-46e4" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="e942-0b08-aef0-1f6b" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -332,19 +336,6 @@
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="fc3b-a1b9-a2a2-624a" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d89e-a44f-f2b1-654e" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="1cde-1f38-ceb7-fdb9" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="dd64-9728-c988-ee20" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -415,6 +406,23 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <selectionEntryGroup id="25ef-7cda-7dab-597a" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9a96-283e-d24b-c56f" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="d2ac-a8be-74c9-fc79" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="1342-fde9-908f-2c4d" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
@@ -472,19 +480,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="27"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="6e87-27a8-2182-c806" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="948c-5818-7f24-6597" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="3059-3079-a6ff-ab9d" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="f95a-3f6b-a122-0386" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -534,6 +529,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="e316-09eb-4f6c-21f7" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8823-6324-db8f-6101" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="5e4d-6764-a696-4d4a" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="4fae-dc68-7d50-63f4" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="92"/>
       </costs>
@@ -612,19 +626,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="d8ba-a693-5c64-5c5e" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c217-1a6a-dbe8-d383" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="91cd-b5f1-569b-2848" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="8c19-aa79-2019-f967" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -664,6 +665,23 @@
             <selectionEntry id="72af-98b6-1a2c-7b42" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="39"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="aec6-0a08-d3f7-c9d9" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b560-d328-471e-bb72" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="cdd8-4092-fc56-5c0c" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="e434-90a7-e5bf-2cf2" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -713,19 +731,6 @@
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="7900-c623-cf06-406b" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="21a7-bcfe-56ca-2116" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="80d6-91a9-1bcb-2d01" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="f3dd-5aeb-431f-c092" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -796,6 +801,23 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <selectionEntryGroup id="62b6-f1c8-4c5a-c677" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d837-0f66-9fc8-d6c6" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="b66d-84d1-58d9-c478" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="2548-0e84-4f6e-fda2" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
@@ -853,19 +875,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="27"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="704d-dc20-9027-30fd" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="76f7-9788-689a-2335" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="08bf-7b07-a384-5a16" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="437a-833a-5f09-8eb3" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -915,6 +924,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="cbc2-9301-3750-b3ed" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="afed-7a7a-4c8e-63fb" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="4b16-3553-e630-756b" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="82c0-7958-a5a0-db9d" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="52"/>
       </costs>

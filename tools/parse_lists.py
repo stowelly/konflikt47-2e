@@ -8,6 +8,7 @@ import re
 import sys
 
 QUALITIES = ('Inexperienced', 'Regular', 'Veteran')
+HERO_STATS = ('Guts', 'Luck', 'Rift Mastery')
 FOOTER = re.compile(r'Permission to download|^\s*(January|February|March|April|May|June|July|August|'
                     r'September|October|November|December) \d{4}\s+\d+\s*$')
 SEG = re.compile(r'\S(?:.*?\S)?(?=\s{3,}|\s*$)')
@@ -79,7 +80,9 @@ def group_bullets(lines):
         if i in owner:
             items[owner[i]].append(l)
             continue
-        if i not in bullets and l.strip().startswith('Inexperienced') and nxt_b is not None:
+        if i not in bullets and nxt_b is not None and (l.strip().startswith('Inexperienced') or (
+                l.rstrip().endswith(',') and nxt_b == i + 1
+                and rows[nxt_b].split('•', 1)[1].strip()[:1].islower())):
             items[nxt_b].append(l)
             continue
         prev = max([b for b in bullets if b <= i], default=None)
@@ -88,7 +91,7 @@ def group_bullets(lines):
 
 
 def parse_item(item_lines, limit_col=None):
-    text, cost, qcost, limit, alt = [], None, {}, None, None
+    text, cost, qcost, limit, alt, choices = [], None, {}, None, None, {}
     for l in item_lines:
         for c, s in segments(l.replace('•', ' ')):
             m, q = NUM.match(s), QNUM.match(s)
@@ -100,11 +103,12 @@ def parse_item(item_lines, limit_col=None):
                 cost = int(s.split()[0].replace('–', '-'))
             elif q:
                 qcost[q.group(1)] = int(q.group(2).replace('–', '-'))
-            elif s in QUALITIES:
-                text.append('@' + s)  # quality label whose number follows on the same line
+            elif s in QUALITIES or s in HERO_STATS:
+                text.append('@' + s)  # quality / hero-stat label whose number follows on the same line
             elif m:
                 if text and text[-1].startswith('@'):
-                    qcost[text.pop()[1:]] = int(m.group(1).replace('–', '-') + m.group(2))
+                    lab = text.pop()[1:]
+                    (choices if lab in HERO_STATS else qcost)[lab] = int(m.group(1).replace('–', '-') + m.group(2))
                 else:
                     cost = int((m.group(1).replace('–', '-')) + m.group(2))
             elif s.lower() == 'free':
@@ -124,6 +128,8 @@ def parse_item(item_lines, limit_col=None):
         out['limit'] = limit
     if alt:
         out['alternatives'] = alt
+    if choices:
+        out['choices'] = choices
     return out
 
 
@@ -242,6 +248,10 @@ def parse_unit(lines, name, req_idx, end_idx):
             u['options'] = []
             for it in group_bullets(v['lines']):
                 o = dict(parse_item(it, lc if lc > 0 else None), per_model=per_model)
+                if 'choices' in o:  # "may take one of the following Hero stat points: Guts +10 / Luck +15"
+                    for stat, c in o.pop('choices').items():
+                        u['options'].append(dict(o, text=f'+1 {stat}', cost=c, exclusive_group=o['text']))
+                    continue
                 if 'alternatives' in o:  # "Add X or Y   +15 / +25" -> two exclusive options
                     m = re.match(r'^(Add (?:a |an )?)(.*?) or (?:a |an )?(.*)$', o['text'])
                     if m:
@@ -250,10 +260,6 @@ def parse_unit(lines, name, req_idx, end_idx):
                             u['options'].append(dict(o, text='Add ' + name, cost=c, exclusive_group=grp))
                         continue
                 u['options'].append(o)
-            hsp = [l for l in v['lines'] if 'Hero stat points' in l]
-            for l in hsp:
-                segs = [s for _, s in segments(l)]
-                u.setdefault('hero_stat_costs', {})[segs[1]] = int(segs[2].replace('+', '')) if len(segs) > 2 else None
         elif 'UPGRADES' in k:
             u['upgrades'] = [parse_item(it) for it in group_bullets(v['lines'])]
     # Hero statistics live in the right column next to SPECIAL RULES.

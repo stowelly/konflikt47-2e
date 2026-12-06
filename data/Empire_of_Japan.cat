@@ -126,25 +126,12 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="6d1e-ca5b-22f7-b45b" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a7ed-0fba-0c27-e936" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="6c10-efd9-b1c2-686e" name="The Officer may take a Combat Blade (+1 Pen at Close Quarters)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="52f2-6261-d182-d85d" type="max"/>
           </constraints>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="f30a-bf69-cbbd-fc24" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="a9af-d9f7-3141-9834" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -186,6 +173,23 @@
             <selectionEntry id="0da5-849d-9900-8b25" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="78"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="0016-9628-a6f8-2adb" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8838-bdf5-c2ac-93cc" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="c320-7dd5-b44d-4c46" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="8f62-2d69-b7dc-51cf" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -249,19 +253,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="34da-c4fa-e2ae-4bbd" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9943-f7f1-6783-71e8" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="10b4-8a28-c955-c581" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="5d17-b556-0749-2208" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -296,6 +287,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="fb44-6000-e4a8-6929" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6f03-3e2e-da15-fa7e" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="6986-7b2a-f3f8-ddfe" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="e899-c189-9a9e-b067" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="87"/>
       </costs>
@@ -347,19 +357,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="cade-1d2a-b0e2-88cf" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c1b7-6342-6eee-98ab" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="bd97-673c-3ad1-dce8" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="3e6a-ea60-8055-848c" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -394,6 +391,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="4846-4448-c5d4-b0d5" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e5e8-8a6d-154c-f5af" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="d24b-1ce5-1605-3ce0" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="4706-2066-97cd-74bd" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="91"/>
       </costs>
@@ -461,25 +477,12 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="4c24-437f-74c4-3af7" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5ddb-a124-0f96-5a99" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="3466-6dc7-19d8-0d39" name="The Officer may take a Combat Blade (+1 Pen at Close Quarters)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="501c-bf32-148b-1ab5" type="max"/>
           </constraints>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="0865-798b-5af8-19b7" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d9ce-3714-b8ec-7beb" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -521,6 +524,23 @@
             <selectionEntry id="173b-ac95-fbc6-a212" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="39"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="ca7e-640b-4327-ab97" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0881-9f65-87ae-b074" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="813f-e4be-5cb3-9b84" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="b72d-8371-96d6-0ee3" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -584,19 +604,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="edd8-4571-aa74-c3d6" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d016-b297-c7af-c580" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="bfd3-749b-f8b2-2e4f" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="36ab-2d39-4d64-d175" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -631,6 +638,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="2b43-5e4e-fd36-104a" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b300-1933-ce41-3fe4" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="45a9-fecd-c70d-8264" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="cf32-7d92-69e1-fa8e" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="48"/>
       </costs>
@@ -682,19 +708,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="0bcb-e0e0-0ff8-2b7a" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f3c0-0714-23cc-8552" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="ef8a-bac4-460e-e47b" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="73c7-c558-a003-e86e" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -729,6 +742,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="a6bf-517f-8262-c395" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="72cf-4f0b-7b72-c737" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="f138-a907-7fe8-cfb3" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="5d22-2d87-3494-a332" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="52"/>
       </costs>
@@ -801,19 +833,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="3303-fb16-f7f8-9474" name="The Officer may take one of the following Guts Hero stat points: Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5580-5d19-c648-db9a" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="e97e-ada6-9420-1781" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="55bd-bc69-eb04-b1e0" name="Yoroi-kumi Anti Tank Launchers (Count as RPG-1s) (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -848,6 +867,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="0dfc-382b-e5c3-614c" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d20c-9426-fb81-7b1c" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="580e-adc4-1282-d164" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="d40c-a1c8-5522-a635" name="+1 Luck" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="56"/>
       </costs>
@@ -1904,21 +1942,21 @@
         <categoryLink id="9411-fbe9-95dd-5622" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="4bdd-309f-f31a-1f7a" name="Additional Ghost Attack Soldiers If armed with a Type 10 Shiboru Rifle," hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="79d0-0d5b-f298-7826" name="Additional Ghost Attack Soldiers" hidden="false" collective="false" import="true" type="model">
           <constraints>
-            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0a56-4838-ec82-715d" type="max"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f086-bba5-c266-6992" type="max"/>
           </constraints>
-          <infoLinks>
-            <infoLink id="fdc4-3fbd-cdd9-1629" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
-          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="86e1-9130-3284-be2d" name="the NCO may take a Combat Blade (+1 Pen at Close Quarters)" hidden="false" collective="false" import="true" type="upgrade">
+        <selectionEntry id="c29c-a089-7107-6a8e" name="If armed with a Type 10 Shiboru Rifle, the NCO may take a Combat Blade (+1 Pen at Close Quarters)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cf02-b056-fcc4-b40d" type="max"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="65a6-a0a3-0c46-a9b8" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="a6c7-2189-d9c2-1b13" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -1927,7 +1965,7 @@
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
               <repeats>
-                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bdd-309f-f31a-1f7a" repeats="1" roundUp="false"/>
+                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="79d0-0d5b-f298-7826" repeats="1" roundUp="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -1945,7 +1983,7 @@
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="2">
               <repeats>
-                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bdd-309f-f31a-1f7a" repeats="1" roundUp="false"/>
+                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="79d0-0d5b-f298-7826" repeats="1" roundUp="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -1960,7 +1998,7 @@
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="1">
               <repeats>
-                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bdd-309f-f31a-1f7a" repeats="1" roundUp="false"/>
+                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="79d0-0d5b-f298-7826" repeats="1" roundUp="false"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -1975,7 +2013,7 @@
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="-2">
               <repeats>
-                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bdd-309f-f31a-1f7a" repeats="1" roundUp="false"/>
+                <repeat field="selections" scope="17bb-062a-ead1-d8b0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="79d0-0d5b-f298-7826" repeats="1" roundUp="false"/>
               </repeats>
             </modifier>
           </modifiers>

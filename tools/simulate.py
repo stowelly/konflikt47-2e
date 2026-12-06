@@ -58,6 +58,11 @@ if __name__ == '__main__':
         ('United_States', 'M8A3(T) Scout Car', {'Add Pintle-mounted HMG': 1, 'Gain the Recce special rule': 1}, 110 + 25 + 10),
         ('Soviet_Bloc', 'T-34/ZP Medium Tank', {'Inexperienced': 1}, 192),
         ('British_Commonwealth', 'Merlin Heavy Walker', {}, 438),
+        ('Empire_of_Japan', 'Platoon Commander – Officer in Assault-Frame Heavy Armour',
+         {'+1 Luck': 1, 'Additional Soldiers in Assault-Frame Grade 1 Heavy Powered Armour armed with SMGs and Combat Blades': 1},
+         52 + 15 + 26),
+        ('Empire_of_Japan', 'Ghost Attack Squad', {'Additional Ghost Attack Soldiers': 2,
+          'If armed with a Type 10 Shiboru Rifle, the NCO may take a Combat Blade (+1 Pen at Close Quarters)': 1}, 150 + 60 + 2),
     ]
     bad = 0
     for fac, unit, picks, want in tests:

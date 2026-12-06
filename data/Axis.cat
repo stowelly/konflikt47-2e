@@ -281,19 +281,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="0e08-065a-8cc2-aa18" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="30da-77f6-ce91-e5c5" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="9f9a-40fd-5051-be8e" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="34a1-e30f-8da3-6298" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -333,6 +320,23 @@
             <selectionEntry id="f90d-7f1a-08eb-9e93" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="78"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="2b74-b30f-b3c5-3526" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dcc4-4e4b-9b67-5810" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="1b87-c3c1-d0c1-c3cc" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="5d03-c32e-7389-23ab" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -393,19 +397,6 @@
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="9"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="f783-f77a-da70-b2a2" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7376-2a28-142f-1e80" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="232f-b789-6bda-cc87" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ab91-71e4-ea20-e2c1" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -491,6 +482,23 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <selectionEntryGroup id="b169-81ba-078e-3f64" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="942c-121d-cdcf-93f1" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="11fd-f5d9-b12d-c04f" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="017f-f70a-1f91-a2ff" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
@@ -565,19 +573,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="35"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="cb06-eadc-f2ff-2a62" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3322-6361-f58e-869f" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="5917-a674-effb-158b" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="0b52-c0cf-f79f-7636" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -627,6 +622,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="cb5d-325e-6a93-ce2e" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="98b4-bbcd-2248-8e9b" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="3493-efd7-fa48-81a9" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="2a83-200c-c552-bb7a" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="95"/>
       </costs>
@@ -716,19 +730,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="acf8-192d-0491-74af" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bc77-b942-3a38-5517" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="3751-5f67-bfd0-c9c5" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="8b23-c158-218c-270f" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -768,6 +769,23 @@
             <selectionEntry id="e1b1-ff8c-857e-5dfd" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="39"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="f7f0-be04-3494-89ef" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a24-d675-d5bb-006b" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="7d56-f2f0-5eaf-74c6" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="1c42-c20b-29d7-a38d" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -828,19 +846,6 @@
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="9"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="9505-5739-a97e-e245" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6de-ec5e-62a8-b5b9" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="1df5-54d7-cc0c-3589" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="6e15-fac4-7322-6607" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
@@ -926,6 +931,23 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
+        <selectionEntryGroup id="7162-789c-a4ba-b8e7" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cfda-c81f-2a54-1593" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="4bf5-e02c-d29e-b0ae" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="635b-c261-ca31-7631" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
@@ -1000,19 +1022,6 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="35"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="e26d-81d6-59a3-9b9e" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b35c-9e16-0b4b-0dce" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="8612-9c36-b23d-db14" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="b0bc-3f6e-835e-c197" name="Panzerfausts (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="increment" field="04d6-9444-c218-8681" value="5">
@@ -1062,6 +1071,25 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="c94e-b1a4-f343-3198" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fec7-c1a7-9c46-1e1d" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="5dde-4db8-865a-e89a" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="bb07-c6d6-248c-cbf7" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="56"/>
       </costs>
@@ -1149,20 +1177,26 @@
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="fe17-dbe9-f9cb-1ebc" name="The Officer may take one of the following Guts Hero stat points: Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6334-b327-f012-58ed" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
-        <selectionEntry id="060f-ec60-7368-37e5" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
-          </costs>
-        </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="741f-5ec1-b63b-cb80" name="The Officer may take one of the following Hero stat points:" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5a5f-9589-b1f7-90e5" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="198a-562f-4a45-ad19" name="+1 Guts" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="5329-99a5-a3bd-5839" name="+1 Rift Mastery" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="40"/>
       </costs>
