@@ -215,4 +215,470 @@
       <description>See the Konflikt '47 rulebook.</description>
     </rule>
   </sharedRules>
+  <sharedProfiles>
+    <profile id="b7ad-b1ca-d7ed-0ec7" name="Rifle" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="f581-3b57-2562-ca5d" name="Pistol" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="04f6-e7b6-ca8d-f294" name="Submachine Gun (SMG)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="2991-c262-a4e9-10f3" name="Automatic Rifle" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">30"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">-</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="0160-5e1b-9ee5-c9b3" name="Assault Rifle" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="65c1-40a6-0b2a-a2ce" name="StG 44Z" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">3</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="4395-30a8-3685-9575" name="Light Machine Gun (LMG)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">4*</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="1446-10d7-70f6-61a2" name="Flamethrower (Infantry)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Flamethrower</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="9b2a-313f-0971-824e" name="Thompson M1X1/2 (Normal)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault, Mode</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="ffe8-e716-3097-5a2c" name="Thompson M1X1/2 (E-Slug)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="8d6d-d92d-ea4b-dfe5" name="Schwarzlicht P 08SzL Luger" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="5955-84b3-ce8a-a53a" name="Schwarzlicht MP 40SzL Schmeisser" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="b110-37ee-9815-cbcc" name="PTRS-46 Pulya-Poykbi (Mode a)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="9eac-6e61-4405-470c" name="PTRS-46 Pulya-Poykbi (Mode b)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="aee1-07ee-b592-cede" name="ROKS-6 Plamya-Poykbi (Mode a)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Flamethrower</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="008c-215b-dd5d-150f" name="ROKS-6 Plamya-Poykbi (Mode b)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="34e9-723e-978a-da23" name="DPM Pulemet-Poykbi (Mode a)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">4</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="2824-47e7-d12d-e28d" name="DPM Pulemet-Poykbi (Mode b)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="517a-2ffd-f191-bfc4" name="Anti-tank Rifle" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="007c-9040-1a6f-3286" name="AT Rifle Grenade" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+3</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Shaped Charge</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="033e-1a02-403e-0395" name="PIAT (Projector, Infantry, Anti-Tank)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+5</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Shaped Charge</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="26bb-0e47-91a8-06fd" name="Bazooka" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+5</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Shaped Charge</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="e57e-d47f-95ff-7059" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+6</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Anti-tank Launchers, Shaped Charge</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="6754-0b58-a062-918b" name="Panzerschreck / Super Bazooka" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+6</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Shaped Charge</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="2663-0625-487c-8979" name="Rifle Grenade" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6-18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Indirect Fire, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="d0b5-2a45-625c-989b" name="Light Mortar" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12-36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Indirect Fire, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="4c54-56b9-d976-12c0" name="Medium Mortar" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12-60"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Indirect Fire, HE (2")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="c963-bc7e-de06-c5db" name="Heavy Mortar" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12-72"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Indirect Fire, HE (3")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="4aa2-30b6-bdbd-26ff" name="Light Howitzer" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48" (30-60")</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Howitzer, HE (2")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="e9d8-82e1-7c3b-7166" name="Medium Howitzer" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">60" (36-72")</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Howitzer, HE (3")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="0ec4-8f3c-62fc-8610" name="Heavy Howitzer" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">72" (42-84")</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Howitzer, HE (4")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="d1d1-ee0f-ca21-8d09" name="Light Rocket System" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (2")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="c017-c700-2e0f-f2fe" name="Medium Rocket System" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (3")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="8146-8ad7-5c97-5eff" name="Heavy Rocket System" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (4")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="eadf-b84b-de17-72bc" name="Medium Machine Gun (MMG)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">6*</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">-</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="b90b-44e5-6eca-bd06" name="Heavy Machine Gun (HMG)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">6*</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="718c-53f9-ee62-86b7" name="Light Automatic Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="9fc8-4fba-2ffc-fcdc" name="Heavy Automatic Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">72"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+3</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="058c-b9a6-1c7c-07ad" name="Light AT Gun" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+4</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Anti-Tank Gun, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="1d6f-87fb-9724-f603" name="Medium AT Gun" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">60"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+5</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Anti-Tank Gun, HE (1")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="b030-2f11-95e2-b88f" name="Heavy AT Gun" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">72"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+6</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Anti-Tank Gun, HE (2")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="be90-38d1-4399-e3ef" name="Super-heavy AT Gun" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">84"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+7</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Anti-Tank Gun, HE (3")</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="eab6-db4b-6b50-140a" name="Flamethrower (Vehicle)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Flamethrower</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="1c1a-2b62-fb89-94e9" name="Heavy Tesla Rifle (Charge mode)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">18"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Team, Rift Weapon; Tesla Arc (1)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="ae80-9d06-5945-c96e" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">3</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Mode, Assault</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="6664-fca1-c527-df64" name="M21 Light Tesla Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">30"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Tesla Arc (3)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="00f8-d576-5405-fbf3" name="M17 Tesla Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Tesla Arc (3)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="88cf-a24e-b667-6b66" name="M177 Dual Tesla Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+3</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Tesla Arc (1)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="b148-3a9b-04cc-d394" name="Radium Revolver" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">HE (1"), Rift Weapon, Corrosive (D2)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="bdc2-c39f-4815-6e04" name="Meteor Launcher" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">60"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">HE</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, HE (3"), Indirect Fire, Rift Weapon, Corrosive (D6)</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="3a8e-d7f6-4314-ad3c" name="Maschinen Schwere" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Gravity Pulse</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="de4c-b2e9-ad09-b654" name="Schwerefeld Projektor" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+4</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Gravity Pulse</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="483c-cfa7-0099-2078" name="Schienenkanone" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">96"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+8</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Hyper Velocity, Anti-Tank Gun</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="eb90-6b5a-b8b3-38ab" name="Zvukovoy Avtomat" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">6"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">3</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault, Rift Weapon; Shockwave</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="30c1-2de0-49eb-d092" name="Zvukovoy Proeyektor" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">4</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+2</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Shockwave</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="543c-b9ef-7e8c-2e97" name="Type 10 Shiboru Rifle" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">24"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Rift Weapon; Crush</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="3cbd-92ed-b638-0324" name="Type 61 Light Shiboru Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">36"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+3</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Crush</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="8591-5944-c583-81ec" name="Type 99 Shiboru Cannon" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">48"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">2</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+4</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Rift Weapon; Crush</characteristic>
+      </characteristics>
+    </profile>
+  </sharedProfiles>
 </gameSystem>

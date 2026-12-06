@@ -11,6 +11,8 @@ free army lists published in **November 2026**:
 | `Soviet_Bloc.cat` | K47_Army-List_Soviet_NOV_2026 | 42 |
 | `United_States.cat` | K47_Army-List_US_NOV_2026 | 58 |
 
+Weapon profiles come from Warlord's free **Konflikt '47 Quick Reference** (7 October 2025, v2).
+
 Game system: `data/Konflikt_47_2e.gst`. Built from scratch, not from the first-edition BSData files.
 
 ## What's in it
@@ -21,11 +23,14 @@ Game system: `data/Konflikt_47_2e.gst`. Built from scratch, not from the first-e
 - Options with costs and limits: extra models (priced by the squad's quality), weapon swaps, and add-ons
 - Squad and team upgrades, priced per model: they include the base models plus each extra model taken
 - Army special rules, and each unit's special rules, by name
+- 58 weapon profiles (Range, Shots, Pen, Special Rules) from the Quick Reference charts. They're linked to each
+  unit's standard weapons and to the weapon each option adds (e.g. *Replace Rifle with SMG* shows the SMG)
 
 ## Not in it yet (needs the rulebook)
 
-- **Weapon statistics.** Range, Shots, Pen and weapon rules are not in the free lists. A `Weapon` profile type
-  exists in the `.gst` file and is empty.
+- **Close-combat weapons** (Tesla Gauntlet, Combat Blades, claws and so on) and unit-specific weapons not in the
+  Quick Reference charts (e.g. Kimura's Energy Projections) are named in the unit profile only. The *Light*
+  Schienenkanone uses the Schienenkanone profile; the Panther's special rule covers the difference.
 - **Force Selection / Platoons.** The force has no platoon structure; the rulebook (pages 164–171) has the
   rules. Each list's *Special Platoons* (e.g. the US Firefly Platoon) are not modelled either.
 - **Generic special rules** (Fast, Heavy, Flight, Tank Hunters…) link to a placeholder that points to the rulebook.
@@ -37,14 +42,15 @@ Game system: `data/Konflikt_47_2e.gst`. Built from scratch, not from the first-e
 
 ## Rebuilding
 
-Needs `pdftotext` (poppler) and Python 3. Put the army list PDFs in `source/`, then:
+Needs `pdftotext` (poppler) and Python 3. Put the army list PDFs and the Quick Reference PDF in `source/`, then:
 
 ```bash
 ./build.sh --public
 ```
 
 Pipeline: `pdftotext -layout` → `tools/parse_lists.py` (PDF text → `source/units.json`) →
-`tools/generate.py` (JSON → `.gst`/`.cat`) → `tools/check_refs.py` (IDs unique, references resolve) →
+`tools/parse_weapons.py` (Quick Reference → `source/weapons.json`) → `tools/generate.py` (JSON → `.gst`/`.cat`,
+weapon names matched by `tools/weapons.py`) → `tools/check_refs.py` (IDs unique, references resolve) →
 `tools/simulate.py` (prices sample builds from the XML and compares them with hand-totalled PDF costs).
 IDs come from a hash of each unit's and option's name, so they don't change between rebuilds; existing
 rosters keep working when the points change.

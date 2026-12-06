@@ -4,9 +4,13 @@ Usage: python3 tools/generate.py source/units.json OUT_DIR
 """
 import hashlib
 import json
+import os
 import re
 import sys
 from xml.sax.saxutils import escape, quoteattr
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from weapons import match, option_weapons  # noqa: E402
 
 GST_NS = 'http://www.battlescribe.net/schema/gameSystemSchema'
 CAT_NS = 'http://www.battlescribe.net/schema/catalogueSchema'
@@ -40,6 +44,20 @@ CATEGORIES = [
 GENERIC_NOTE = "See the Konflikt '47 rulebook."
 LIST_NOTE = 'See the {fac} army list (Warlord Games, November 2026).'
 PUBLIC = False
+WEAPONS = {}  # chart name -> profile, loaded from source/weapons.json
+
+
+def weapon_id(name):
+    return gid('weapon', name)
+
+
+def link_weapons(w, owner, names):
+    names = [n for n in names if n in WEAPONS]
+    if names:
+        w.open('infoLinks')
+        for n in names:
+            w.leaf('infoLink', id=gid(owner, 'wlink', n), name=n, hidden='false', targetId=weapon_id(n), type='profile')
+        w.close('infoLinks')
 
 
 def gid(*parts):
@@ -211,6 +229,13 @@ def gen_gst(generic_rules):
         w.leaf('description', GENERIC_NOTE)
         w.close('rule')
     w.close('sharedRules')
+    if WEAPONS:
+        w.open('sharedProfiles')
+        for n, wp in WEAPONS.items():
+            write_profile(w, weapon_id(n), n, PT_WEAPON, 'Weapon', WEAPON_CHARS,
+                          {'Range': wp['Range'], 'Shots': wp['Shots'], 'Pen': wp['Pen'],
+                           'Special Rules': wp['Special Rules']})
+        w.close('sharedProfiles')
     w.close('gameSystem')
     return w.text()
 
@@ -266,12 +291,16 @@ def gen_unit(w, fac, u, generic_rules, stats):
             w.leaf('description', LIST_NOTE.format(fac=fac) if PUBLIC else r['text'])
             w.close('rule')
         w.close('rules')
-    if generic:
+    std_weapons = [n for n in match(F.get('Standard Weapons', '').replace(' / ', ' ')) if n in WEAPONS]
+    stats['weapon_links'] += len(std_weapons)
+    if generic or std_weapons:
         w.open('infoLinks')
         for r in generic:
             k = rule_key(r['name'])
             generic_rules.add(k)
             w.leaf('infoLink', id=gid(uid, 'info', k), name=k, hidden='false', targetId=gid('grule', k), type='rule')
+        for n in std_weapons:
+            w.leaf('infoLink', id=gid(uid, 'wlink', n), name=n, hidden='false', targetId=weapon_id(n), type='profile')
         w.close('infoLinks')
     w.open('categoryLinks')
     w.leaf('categoryLink', id=gid(uid, 'cat'), name=cat, hidden='false', targetId=gid('cat', cat), primary='true')
@@ -324,6 +353,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
             w.leaf('constraint', field='selections', scope='parent', value=mx, percentValue='false', shared='true',
                    includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
             w.close('constraints')
+        link_weapons(w, oid, option_weapons(o['text']))
         write_costs(w, cost)
         w.close('selectionEntry')
         stats['options'] += 1
@@ -355,6 +385,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
         w.leaf('constraint', field='selections', scope='parent', value='1', percentValue='false', shared='true',
                includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
         w.close('constraints')
+        link_weapons(w, oid, match(up['text']))
         write_costs(w, per * base_models)
         w.close('selectionEntry')
         stats['upgrades'] += 1
@@ -391,6 +422,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
                 oid = gid(uid, 'opt', o['text'])
                 w.open('selectionEntry', id=oid, name=o['text'], hidden='false', collective='false', import_='true',
                        type='upgrade')
+                link_weapons(w, oid, option_weapons(o['text']))
                 write_costs(w, o.get('cost', 0))
                 w.close('selectionEntry')
                 stats['options'] += 1
@@ -423,10 +455,13 @@ def gen_cat(fac, data, generic_rules, stats):
 
 def main(src, out):
     data = json.load(open(src, encoding='utf-8'))
+    wpath = os.path.join(os.path.dirname(src), 'weapons.json')
+    if os.path.exists(wpath):
+        WEAPONS.update({x['name']: x for x in json.load(open(wpath, encoding='utf-8'))})
     generic = set()
     report = {}
     for f, fac in FACTIONS.items():
-        stats = {'units': 0, 'options': 0, 'upgrades': 0}
+        stats = {'units': 0, 'options': 0, 'upgrades': 0, 'weapon_links': 0}
         xml = gen_cat(fac, data[f], generic, stats)
         open(f"{out}/{fac.replace(' ', '_')}.cat", 'w', encoding='utf-8').write(xml)
         report[fac] = stats

@@ -1,4 +1,5 @@
 source/*.pdf
 source/*.txt
 source/units.json
+source/weapons.json
 __pycache__/

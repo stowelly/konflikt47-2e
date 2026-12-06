@@ -55,6 +55,7 @@
         <infoLink id="e3a8-c822-3254-7d86" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
         <infoLink id="01a2-b0db-43f6-6bd2" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
         <infoLink id="312c-f5bb-e55a-df95" name="Large" hidden="false" targetId="ce51-4023-0a7e-feb5" type="rule"/>
+        <infoLink id="0922-05c3-a9cb-c31f" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="927b-f49a-3167-0300" name="Heroes" hidden="false" targetId="9742-c8cb-be5c-c609" primary="true"/>
@@ -81,6 +82,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="c0a3-6f9c-81b0-6d19" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="c935-e858-dcbc-d68c" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
       </categoryLinks>
@@ -96,6 +100,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="37ee-800e-230c-0032" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ffd6-4efb-6933-2ac4" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
           </costs>
@@ -104,6 +111,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f219-ce53-41cd-e578" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="8d71-4b59-ecbc-2d77" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -112,6 +122,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5756-ea8d-308e-2657" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="a6c7-1c03-2691-cfd3" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -120,6 +133,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3145-5890-90f9-82b2" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="822e-6dfa-ae93-5b84" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -148,6 +164,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ddc1-67f1-0d27-b41e" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="1248-7964-6abb-6ebb" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -210,6 +229,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="51eb-815e-0eb3-543f" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
+        <infoLink id="25fa-e42d-1564-f3f1" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="4cf5-7593-0b15-96b9" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -226,6 +246,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b7fc-4971-9963-8607" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="43cb-3a8a-4161-dc1d" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
@@ -234,6 +257,10 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="78a3-59bf-129c-bbc8" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="dd97-dbc9-e36c-6dd0" name="Heavy Tesla Rifle (Charge mode)" hidden="false" targetId="1c1a-2b62-fb89-94e9" type="profile"/>
+            <infoLink id="7f99-bac5-905e-524d" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" targetId="ae80-9d06-5945-c96e" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="-5"/>
           </costs>
@@ -262,6 +289,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7686-f964-1ce9-4ea6" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="4e74-c6f2-04c7-3950" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -352,6 +382,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="bac0-f186-2a42-710c" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="badc-ba27-4fdb-36d9" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
       </categoryLinks>
@@ -367,6 +400,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c1b9-8639-24d0-8efa" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="7890-aa81-c5e5-9e65" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
           </costs>
@@ -375,6 +411,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1efa-fd05-3673-47ed" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="f703-ea05-a86a-3956" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -383,6 +422,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="52a1-d266-344b-28c5" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="aaf5-587d-0921-ff84" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -391,6 +433,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bcf9-1b2d-c7ba-7ee5" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ec90-9dbe-f46b-faf1" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -419,6 +464,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b734-0604-7696-7268" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="45f4-383f-78d4-47f4" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -481,6 +529,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="af48-662f-fc4f-ee8c" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
+        <infoLink id="e85a-bb20-bbb4-abd8" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="acce-9d76-4235-cefb" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -497,6 +546,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f059-5672-cea0-5779" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="2ffe-4aa2-cbb7-6569" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
@@ -505,6 +557,10 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1cfa-30e5-ecb2-c159" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="63e0-bcd5-09f0-d8ef" name="Heavy Tesla Rifle (Charge mode)" hidden="false" targetId="1c1a-2b62-fb89-94e9" type="profile"/>
+            <infoLink id="e208-a79f-b0c4-4baf" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" targetId="ae80-9d06-5945-c96e" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="-5"/>
           </costs>
@@ -533,6 +589,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6b6a-e282-1606-9888" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="5c93-ffc3-cc4b-e97f" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -651,6 +710,7 @@
         <infoLink id="a001-eb2a-2f9d-03e3" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
         <infoLink id="d4c6-841c-038e-a314" name="Large" hidden="false" targetId="ce51-4023-0a7e-feb5" type="rule"/>
         <infoLink id="7aec-ecd3-8613-6f7b" name="Wide Formation" hidden="false" targetId="3f30-6423-b296-abf5" type="rule"/>
+        <infoLink id="06d2-4959-a8ee-91ec" name="M21 Light Tesla Cannon" hidden="false" targetId="6664-fca1-c527-df64" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="52d6-ed69-a23f-cf41" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -660,6 +720,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e0d-c81e-934f-252d" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="7ad7-3e20-5c5c-8f10" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="63"/>
           </costs>
@@ -668,6 +731,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5637-86cc-1893-746c" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="7c3e-5c98-eea6-058c" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="3"/>
           </costs>
@@ -676,6 +742,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="11d2-8e88-2310-2844" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="e0e8-f547-9703-f8ff" name="Heavy Automatic Cannon" hidden="false" targetId="9fc8-4fba-2ffc-fcdc" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
           </costs>
@@ -684,6 +753,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="95dd-d566-6e91-9911" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="1ed6-237b-1fd3-44c5" name="M21 Light Tesla Cannon" hidden="false" targetId="6664-fca1-c527-df64" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
           </costs>
@@ -711,6 +783,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="1c44-8359-66e8-d5bb" name="Medic" hidden="false" targetId="1e0a-1c4e-3f64-d2de" type="rule"/>
+        <infoLink id="d1fa-bef3-86b9-3fae" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="f0b0-c7d4-8667-adf2" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -720,6 +793,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1f5a-b9b2-5d68-9ea7" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="5258-ff95-c917-d54a" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="12"/>
           </costs>
@@ -728,6 +804,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8749-ae68-cdb4-7d09" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="3ae1-d258-daa2-35aa" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -736,6 +815,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8a9f-2642-42c3-0ef4" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ce94-023b-10be-c47e" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -744,6 +826,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c846-581a-0575-c09a" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="df85-0b2c-5622-68d3" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -771,6 +856,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="fe26-196d-35be-1620" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="6dc6-6948-6919-ffc9" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="54a8-5f2b-8723-f917" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -787,6 +873,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5842-ee57-2446-60b3" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="fff6-ba80-1a42-5aab" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="9"/>
           </costs>
@@ -795,6 +884,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="93c2-76f2-1a2f-7254" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0e55-4d97-79da-e877" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -803,6 +895,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cb14-4f4a-da79-a286" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="61a8-7053-7fd9-b9c7" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -811,6 +906,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1692-61db-1376-544d" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="28b6-7a94-c7b9-0dd9" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -858,6 +956,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="fb71-9b15-0d6a-8afb" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="5566-065c-015c-7819" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="6d84-8d27-8ea9-3f09" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
@@ -874,6 +973,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="845d-e1aa-1531-65cd" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0e24-c395-a65b-9388" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="9"/>
           </costs>
@@ -882,6 +984,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="49f4-0451-4eae-beb0" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="5c30-52e8-be33-efae" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -890,6 +995,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6e9-9dd5-e114-8ea3" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="7582-db3b-c28e-8abc" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -898,6 +1006,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d4b2-8f8e-fca3-4ec8" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="9e6e-0c6b-db52-ee53" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -943,6 +1054,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="edbb-94f3-0150-7dc1" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="1551-6736-f04f-8f80" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
       </categoryLinks>
@@ -971,6 +1085,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="50f8-014f-c1ce-42d8" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="e9d3-5711-caf6-78da" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="4"/>
           </costs>
@@ -979,6 +1096,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d377-8576-6df2-f0bf" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="2cf4-e6aa-0ee8-cae4" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
           </costs>
@@ -987,6 +1107,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1a2b-9e98-dca3-3e1a" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0b19-b4ac-c4e2-8b23" name="Rifle Grenade" hidden="false" targetId="2663-0625-487c-8979" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
           </costs>
@@ -995,6 +1118,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="08b7-169c-7795-9d75" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0949-fff7-e95c-5bce" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
@@ -1003,6 +1129,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="da0a-74c1-df65-6e26" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="2dea-cf38-1e03-38d9" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
@@ -1018,6 +1147,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e8a3-2577-4016-cac3" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="349a-53c8-2bef-e1f6" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
           </costs>
@@ -1130,6 +1262,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="0bf7-0908-25fc-0315" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
+        <infoLink id="1f57-a975-b288-0b5a" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="24ea-0d99-3c2c-5d0e" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1161,6 +1294,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9be7-f931-9d5c-e5b9" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="13d2-bdf0-0139-89e2" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
           </costs>
@@ -1269,6 +1405,7 @@
       <infoLinks>
         <infoLink id="3c64-2234-3df4-e78f" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="2bcb-a715-d377-caa3" name="Tough Fighters" hidden="false" targetId="f895-36c5-0d26-f7cf" type="rule"/>
+        <infoLink id="ad09-8f87-74fa-7558" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="17f7-2bbe-ca32-0ebc" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1341,6 +1478,7 @@
         <infoLink id="d96a-be29-642b-eb50" name="Computational Systems" hidden="false" targetId="a207-eba8-805a-13c6" type="rule"/>
         <infoLink id="a013-e625-7c61-7423" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
         <infoLink id="dfa5-6fd9-e360-991e" name="Large" hidden="false" targetId="ce51-4023-0a7e-feb5" type="rule"/>
+        <infoLink id="43c5-e097-15e0-6011" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="f55b-7012-92e6-3aca" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1365,6 +1503,10 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="04a3-6102-cc4b-1d90" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="6660-cf50-c679-ccb5" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+            <infoLink id="96ea-0219-b1e4-087b" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="50"/>
           </costs>
@@ -1380,6 +1522,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a874-c913-cedb-1876" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="f86a-2c4e-6e63-300e" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
@@ -1430,6 +1575,7 @@
         <infoLink id="46db-db0f-9ff9-b8b5" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
         <infoLink id="79ae-08a6-d348-4eab" name="Large" hidden="false" targetId="ce51-4023-0a7e-feb5" type="rule"/>
         <infoLink id="8214-ea09-1042-079a" name="Wide Formation" hidden="false" targetId="3f30-6423-b296-abf5" type="rule"/>
+        <infoLink id="3854-9fba-47e3-7af5" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="8c00-4ad1-bb67-6895" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1447,6 +1593,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fb6d-6b92-0416-a084" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="875e-4693-770b-24a8" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="3"/>
           </costs>
@@ -1455,6 +1604,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e372-55db-361f-9b9f" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="041e-585c-da53-bd5c" name="Heavy Automatic Cannon" hidden="false" targetId="9fc8-4fba-2ffc-fcdc" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
           </costs>
@@ -1463,6 +1615,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fc80-27dc-a4b4-4c25" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ef51-90f0-7b3d-9c99" name="M21 Light Tesla Cannon" hidden="false" targetId="6664-fca1-c527-df64" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
           </costs>
@@ -1505,6 +1660,7 @@
       </rules>
       <infoLinks>
         <infoLink id="23a3-9bac-9ad9-4973" name="Stubborn" hidden="false" targetId="67ff-40e0-96ca-120a" type="rule"/>
+        <infoLink id="cd05-4d44-e1a8-1e82" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="c7bd-c945-86d8-e2f2" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1522,6 +1678,10 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7ebf-ddad-6463-4c6b" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ed73-2f59-b4d1-9983" name="Heavy Tesla Rifle (Charge mode)" hidden="false" targetId="1c1a-2b62-fb89-94e9" type="profile"/>
+            <infoLink id="d4be-ddc2-4924-7fb7" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" targetId="ae80-9d06-5945-c96e" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="4"/>
           </costs>
@@ -1530,6 +1690,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e8f9-64a0-66dd-6f9f" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="47fe-dd56-3d2f-a825" name="Rifle Grenade" hidden="false" targetId="2663-0625-487c-8979" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
           </costs>
@@ -1579,6 +1742,7 @@
         <infoLink id="21a6-1cc6-b860-dd56" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
         <infoLink id="d45c-71d9-11e0-ddd7" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
         <infoLink id="20db-ee06-d6be-2bcd" name="Tough Fighters (War Dogs only)" hidden="false" targetId="c5d3-471a-c2d8-5b1d" type="rule"/>
+        <infoLink id="f921-4029-aee1-35ec" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="8c5e-253c-2699-9605" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
@@ -1588,6 +1752,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1cf5-38ca-07fc-19a9" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ce49-a325-5cf6-0104" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="26"/>
           </costs>
@@ -1621,6 +1788,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="a6c5-bc4a-3cbd-0df0" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="c778-3cb2-15d0-75d3" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -1671,6 +1841,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="ae21-24d1-780b-c7ce" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="0994-55d1-190c-fa4b" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -1745,6 +1918,7 @@
         <infoLink id="ba45-2d12-b9a5-eed5" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
         <infoLink id="e037-00c2-8ebd-2b61" name="Flak" hidden="false" targetId="8f8f-9207-cab1-6181" type="rule"/>
         <infoLink id="bbf3-9fd5-fb35-8a2e" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
+        <infoLink id="d156-4de0-4a21-738b" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="2700-621a-000b-664b" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
@@ -1771,6 +1945,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="6f73-7e34-b9a4-2be0" name="PIAT (Projector, Infantry, Anti-Tank)" hidden="false" targetId="033e-1a02-403e-0395" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="b4f3-01b4-4619-d36e" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -1821,6 +1998,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="d258-874c-759f-6db6" name="Panzerschreck / Super Bazooka" hidden="false" targetId="6754-0b58-a062-918b" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="50bf-f430-a7e3-9683" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -1894,6 +2074,7 @@
         <infoLink id="9bb2-7550-c052-b198" name="Computational Systems" hidden="false" targetId="a207-eba8-805a-13c6" type="rule"/>
         <infoLink id="9349-8d10-f906-bafa" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
         <infoLink id="c151-4575-eba2-36d4" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
+        <infoLink id="0b9b-001a-3f30-71a8" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="6f96-e2d8-64ad-884f" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
@@ -1923,6 +2104,8 @@
       <infoLinks>
         <infoLink id="4465-77cb-9444-2a79" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
         <infoLink id="31bc-542e-cc5a-a5f1" name="Sniper" hidden="false" targetId="ee52-9550-9f49-b6b8" type="rule"/>
+        <infoLink id="0785-f0e7-3de7-b551" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+        <infoLink id="245f-deba-a0f0-7e50" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="2908-fc62-7214-a8fb" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
@@ -1932,6 +2115,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d0df-901f-3cd5-dd59" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="7f76-d94b-512c-bfe9" name="Anti-tank Rifle" hidden="false" targetId="517a-2ffd-f191-bfc4" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
@@ -1940,6 +2126,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7b20-2c6e-6332-371e" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="97db-9b11-ce23-daa5" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="1"/>
           </costs>
@@ -1948,6 +2137,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2a73-5b8d-a350-bbbb" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="a357-a1d0-1bc7-5331" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
           </costs>
@@ -1956,6 +2148,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="31a8-1871-b65e-b582" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0195-8189-ac6c-fed7" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="7"/>
           </costs>
@@ -2001,6 +2196,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="a7f1-2f70-a24f-46b0" name="Light Mortar" hidden="false" targetId="d0b5-2a45-625c-989b" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="54b8-cfcc-9b01-54c7" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -2051,6 +2249,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="d222-f2fc-3653-b211" name="Medium Mortar" hidden="false" targetId="4c54-56b9-d976-12c0" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="ee1f-1242-e13a-4c57" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -2109,6 +2310,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="d942-6b4a-2b5a-01aa" name="Heavy Mortar" hidden="false" targetId="c963-bc7e-de06-c5db" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="355a-1311-fa09-d621" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -2190,6 +2394,7 @@
         <infoLink id="e9b9-7d2d-c817-d58a" name="Computational Systems" hidden="false" targetId="a207-eba8-805a-13c6" type="rule"/>
         <infoLink id="a275-c183-be5e-e4a3" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
         <infoLink id="80a7-61ba-ce1e-10f9" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
+        <infoLink id="af79-5444-c011-415f" name="Light Howitzer" hidden="false" targetId="4aa2-30b6-bdbd-26ff" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="53b5-8999-63c0-2635" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
@@ -2216,6 +2421,10 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="1914-c99c-f6ad-d8b9" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+        <infoLink id="ad97-970b-e32c-8a18" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="210f-ec16-bf96-e48a" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
       </categoryLinks>
@@ -2261,6 +2470,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="e0b9-9f73-7a31-ddba" name="Light Howitzer" hidden="false" targetId="4aa2-30b6-bdbd-26ff" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="87af-da04-d6ee-df7b" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
       </categoryLinks>
@@ -2319,6 +2531,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="1102-c001-2c4f-f95b" name="Medium Howitzer" hidden="false" targetId="e9d8-82e1-7c3b-7166" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="9e44-acb0-0e3b-71be" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
       </categoryLinks>
@@ -2385,6 +2600,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="c55b-a8be-4fd2-78ee" name="Heavy Howitzer" hidden="false" targetId="0ec4-8f3c-62fc-8610" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="1f4c-8713-52ad-acc8" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
       </categoryLinks>
@@ -2453,6 +2671,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="e5e1-ecc6-2115-7bce" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
+        <infoLink id="1848-dacd-7a53-15c0" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="bbfd-ba60-833d-4974" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
@@ -2506,6 +2725,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="f636-5a2f-4ae2-a131" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
+        <infoLink id="265f-0998-da34-c0c7" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="a1c4-8676-014f-808d" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
@@ -2559,6 +2779,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="d0f3-2aab-a268-194a" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
+        <infoLink id="a354-78ab-c96e-bb87" name="Heavy AT Gun" hidden="false" targetId="b030-2f11-95e2-b88f" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="e031-08b7-8e81-5714" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
@@ -2612,6 +2833,7 @@
       </profiles>
       <infoLinks>
         <infoLink id="9526-d9e8-af60-71e4" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
+        <infoLink id="4621-87cf-a70b-071b" name="Super-heavy AT Gun" hidden="false" targetId="be90-38d1-4399-e3ef" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="50e9-3457-e059-8668" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
@@ -2673,6 +2895,9 @@
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink id="0c63-bf55-668b-8fa0" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink id="b62b-9caf-3227-c1f7" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
       </categoryLinks>
@@ -2742,6 +2967,8 @@
       <infoLinks>
         <infoLink id="fa87-4ea7-2b29-8656" name="Single-crew Walker" hidden="false" targetId="a35a-8ec8-efde-0dbb" type="rule"/>
         <infoLink id="7e40-e508-07ef-1ca9" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="90d1-cd7f-e2f3-80f7" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="83c4-86a8-aded-cd6d" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="780c-deec-f56a-9f4d" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -2751,6 +2978,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="87f4-e3ac-8ec0-1dc0" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="54c7-b94c-b5bb-3d83" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
@@ -2800,6 +3030,7 @@
         <infoLink id="283a-1acb-b05e-5538" name="Jump" hidden="false" targetId="e820-3820-3285-33ca" type="rule"/>
         <infoLink id="203c-7248-133b-203c" name="Single-crew Walker" hidden="false" targetId="a35a-8ec8-efde-0dbb" type="rule"/>
         <infoLink id="dd40-d989-baed-5a24" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="00cd-7e69-3160-4b38" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="bdec-81c8-8b7e-5bf1" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -2809,6 +3040,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2785-d1a3-0024-033a" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="a58a-2eb1-b0a8-458f" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
           </costs>
@@ -2857,6 +3091,9 @@
       <infoLinks>
         <infoLink id="1f9f-1377-78ac-3667" name="Jump" hidden="false" targetId="e820-3820-3285-33ca" type="rule"/>
         <infoLink id="22e8-1cf0-3f8b-bd1c" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="0849-0ebb-d31d-8215" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+        <infoLink id="5dd1-72dd-82b4-f052" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
+        <infoLink id="7e39-72a7-43cf-9c7a" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5b2d-9457-de32-0e32" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -2888,6 +3125,9 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="9e1a-1b14-3375-74bc" name="Replace Arm-mounted HMG with Arm-mounted Bazooka" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="e407-4d5f-b38f-86e7" name="Bazooka" hidden="false" targetId="26bb-0e47-91a8-06fd" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
               </costs>
@@ -2929,6 +3169,8 @@
         <infoLink id="23e3-0cc5-d600-e87a" name="Computational Systems" hidden="false" targetId="a207-eba8-805a-13c6" type="rule"/>
         <infoLink id="6f58-9a84-651e-c827" name="Reinforced Front Armour" hidden="false" targetId="7e19-4a59-4f30-6e22" type="rule"/>
         <infoLink id="42f4-e347-7690-056f" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="accc-5434-3678-cbfd" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
+        <infoLink id="6f29-5a88-19e9-a6bd" name="Medium Rocket System" hidden="false" targetId="c017-c700-2e0f-f2fe" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="9839-2247-8dd2-3f63" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -2950,6 +3192,10 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="d549-c71b-6bd7-7bb5" name="Replace Forward-facing Medium Rocket System with Twin HMGs mounted to each Arm Replace Hull-mounted M17 Tesla Cannon with a Medium" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="8edc-26b1-a390-d3b4" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+                <infoLink id="ce82-86aa-87f8-57ee" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="105"/>
               </costs>
@@ -2979,6 +3225,8 @@
       </profiles>
       <infoLinks>
         <infoLink id="f18f-aaf2-9be5-d7f1" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="f673-4977-787b-ea69" name="Heavy Automatic Cannon" hidden="false" targetId="9fc8-4fba-2ffc-fcdc" type="profile"/>
+        <infoLink id="5a52-4eca-f831-e711" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="456a-ad16-5964-d688" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -3051,6 +3299,9 @@
       <infoLinks>
         <infoLink id="df89-5c8a-d8fb-c347" name="Computational Systems" hidden="false" targetId="a207-eba8-805a-13c6" type="rule"/>
         <infoLink id="602e-ab32-ffb9-d200" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="62c3-a886-23d3-22c6" name="Heavy AT Gun" hidden="false" targetId="b030-2f11-95e2-b88f" type="profile"/>
+        <infoLink id="f3e2-2e81-10f0-ffbd" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="c043-b1c3-118a-633b" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="c489-9bd2-947a-0548" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
@@ -3089,6 +3340,8 @@
       </profiles>
       <infoLinks>
         <infoLink id="6319-9617-031e-f229" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
+        <infoLink id="b2d8-0856-afd3-77dd" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
+        <infoLink id="e503-3872-b25f-60a4" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="0f9c-5275-501c-19d5" name="Tanks" hidden="false" targetId="076a-2853-aedb-a60e" primary="true"/>
@@ -3133,11 +3386,19 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="e4ff-3c98-38e4-f2b1" name='Replace Turret-mounted M17 Tesla Cannon with Medium Anti-tank Gun and Co-axial MMG – Improved HE (Instead of HE (1"), the Medium Anti-Tank Gun has HE (2"))' hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="0d64-9b1b-639b-093c" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+                <infoLink id="07f7-ae12-bfa7-7560" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-40"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ce10-b627-4d7c-5a23" name="Replace Turret-mounted M17 Tesla Cannon with Medium Howitzer and Co-axial MMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="4a8c-1af6-74d0-183b" name="Medium Howitzer" hidden="false" targetId="e9d8-82e1-7c3b-7166" type="profile"/>
+                <infoLink id="00b2-2745-0939-3e43" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-35"/>
               </costs>
@@ -3150,11 +3411,17 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="288e-64cc-84bf-28d5" name="Add Pintle-mounted MMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="cda6-46b6-6a4a-8136" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="35ca-7fcd-4a00-d2a7" name="Add Pintle-mounted HMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="7852-c35b-f6f9-9fa9" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
               </costs>
@@ -3202,6 +3469,9 @@
       </rules>
       <infoLinks>
         <infoLink id="a752-222c-2241-33c6" name="Slow" hidden="false" targetId="efc7-2794-7d5b-35b8" type="rule"/>
+        <infoLink id="a4c0-33c5-49b2-7c3c" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+        <infoLink id="e06a-4a47-28e5-15a8" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="46b2-682b-0432-d8f1" name="Meteor Launcher" hidden="false" targetId="bdc2-c39f-4815-6e04" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="c998-8953-a8e6-272b" name="Tanks" hidden="false" targetId="076a-2853-aedb-a60e" primary="true"/>
@@ -3238,6 +3508,10 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="bba6-6493-b9e8-1386" name="Replace Turret-mounted Medium Anti-tank gun and Co-axial MMG with Light Howitzer and Co-axial MMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="07e7-a330-78d1-7e2c" name="Light Howitzer" hidden="false" targetId="4aa2-30b6-bdbd-26ff" type="profile"/>
+                <infoLink id="a0bd-d24e-6077-aaef" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-35"/>
               </costs>
@@ -3250,6 +3524,9 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="0f95-6661-36c4-4be9" name="Replace Forward-facing MMG with Vehicle Flamethrower" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="e92f-38c7-0939-d525" name="Flamethrower (Vehicle)" hidden="false" targetId="eab6-db4b-6b50-140a" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="40"/>
               </costs>
@@ -3294,6 +3571,7 @@
       </rules>
       <infoLinks>
         <infoLink id="4508-ff06-9874-0b32" name="Armoured All Round" hidden="false" targetId="e4c5-01da-e8eb-e7b5" type="rule"/>
+        <infoLink id="da3e-c1a5-f229-d37c" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="5ac0-4179-d2ae-5011" name="Emplacements" hidden="false" targetId="604e-e63f-17b6-42a3" primary="true"/>
@@ -3368,6 +3646,7 @@
         <infoLink id="8385-af40-e378-705e" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
         <infoLink id="7105-ec00-f55b-71f9" name="Flak" hidden="false" targetId="8f8f-9207-cab1-6181" type="rule"/>
         <infoLink id="bbcf-d41c-8c13-2a4a" name="Turn on the Spot" hidden="false" targetId="d2ae-bdf9-aab6-420b" type="rule"/>
+        <infoLink id="3697-6581-b521-af63" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="c7fd-f68a-a9c1-a696" name="Armoured Cars and Anti-aircraft Vehicles" hidden="false" targetId="0ff1-7274-4f26-b2e4" primary="true"/>
@@ -3397,6 +3676,7 @@
       <infoLinks>
         <infoLink id="98c3-157b-9902-19d6" name="Computational Systems (Only if taken as Veteran and armed with Twin Light Automatic Cannons)" hidden="false" targetId="3d32-0cf0-1c3b-cfee" type="rule"/>
         <infoLink id="d7c1-88e5-960b-1850" name="Recce" hidden="false" targetId="b7a8-22e9-6cb1-0a31" type="rule"/>
+        <infoLink id="7fbc-a769-9aa0-e441" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="53d6-2b80-725d-7281" name="Armoured Cars and Anti-aircraft Vehicles" hidden="false" targetId="0ff1-7274-4f26-b2e4" primary="true"/>
@@ -3433,11 +3713,19 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="8dc4-b4d7-23c0-b3bc" name="Replace Turret-mounted Twin Light Automatic Cannons with Light Automatic Cannon and Co-Axial MMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="a7ef-848a-e3f0-3347" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
+                <infoLink id="0531-a7b3-4933-b368" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ba1b-0724-533e-6872" name="Replace Turret-mounted Twin Light Automatic Cannons with Light Anti-tank Gun and Co-axial MMG" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="3ab6-f4cf-e7bd-545e" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
+                <infoLink id="5d5f-f3b6-f109-7d71" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-5"/>
               </costs>
@@ -3468,6 +3756,7 @@
       <infoLinks>
         <infoLink id="755b-7859-b0f3-49fb" name="Open-topped" hidden="false" targetId="beb8-2e77-7634-705e" type="rule"/>
         <infoLink id="6169-d539-802e-0a85" name="Turn on the Spot (Not applicable whilst towing)" hidden="false" targetId="0ce5-b33c-c10a-20fa" type="rule"/>
+        <infoLink id="05bd-8473-800e-ab0f" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="4a26-1a30-57d7-d0d7" name="Transports and Tows" hidden="false" targetId="5603-1d69-6627-f29f" primary="true"/>
@@ -3477,6 +3766,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aede-5cf2-3e32-55a1" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="73ac-8782-9b06-8def" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
           </costs>
@@ -3512,6 +3804,9 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="e51f-7fc5-98a7-94f4" name="Replace Forward-facing LMG with Anti-tank Rifle" hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="a307-a117-515f-03fd" name="Anti-tank Rifle" hidden="false" targetId="517a-2ffd-f191-bfc4" type="profile"/>
+              </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
               </costs>
@@ -3547,6 +3842,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8097-f994-53da-b67a" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="fe8f-faa9-c09f-90e4" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
           </costs>
