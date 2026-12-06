@@ -1,0 +1,4 @@
+source/*.pdf
+source/*.txt
+source/units.json
+__pycache__/
