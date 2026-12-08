@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from weapons import match, option_weapons  # noqa: E402
+import platoons as PL  # noqa: E402
 
 GST_NS = 'http://www.battlescribe.net/schema/gameSystemSchema'
 CAT_NS = 'http://www.battlescribe.net/schema/catalogueSchema'
@@ -26,37 +27,85 @@ FACTIONS = {
     'K47_Army-List_US_NOV_2026.txt': 'United States',
 }
 
-CATEGORIES = [
-    ('Heroes', ('Hero',)),
-    ('Headquarters', ('Company Commander', 'Platoon Commander', 'Commissar', 'Inspirational Officer',
-                      'Medic', 'Forward Observer')),
-    ('Infantry', ('Basic Infantry', 'Advanced Infantry', 'Specialist Infantry', 'Heroic Specialist Infantry')),
-    ('Infantry Teams', ('Machine Gun Team', 'Anti-tank Team', 'Sniper Team', 'Light Mortar Team', 'Mortar Team',
-                        'Flamethrower Team', 'Team Leader')),
-    ('Artillery and Anti-tank Guns', ('Anti-tank Gun', 'Field Artillery')),
-    ('Walkers', ('Scout Walker', 'Light Walker', 'Medium Walker', 'Heavy Walker', 'Super-heavy Walker')),
-    ('Tanks', ('Light Tank', 'Medium Tank', 'Heavy Tank', 'Super-heavy Tank')),
-    ('Emplacements', ('Medium Emplacement',)),
-    ('Armoured Cars and Anti-aircraft Vehicles', ('Armoured Car', 'Anti-aircraft Vehicle')),
-    ('Transports and Tows', ('Transport Vehicle',)),
-]
-
 GENERIC_NOTE = "See the Konflikt '47 rulebook."
 LIST_NOTE = 'See the {fac} army list (Warlord Games, November 2026).'
 PUBLIC = False
 WEAPONS = {}  # chart name -> profile, loaded from source/weapons.json
+RULEBOOK = {}  # rule name -> {'text', 'page', 'weapon'}, loaded from source/rulebook.json
+VEHICLE_SLOTS = ('Armoured Walker', 'Vehicle', 'Transport Vehicle or Tow')
+
+# Unit rule names as printed in the army lists -> the rulebook's name for the rule.
+RULE_ALIASES = {'Multi-Legged': 'Multi-legged', 'Two-legged': 'Two-Legged', 'Single-crew Walker': 'Single-Crew Walker',
+                'Medic': 'Medic', 'Gun Shield': 'Gun Shield', 'Team': 'Team Weapon', 'Anti-tank Gun': 'Anti-Tank Gun',
+                'Anti-Tank Launchers': 'Anti-tank Launchers'}
+
+
+def canon_rule(name, vehicle=False):
+    """(shared rule key, name to show) for a rule name from an army list or weapon chart.
+    'Deadly (3)' -> ('Deadly (X)', 'Deadly (3)'); 'Flak (Light Automatic Cannon)' -> ('Flak', ...)."""
+    shown = rule_key(name)
+    base = re.sub(r'\s*\(.*$', '', shown).strip()
+    m = re.match(r'^(Deadly|Tesla Arc|Corrosive)\s*\(', shown)
+    if m:
+        return {'Deadly': 'Deadly (X)', 'Tesla Arc': 'Tesla Arc (X)', 'Corrosive': 'Corrosive (DX)'}[m.group(1)], shown
+    if re.match(r'^HE\s*\(', shown):
+        return 'HE', shown
+    base = RULE_ALIASES.get(base, base)
+    if base == 'Fast' and vehicle:
+        return 'Fast (Vehicle)', shown
+    for k in RULEBOOK:
+        if k.lower() == base.lower():
+            return k, shown
+    return shown, shown
+
+
+def weapon_rule_links(special):
+    """Shared rule keys for a weapon's Special Rules column, e.g. 'Team, Fixed, HE (1")'."""
+    out = []
+    for part in re.split(r'[,;]', special or ''):
+        part = part.strip().rstrip('*').strip()
+        if not part or part in ('–', '-'):
+            continue
+        key, shown = canon_rule(part)
+        if key in RULEBOOK and key not in [k for k, _ in out]:
+            out.append((key, shown))
+    return out
+
+
+def rule_text(key):
+    r = RULEBOOK.get(key)
+    if not r:
+        return GENERIC_NOTE
+    if PUBLIC:
+        return f"See the Konflikt '47 rulebook, page {r['page']}."
+    return r['text']
 
 
 def weapon_id(name):
     return gid('weapon', name)
 
 
-def link_weapons(w, owner, names):
+def weapons_rules(names, skip=()):
+    """Weapon special rules (key, shown) for the given chart weapons, once each, leaving out keys in skip."""
+    out = []
+    for n in names:
+        for key, shown in weapon_rule_links(WEAPONS[n].get('Special Rules', '')):
+            if key not in skip and key not in [k for k, _ in out]:
+                out.append((key, re.sub(r'\s*\(.*$', '', shown) if key in ('HE', 'Tesla Arc (X)', 'Corrosive (DX)')
+                            else shown))
+    return out
+
+
+def link_weapons(w, owner, names, generic_rules):
     names = [n for n in names if n in WEAPONS]
     if names:
         w.open('infoLinks')
         for n in names:
             w.leaf('infoLink', id=gid(owner, 'wlink', n), name=n, hidden='false', targetId=weapon_id(n), type='profile')
+        for key, shown in weapons_rules(names):
+            generic_rules.add(key)
+            w.leaf('infoLink', id=gid(owner, 'wrule', key), name=shown, hidden='false', targetId=gid('grule', key),
+                   type='rule')
         w.close('infoLinks')
 
 
@@ -95,11 +144,11 @@ def title(name):
     return s[0].upper() + s[1:]
 
 
-def category_for(unit_type):
-    for cat, keys in CATEGORIES:
-        if any(unit_type.startswith(k) for k in keys):
-            return cat
-    return 'Infantry Teams'
+ALL_CATS = PL.SLOTS + PL.COUNTS
+
+
+def cat_id(name):
+    return gid('slot', name)
 
 
 def model_count(comp):
@@ -181,12 +230,90 @@ def write_profile(w, pid, name, ptype, ptype_name, chars, values):
     w.close('profile')
 
 
+ASSAULT_FORCE = gid('force', 'Assault Platoon')
+
+
+def write_force(w, p, company=False):
+    fid = gid('force', p['name'])
+    w.open('forceEntry', id=fid, name=p['name'], hidden='false')
+    if not company and p['name'] != 'Assault Platoon':
+        # only as many of each other Platoon type as there are Assault Platoons
+        w.open('modifiers')
+        w.open('modifier', type='increment', field=gid(fid, 'max-forces'), value='1')
+        w.open('repeats')
+        w.leaf('repeat', field='forces', scope='roster', value='1', percentValue='false', shared='true',
+               includeChildSelections='false', includeChildForces='true', childId=ASSAULT_FORCE, repeats='1',
+               roundUp='false')
+        w.close('repeats')
+        w.close('modifier')
+        w.close('modifiers')
+    w.open('constraints')
+    if company:
+        w.leaf('constraint', field='forces', scope='roster', value='1', percentValue='false', shared='true',
+               includeChildSelections='false', includeChildForces='true', id=gid(fid, 'max-forces'), type='max')
+    elif p['name'] != 'Assault Platoon':
+        w.leaf('constraint', field='forces', scope='roster', value='0', percentValue='false', shared='true',
+               includeChildSelections='false', includeChildForces='true', id=gid(fid, 'max-forces'), type='max')
+    w.close('constraints')
+    w.open('rules')
+    w.open('rule', id=gid(fid, 'rule'), name=p['name'], publicationId=gid('pub', 'rules'), page=str(p['page']),
+           hidden='false')
+    w.leaf('description', p['summary'])
+    w.close('rule')
+    if p['name'] == 'Assault Platoon':
+        for title_, text in PL.FORCE_NOTES:
+            w.open('rule', id=gid(fid, 'note', title_), name=title_, publicationId=gid('pub', 'rules'),
+                   page='166', hidden='false')
+            w.leaf('description', text)
+            w.close('rule')
+    w.close('rules')
+    cats = dict(p['cats'])
+    if company:
+        cats.setdefault('Company Commander', (0, None))
+        cats.setdefault('Hero', (0, None))
+    else:
+        cats.setdefault('Hero', (0, None))
+        cats.setdefault(PL.ANY_HERO, (0, 1))
+        if p.get('transport'):
+            cats.setdefault('Transport Vehicle or Tow', (0, 'per:' + p['transport']))
+            cats.setdefault(p['transport'], (0, None))
+    w.open('categoryLinks')
+    for cat, (mn, mx) in cats.items():
+        lid = gid(fid, 'link', cat)
+        w.open('categoryLink', id=lid, name=cat, hidden='false', targetId=cat_id(cat), primary='false')
+        per = isinstance(mx, str) and mx.startswith('per:')
+        if per:
+            w.open('modifiers')
+            w.open('modifier', type='increment', field=gid(lid, 'max'), value='1')
+            w.open('repeats')
+            w.leaf('repeat', field='selections', scope='force', value='1', percentValue='false', shared='true',
+                   includeChildSelections='true', includeChildForces='false', childId=cat_id(mx[4:]), repeats='1',
+                   roundUp='false')
+            w.close('repeats')
+            w.close('modifier')
+            w.close('modifiers')
+        if mn or mx is not None:
+            w.open('constraints')
+            if mn:
+                w.leaf('constraint', field='selections', scope='parent', value=mn, percentValue='false',
+                       shared='true', includeChildSelections='true', includeChildForces='false',
+                       id=gid(lid, 'min'), type='min')
+            if mx is not None:
+                w.leaf('constraint', field='selections', scope='parent', value=0 if per else mx,
+                       percentValue='false', shared='true', includeChildSelections='true',
+                       includeChildForces='false', id=gid(lid, 'max'), type='max')
+            w.close('constraints')
+        w.close('categoryLink')
+    w.close('categoryLinks')
+    w.close('forceEntry')
+
+
 def gen_gst(generic_rules):
     w = W()
     w.open('gameSystem', id=GAME_ID, name=GAME_NAME, revision=REVISION, battleScribeVersion='2.03',
            authorName='Community', xmlns=GST_NS)
-    w.leaf('readme', f'Generated from {SOURCE}. Weapon statistics and Platoon (Force Selection) rules are in '
-                     "the Konflikt '47 rulebook and are not included.")
+    w.leaf('readme', f"Generated from {SOURCE} and the Konflikt '47 rulebook (2025). Each Platoon is a force: "
+                     'add an Assault Platoon first, then any other Platoons and a Company Command.')
     w.open('publications')
     w.leaf('publication', id=gid('pub', 'lists'), name=SOURCE)
     w.leaf('publication', id=gid('pub', 'rules'), name="Konflikt '47 Rulebook (2025)")
@@ -205,36 +332,30 @@ def gen_gst(generic_rules):
         w.close('profileType')
     w.close('profileTypes')
     w.open('categoryEntries')
-    for cat, _ in CATEGORIES:
-        w.leaf('categoryEntry', id=gid('cat', cat), name=cat, hidden='false')
+    for cat in ALL_CATS:
+        w.leaf('categoryEntry', id=cat_id(cat), name=cat, hidden='false')
     w.close('categoryEntries')
     w.open('forceEntries')
-    w.open('forceEntry', id=gid('force', 'main'), name="Konflikt '47 Force", hidden='false')
-    w.open('rules')
-    w.open('rule', id=gid('rule', 'force-note'), name='Force Selection', hidden='false')
-    w.leaf('description', 'Platoon structure is not enforced: build Platoons using the Force Selection rules '
-                          "in the Konflikt '47 rulebook (pages 164-171).")
-    w.close('rule')
-    w.close('rules')
-    w.open('categoryLinks')
-    for cat, _ in CATEGORIES:
-        w.leaf('categoryLink', id=gid('force-cat', cat), name=cat, hidden='false', targetId=gid('cat', cat),
-               primary='false')
-    w.close('categoryLinks')
-    w.close('forceEntry')
+    write_force(w, PL.COMPANY_HQ, company=True)
+    for p in PL.PLATOONS:
+        write_force(w, p)
     w.close('forceEntries')
     w.open('sharedRules')
-    for r in sorted(generic_rules):
-        w.open('rule', id=gid('grule', r), name=r, publicationId=gid('pub', 'rules'), hidden='false')
-        w.leaf('description', GENERIC_NOTE)
+    for r in sorted(generic_rules | {k for k in RULEBOOK}):
+        w.open('rule', id=gid('grule', r), name=r, publicationId=gid('pub', 'rules'),
+               page=str(RULEBOOK[r]['page']) if r in RULEBOOK else None, hidden='false')
+        w.leaf('description', rule_text(r))
         w.close('rule')
     w.close('sharedRules')
     if WEAPONS:
         w.open('sharedProfiles')
         for n, wp in WEAPONS.items():
-            write_profile(w, weapon_id(n), n, PT_WEAPON, 'Weapon', WEAPON_CHARS,
-                          {'Range': wp['Range'], 'Shots': wp['Shots'], 'Pen': wp['Pen'],
-                           'Special Rules': wp['Special Rules']})
+            w.open('profile', id=weapon_id(n), name=n, hidden='false', typeId=PT_WEAPON, typeName='Weapon')
+            w.open('characteristics')
+            for c in WEAPON_CHARS:
+                w.leaf('characteristic', wp.get(c, ''), name=c, typeId=chars_id(PT_WEAPON, c))
+            w.close('characteristics')
+            w.close('profile')
         w.close('sharedProfiles')
     w.close('gameSystem')
     return w.text()
@@ -249,7 +370,11 @@ def gen_unit(w, fac, u, generic_rules, stats):
     name = title(u['name'])
     uid = gid(fac, 'unit', u['name'])
     utype = F.get('Unit Type', '')
-    cat = category_for(utype)
+    slot, counts = PL.slot_for(utype)
+    if slot is None:
+        print(f'WARNING {fac} {name}: no platoon slot for unit type {utype!r}', file=sys.stderr)
+        slot = 'Vehicle' if 'Vehicle' in utype or 'Tank' in utype else 'Specialist Infantry Squad'
+    vehicle = slot in VEHICLE_SLOTS
     qualities = F.get('Quality', [])
     pts = u['points']
     flat = pts.get('flat') if 'flat' in pts else (pts[qualities[0]] if len(qualities) == 1 and qualities[0] in pts else None)
@@ -296,14 +421,24 @@ def gen_unit(w, fac, u, generic_rules, stats):
     if generic or std_weapons:
         w.open('infoLinks')
         for r in generic:
-            k = rule_key(r['name'])
+            k, shown = canon_rule(r['name'], vehicle)
+            if k not in RULEBOOK:
+                print(f'WARNING {fac} {name}: rule {shown!r} is not in the rulebook', file=sys.stderr)
             generic_rules.add(k)
-            w.leaf('infoLink', id=gid(uid, 'info', k), name=k, hidden='false', targetId=gid('grule', k), type='rule')
+            w.leaf('infoLink', id=gid(uid, 'info', shown), name=shown, hidden='false', targetId=gid('grule', k),
+                   type='rule')
         for n in std_weapons:
             w.leaf('infoLink', id=gid(uid, 'wlink', n), name=n, hidden='false', targetId=weapon_id(n), type='profile')
+        unit_keys = {canon_rule(r['name'], vehicle)[0] for r in generic}
+        for key, shown in weapons_rules(std_weapons, skip=unit_keys):
+            generic_rules.add(key)
+            w.leaf('infoLink', id=gid(uid, 'wrule', key), name=shown, hidden='false', targetId=gid('grule', key),
+                   type='rule')
         w.close('infoLinks')
     w.open('categoryLinks')
-    w.leaf('categoryLink', id=gid(uid, 'cat'), name=cat, hidden='false', targetId=gid('cat', cat), primary='true')
+    w.leaf('categoryLink', id=gid(uid, 'cat'), name=slot, hidden='false', targetId=cat_id(slot), primary='true')
+    for c in counts:
+        w.leaf('categoryLink', id=gid(uid, 'cat', c), name=c, hidden='false', targetId=cat_id(c), primary='false')
     w.close('categoryLinks')
 
     # Children
@@ -353,7 +488,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
             w.leaf('constraint', field='selections', scope='parent', value=mx, percentValue='false', shared='true',
                    includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
             w.close('constraints')
-        link_weapons(w, oid, option_weapons(o['text']))
+        link_weapons(w, oid, option_weapons(o['text']), generic_rules)
         write_costs(w, cost)
         w.close('selectionEntry')
         stats['options'] += 1
@@ -362,6 +497,23 @@ def gen_unit(w, fac, u, generic_rules, stats):
         w.open('selectionEntry', id=oid, name=f'+1 {hs}', hidden='false', collective='false', import_='true',
                type='upgrade')
         write_costs(w, c or 0)
+        w.close('selectionEntry')
+    rule_names = {canon_rule(r['name'], vehicle)[0] for r in u.get('special_rules', [])}
+    if slot in ('Armoured Walker', 'Vehicle') and 'Command Vehicle' not in rule_names:
+        # Armoured and Armoured Walker Platoons, rulebook page 170
+        oid = gid(uid, 'platoon-command-vehicle')
+        generic_rules.add('Command Vehicle')
+        w.open('selectionEntry', id=oid, name='Platoon Command Vehicle (gains the Command Vehicle special rule)',
+               hidden='false', collective='false', import_='true', type='upgrade')
+        w.open('infoLinks')
+        w.leaf('infoLink', id=gid(oid, 'rule'), name='Command Vehicle', hidden='false',
+               targetId=gid('grule', 'Command Vehicle'), type='rule')
+        w.close('infoLinks')
+        w.open('constraints')
+        w.leaf('constraint', field='selections', scope='parent', value='1', percentValue='false', shared='true',
+               includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
+        w.close('constraints')
+        write_costs(w, 10)
         w.close('selectionEntry')
     # Squad upgrades: per-model cost x models (base + each additional model taken)
     base_models = model_count(F.get('Composition'))
@@ -385,7 +537,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
         w.leaf('constraint', field='selections', scope='parent', value='1', percentValue='false', shared='true',
                includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
         w.close('constraints')
-        link_weapons(w, oid, match(up['text']))
+        link_weapons(w, oid, match(up['text']), generic_rules)
         write_costs(w, per * base_models)
         w.close('selectionEntry')
         stats['upgrades'] += 1
@@ -422,7 +574,7 @@ def gen_unit(w, fac, u, generic_rules, stats):
                 oid = gid(uid, 'opt', o['text'])
                 w.open('selectionEntry', id=oid, name=o['text'], hidden='false', collective='false', import_='true',
                        type='upgrade')
-                link_weapons(w, oid, option_weapons(o['text']))
+                link_weapons(w, oid, option_weapons(o['text']), generic_rules)
                 write_costs(w, o.get('cost', 0))
                 w.close('selectionEntry')
                 stats['options'] += 1
@@ -458,6 +610,9 @@ def main(src, out):
     wpath = os.path.join(os.path.dirname(src), 'weapons.json')
     if os.path.exists(wpath):
         WEAPONS.update({x['name']: x for x in json.load(open(wpath, encoding='utf-8'))})
+    rpath = os.path.join(os.path.dirname(src), 'rulebook.json')
+    if os.path.exists(rpath):
+        RULEBOOK.update(json.load(open(rpath, encoding='utf-8')))
     generic = set()
     report = {}
     for f, fac in FACTIONS.items():

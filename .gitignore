@@ -3,3 +3,4 @@ source/*.txt
 source/units.json
 source/weapons.json
 __pycache__/
+source/rulebook.json
