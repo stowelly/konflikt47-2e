@@ -50,6 +50,7 @@
   </profileTypes>
   <categoryEntries>
     <categoryEntry id="0b2e-3bff-097f-11cc" name="Company Commander" hidden="false"/>
+    <categoryEntry id="7609-8ed8-b3aa-4552" name="Hero (may be Company Commander)" hidden="false"/>
     <categoryEntry id="cdcb-ad08-1637-e26e" name="Hero" hidden="false"/>
     <categoryEntry id="74c6-3af8-859b-9c6a" name="Platoon Commander" hidden="false"/>
     <categoryEntry id="488a-69b4-8000-b0b6" name="Basic Infantry Squad" hidden="false"/>
@@ -68,7 +69,6 @@
     <categoryEntry id="1721-338a-8927-1d90" name="Vehicle" hidden="false"/>
     <categoryEntry id="7e43-e078-b049-442f" name="Transport Vehicle or Tow" hidden="false"/>
     <categoryEntry id="612d-61d3-acea-4edf" name="Hero (any)" hidden="false"/>
-    <categoryEntry id="7609-8ed8-b3aa-4552" name="Hero (may be Company Commander)" hidden="false"/>
     <categoryEntry id="f38a-ff1d-f83f-ab35" name="Company Commander (any)" hidden="false"/>
     <categoryEntry id="1303-64d4-d799-23a5" name="Specialist or Advanced Infantry Squad" hidden="false"/>
     <categoryEntry id="9d97-ad5a-8d6f-0f7b" name="Basic or Advanced Infantry Squad" hidden="false"/>
@@ -79,28 +79,6 @@
     <categoryEntry id="40c9-4fbf-f7b5-8b6f" name="Infantry unit" hidden="false"/>
   </categoryEntries>
   <forceEntries>
-    <forceEntry id="de82-92a7-62b9-278c" name="Company Command" hidden="false">
-      <constraints>
-        <constraint field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="true" id="e49c-f93a-eede-e5c0" type="max"/>
-      </constraints>
-      <rules>
-        <rule id="7d30-028e-6192-e664" name="Company Command" publicationId="43a6-4c2e-2216-675b" page="166" hidden="false">
-          <description>A force can include a single Company Commander, who is not part of any Platoon. This can often be a Hero model or Rift unit, as indicated in the relevant Army List entries.</description>
-        </rule>
-      </rules>
-      <categoryLinks>
-        <categoryLink id="85d7-bee6-7269-d872" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="362c-fac1-99b5-03c3" type="min"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="81a3-43d1-f039-32cb" type="max"/>
-          </constraints>
-        </categoryLink>
-        <categoryLink id="fb73-160d-4211-8d3b" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="false">
-        </categoryLink>
-        <categoryLink id="8c4d-b904-e350-d700" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
-        </categoryLink>
-      </categoryLinks>
-    </forceEntry>
     <forceEntry id="a7c0-e941-ad0a-119e" name="Assault Platoon" hidden="false">
       <constraints>
       </constraints>
@@ -179,6 +157,8 @@
         </categoryLink>
         <categoryLink id="e05e-f830-da06-041f" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
         </categoryLink>
+        <categoryLink id="8484-3b3a-19e1-9c20" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
+        </categoryLink>
         <categoryLink id="279d-151a-23c8-e51a" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2c3f-cd77-fe6b-0d4d" type="max"/>
@@ -251,6 +231,8 @@
         </categoryLink>
         <categoryLink id="0c75-ffc4-22fb-1eea" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
         </categoryLink>
+        <categoryLink id="21fc-aeb4-2678-2484" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
+        </categoryLink>
         <categoryLink id="2bec-99ce-10fe-6012" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e612-f278-5ddf-63d3" type="max"/>
@@ -302,6 +284,8 @@
           </constraints>
         </categoryLink>
         <categoryLink id="dcda-0bff-e30b-e0f7" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
+        </categoryLink>
+        <categoryLink id="fbf8-d3a7-b74d-a67c" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
         </categoryLink>
         <categoryLink id="d3d8-22d4-139d-e42f" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
@@ -370,6 +354,8 @@
         </categoryLink>
         <categoryLink id="e435-f364-2670-c1cc" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
         </categoryLink>
+        <categoryLink id="e04b-359a-cec1-1eec" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
+        </categoryLink>
         <categoryLink id="fb6b-6a08-a2f6-afd9" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9358-d5bf-d958-4c9b" type="max"/>
@@ -425,6 +411,8 @@
           </constraints>
         </categoryLink>
         <categoryLink id="4525-4ec0-8555-b436" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
+        </categoryLink>
+        <categoryLink id="e525-f736-3331-9312" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
         </categoryLink>
         <categoryLink id="70fb-d6c7-6506-5d3f" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
@@ -493,6 +481,8 @@
           </constraints>
         </categoryLink>
         <categoryLink id="1532-21b3-3deb-9ecc" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
+        </categoryLink>
+        <categoryLink id="7d8d-d163-f47c-9a65" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
         </categoryLink>
         <categoryLink id="a30a-81a5-1974-6ce5" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
@@ -571,6 +561,8 @@
         </categoryLink>
         <categoryLink id="e6a3-f6f4-c596-fda6" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="false">
         </categoryLink>
+        <categoryLink id="4ed3-7b41-5750-c3f6" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
+        </categoryLink>
         <categoryLink id="f754-f85e-b04f-3997" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="ef18-3e08-0b4c-9d73" type="max"/>
@@ -589,6 +581,28 @@
           </constraints>
         </categoryLink>
         <categoryLink id="8308-f71b-6354-d562" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false">
+        </categoryLink>
+      </categoryLinks>
+    </forceEntry>
+    <forceEntry id="de82-92a7-62b9-278c" name="Company Command" hidden="false">
+      <constraints>
+        <constraint field="forces" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="true" id="e49c-f93a-eede-e5c0" type="max"/>
+      </constraints>
+      <rules>
+        <rule id="7d30-028e-6192-e664" name="Company Command" publicationId="43a6-4c2e-2216-675b" page="166" hidden="false">
+          <description>A force can include a single Company Commander, who is not part of any Platoon. This can often be a Hero model or Rift unit, as indicated in the relevant Army List entries.</description>
+        </rule>
+      </rules>
+      <categoryLinks>
+        <categoryLink id="85d7-bee6-7269-d872" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="362c-fac1-99b5-03c3" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="81a3-43d1-f039-32cb" type="max"/>
+          </constraints>
+        </categoryLink>
+        <categoryLink id="fb73-160d-4211-8d3b" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="false">
+        </categoryLink>
+        <categoryLink id="c6e8-c8e1-6790-4c0d" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false">
         </categoryLink>
       </categoryLinks>
     </forceEntry>

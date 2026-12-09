@@ -8,7 +8,7 @@ link's min/max is the platoon selector's limit.
 import re
 
 # Slot categories (primary). Order is the order New Recruit lists them in.
-SLOTS = ['Company Commander', 'Hero', 'Platoon Commander', 'Basic Infantry Squad', 'Advanced Infantry Squad',
+SLOTS = ['Company Commander', 'Hero (may be Company Commander)', 'Hero', 'Platoon Commander', 'Basic Infantry Squad', 'Advanced Infantry Squad',
          'Specialist Infantry Squad', 'Medic', 'Forward Observer', 'Sniper Team', 'Anti-tank Team',
          'Light Mortar Team', 'Mortar Team', 'Machine Gun Team', 'Flamethrower Team',
          'Field Artillery, Anti-aircraft, or Anti-tank Gun', 'Armoured Walker', 'Vehicle',
@@ -24,8 +24,8 @@ ARMOURED = 'Armoured Walker or Vehicle'
 INF_OR_ART = 'Infantry or Artillery unit'
 INF_UNIT = 'Infantry unit'
 HQ_SLOT = 'Company Commander (any)'
-HERO_CC = 'Hero (may be Company Commander)'
-COUNTS = [ANY_HERO, HERO_CC, HQ_SLOT, ADV_SPEC, BASIC_ADV, INF_SQUAD, MG_MORTAR, ARMOURED, INF_OR_ART, INF_UNIT]
+HERO_CC = 'Hero (may be Company Commander)'  # a slot: these Heroes can join a Platoon or lead Company Command
+COUNTS = [ANY_HERO, HQ_SLOT, ADV_SPEC, BASIC_ADV, INF_SQUAD, MG_MORTAR, ARMOURED, INF_OR_ART, INF_UNIT]
 
 
 def slot_for(unit_type):
@@ -33,7 +33,7 @@ def slot_for(unit_type):
     t = unit_type
     if t.startswith('Hero'):
         if 'Company Commander' in t:
-            return 'Hero', [ANY_HERO, HERO_CC, HQ_SLOT]
+            return HERO_CC, [ANY_HERO, HQ_SLOT]
         return 'Hero', [ANY_HERO]
     if t.startswith(('Company Commander', 'Commissar', 'Inspirational Officer')):
         return 'Company Commander', [HQ_SLOT]

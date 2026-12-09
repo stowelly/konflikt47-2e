@@ -46,9 +46,8 @@
         <infoLink id="2c7e-e776-3dae-44db" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="99e4-33cb-9cd8-16c7" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="true"/>
+        <categoryLink id="99e4-33cb-9cd8-16c7" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="true"/>
         <categoryLink id="77d4-c419-3886-f20f" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false"/>
-        <categoryLink id="059d-110c-f93a-1eaf" name="Hero (may be Company Commander)" hidden="false" targetId="7609-8ed8-b3aa-4552" primary="false"/>
         <categoryLink id="e6ec-ee60-010d-9018" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false"/>
       </categoryLinks>
       <selectionEntries>

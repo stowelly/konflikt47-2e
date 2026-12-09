@@ -271,9 +271,10 @@ def write_force(w, p, company=False):
     cats = dict(p['cats'])
     if company:
         cats.setdefault('Company Commander', (0, None))
-        cats.setdefault('Hero', (0, None))
+        cats.setdefault(PL.HERO_CC, (0, None))
     else:
         cats.setdefault('Hero', (0, None))
+        cats.setdefault(PL.HERO_CC, (0, None))
         cats.setdefault(PL.ANY_HERO, (0, 1))
         if p.get('transport'):
             cats.setdefault('Transport Vehicle or Tow', (0, 'per:' + p['transport']))
@@ -337,9 +338,9 @@ def gen_gst(generic_rules):
         w.leaf('categoryEntry', id=cat_id(cat), name=cat, hidden='false')
     w.close('categoryEntries')
     w.open('forceEntries')
-    write_force(w, PL.COMPANY_HQ, company=True)
-    for p in PL.PLATOONS:
+    for p in PL.PLATOONS:  # Assault Platoon first: New Recruit starts a list with the first force
         write_force(w, p)
+    write_force(w, PL.COMPANY_HQ, company=True)
     w.close('forceEntries')
     w.open('sharedRules')
     for r in sorted(generic_rules | {k for k in RULEBOOK}):
