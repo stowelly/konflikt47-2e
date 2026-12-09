@@ -11,7 +11,11 @@ free army lists published in **November 2026**:
 | `Soviet_Bloc.cat` | K47_Army-List_Soviet_NOV_2026 | 42 |
 | `United_States.cat` | K47_Army-List_US_NOV_2026 | 58 |
 
-Weapon profiles come from Warlord's free **Konflikt '47 Quick Reference** (7 October 2025, v2).
+Weapon profiles come from Warlord's free **Konflikt '47 Quick Reference** (7 October 2025, v2). Special rules text
+and the Force Selection (Platoon) rules come from the **Konflikt '47 rulebook** (2025).
+
+**This repository holds Warlord Games' rules text and must stay private.** The army lists are licensed for personal
+use only and the rulebook is a paid product. `./build.sh --public` builds a copy without the text.
 
 Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the repo, following the BSData template. Built from scratch, not from the first-edition BSData files.
 
@@ -22,23 +26,28 @@ Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the re
 - Hero statistics (Guts, Rift Mastery, Luck) and Rift Unit profiles (Rift dice and named enhancement)
 - Options with costs and limits: extra models (priced by the squad's quality), weapon swaps, and add-ons
 - Squad and team upgrades, priced per model: they include the base models plus each extra model taken
-- Army special rules, and each unit's special rules, by name
-- 58 weapon profiles (Range, Shots, Pen, Special Rules) from the Quick Reference charts. They're linked to each
-  unit's standard weapons and to the weapon each option adds (e.g. *Replace Rifle with SMG* shows the SMG)
+- Army special rules and each unit's own special rules, with their full text from the army list
+- Every rulebook special rule a unit or weapon uses (Fast, Fearless, Deadly (X), Recce, Team, HE, Tesla Arc and so
+  on, 55 in all) with its full text and page. Each unit lists the rules carried by its weapons too
+- 58 weapon profiles (Range, Shots, Pen, Special Rules) from the Quick Reference charts, plus close-combat weapons
+  (Combat Blade, Teeth and Claws, Talons…) and weapons printed only in the army lists (Energy Projections, Medium
+  Radium Cannon). They're linked to each unit's standard weapons and to the weapon each option adds
+- A unit's base models are counted (e.g. a Stahltruppen Squad is 3 models plus any extras)
+- **Platoons.** Each Platoon type is a force: Assault, Heavy Weapons, Artillery, Engineer, Armoured, Armoured Walker
+  and Recce Infantry Platoons, and Company Command. Each enforces its selector's minimums and maximums, one Hero per
+  Platoon, one Transport per Infantry (or Artillery) unit, and no more of any other Platoon type than Assault
+  Platoons. Walkers and vehicles have a *Platoon Command Vehicle* upgrade (+10) for Armoured Platoons.
 
-## Not in it yet (needs the rulebook)
+## Not in it yet
 
-- **Close-combat weapons** (Tesla Gauntlet, Combat Blades, claws and so on) and unit-specific weapons not in the
-  Quick Reference charts (e.g. Kimura's Energy Projections) are named in the unit profile only. The *Light*
-  Schienenkanone uses the Schienenkanone profile; the Panther's special rule covers the difference.
-- **Force Selection / Platoons.** The force has no platoon structure; the rulebook (pages 164–171) has the
-  rules. Each list's *Special Platoons* (e.g. the US Firefly Platoon) are not modelled either.
-- **Generic special rules** (Fast, Heavy, Flight, Tank Hunters…) link to a placeholder that points to the rulebook.
-- **Constraints the data doesn't enforce:** "No Mixed Quality" is followed for pricing but not checked, and
+- **Special Platoons** from each army list (e.g. the US Firefly Platoon, the Axis Totenrotte).
+- **Platoon rules the data doesn't check:** that Engineer Platoon squads have the Engineers rule, transport
+  capacity, Recce on Recce Platoon transports, and Heroes filling a Platoon Commander slot. Each Platoon's rule
+  text says what isn't checked.
+- **Other constraints:** "No Mixed Quality" is followed for pricing but not checked, and
   "(only if Engineers option taken)"-style dependencies and per-quality availability are not checked.
-- **Rules text.** The published data (`./build.sh --public`) names each rule and points to the army list instead
-  of copying Warlord's text, because the PDFs are licensed for personal use only. Run `./build.sh` without
-  `--public` to put the full text in a private copy for your own use.
+- **Walker Close Quarters**: arm-mounted weapons such as the Walker Combat Blade use the rulebook's Walker rules and
+  have no profile.
 
 ## Checks and releases
 
@@ -51,14 +60,17 @@ is being confirmed with the New Recruit community, so the repo has no release pa
 
 ## Rebuilding
 
-Needs `pdftotext` (poppler) and Python 3. Put the army list PDFs and the Quick Reference PDF in `source/`, then:
+Needs `pdftotext` (poppler), Python 3 and PyMuPDF (`pip install pymupdf`). Put the army list PDFs, the Quick
+Reference PDF and `Konflikt_47_Core_Rulebook_2025.pdf` in `source/`, then:
 
 ```bash
-./build.sh --public
+./build.sh            # full text, for this private repo
+./build.sh --public   # without Warlord's text
 ```
 
 Pipeline: `pdftotext -layout` → `tools/parse_lists.py` (PDF text → `source/units.json`) →
-`tools/parse_weapons.py` (Quick Reference → `source/weapons.json`) → `tools/generate.py` (JSON → `.gst`/`.cat`,
+`tools/parse_weapons.py` (Quick Reference → `source/weapons.json`) → `tools/parse_rulebook.py` (rulebook →
+`source/rulebook.json`, reading the two-column pages with `tools/rulebook_text.py`) → `tools/generate.py` (JSON → `.gst`/`.cat`,
 weapon names matched by `tools/weapons.py`) → `tools/validate.sh` (schema, then `tools/check_refs.py` for unique IDs and resolvable references, then
 `tools/simulate.py`, which prices sample builds from the XML and compares them with hand-totalled PDF costs).
 IDs come from a hash of each unit's and option's name, so they don't change between rebuilds; existing
@@ -68,4 +80,5 @@ rosters keep working when the points change.
 ### Fixes applied to the source
 
 - Japan, Flamethrower Team: the PDF prints the team's weapons under *Unit Type*. The parser sets the type to *Flamethrower Team*.
+- Rules beside a second column (Kimura's *Energy Projections – (See right)*) take their text from that column.
 - Japanese names: the PDF font drops macrons (*Onryō* comes out as "ONRYO-"). The generator fixes these names.

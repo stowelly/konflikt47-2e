@@ -141,7 +141,7 @@ def parse_rules(block):
         if not t:
             continue
         name, _, desc = t.partition(' – ')
-        if len(name) > 60:
+        if len(name) > 80:
             name, desc = t, ''
         rules.append({'name': name.strip(), 'text': desc.strip()})
     return rules
@@ -223,7 +223,23 @@ def parse_unit(lines, name, req_idx, end_idx):
         v['lines'] = out
     for k, v in sections.items():
         if k == 'SPECIAL RULES':
-            u['special_rules'] = parse_rules(v['lines'])
+            # A second column (e.g. HERO STATISTICS) can sit beside the rules and carry the text of
+            # rules marked '(See right)': split the block at that column and read it separately.
+            rm = re.search(r'\s{3,}(\S)', v['header'].rstrip()[len('SPECIAL RULES') + v['header'].find('SPECIAL RULES'):])
+            rcol = (v['header'].find('SPECIAL RULES') + len('SPECIAL RULES') + rm.start(1)) if rm else None
+            if rcol and re.search(r'–\s*\(See right\)', ' '.join(v['lines'])):
+                rcol -= 2  # the right column's text can start a little left of its heading
+                left = [l[:rcol] for l in v['lines']]
+                right = ' '.join(l[rcol:].strip() for l in v['lines'] if l[rcol:].strip())
+                right = re.sub(r'\b(Guts|Rift Mastery|Luck):\s*\d+', '', right)
+                u['special_rules'] = parse_rules(left)
+                for r in u['special_rules']:
+                    if r['text'].strip('() ').lower() == 'see right':
+                        m = re.search(re.escape(r['name']) + r'\s+–\s+(.*)$', right)
+                        if m:
+                            r['text'] = re.sub(r'\s+', ' ', m.group(1)).strip()
+            else:
+                u['special_rules'] = parse_rules(v['lines'])
         elif k.startswith('RIFT UNIT'):
             cond = re.search(r'\((.*)\)', k)
             rift = {'condition': cond.group(1).capitalize() if cond else None}

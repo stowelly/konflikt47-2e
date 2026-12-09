@@ -4,6 +4,17 @@ import re
 # (pattern, chart names). Longer, more specific patterns come first; each match masks its text so
 # e.g. "Assault Rifle" is not matched again as "Rifle".
 ALIASES = [
+    # Weapons defined in the army lists themselves rather than the Quick Reference (see EXTRA below).
+    (r'Medium Radium Cannons?', ['Medium Radium Cannon']),
+    (r'Energy Projections', ['Energy Projections']),
+    (r'Walker Combat Blades?', []),               # a Walker's Arm: rulebook Walker Close Quarters rules apply
+    (r'Teeth and Claws', ['Teeth and Claws']),
+    (r'(?:Close )?Combat Blades?', ['Combat Blade']),
+    (r'Medical Implements \(\+1 Pen', ['Medical Implements']),
+    (r'Various Close Combat Weapons', ['Various Close Combat Weapons']),
+    (r'Talons', ['Talons']),
+    (r'Teeth', ['Teeth']),
+    (r'Fists', ['Fists']),
     (r'Thompson M1X1/2s?', ['Thompson M1X1/2 (Normal)', 'Thompson M1X1/2 (E-Slug)']),
     (r'Schwarzlicht P 08SzL Luger', ['Schwarzlicht P 08SzL Luger']),
     (r'Schwarzlicht MP 40SzL Schmeisser', ['Schwarzlicht MP 40SzL Schmeisser']),
@@ -53,6 +64,21 @@ ALIASES = [
     (r'Pistols?', ['Pistol']),
     (r'Rifles?', ['Rifle']),
 ]
+CQ = 'Close Quarters only'
+# name -> profile, for weapons printed in the army lists (November 2026); Pen is the Close Quarters bonus.
+EXTRA = {
+    'Medium Radium Cannon': {'Range': '30"', 'Shots': '1', 'Pen': '+5',
+                             'Special Rules': 'Team, Fixed, Anti-tank Gun, HE (1"), Rift Weapon; Corrosive D3'},
+    'Energy Projections': {'Range': '6"', 'Shots': '3', 'Pen': '+3', 'Special Rules': 'Assault, Rift Weapon'},
+    'Combat Blade': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
+    'Teeth and Claws': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+2', 'Special Rules': CQ},
+    'Teeth': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
+    'Talons': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
+    'Medical Implements': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
+    'Various Close Combat Weapons': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
+    'Fists': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '–', 'Special Rules': CQ + '; no Pen bonus'},
+}
+
 COMPILED = [(re.compile(r'\b(?:' + p + r')(?![\w-])', re.I), names) for p, names in ALIASES]
 
 

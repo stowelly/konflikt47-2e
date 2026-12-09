@@ -10,7 +10,7 @@ import sys
 from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from weapons import match, option_weapons  # noqa: E402
+from weapons import EXTRA as EXTRA_WEAPONS, match, option_weapons  # noqa: E402
 import platoons as PL  # noqa: E402
 
 GST_NS = 'http://www.battlescribe.net/schema/gameSystemSchema'
@@ -32,6 +32,7 @@ LIST_NOTE = 'See the {fac} army list (Warlord Games, November 2026).'
 PUBLIC = False
 WEAPONS = {}  # chart name -> profile, loaded from source/weapons.json
 RULEBOOK = {}  # rule name -> {'text', 'page', 'weapon'}, loaded from source/rulebook.json
+ARMY_RULES = {}  # faction -> {army rule name}
 VEHICLE_SLOTS = ('Armoured Walker', 'Vehicle', 'Transport Vehicle or Tow')
 
 # Unit rule names as printed in the army lists -> the rulebook's name for the rule.
@@ -45,7 +46,7 @@ def canon_rule(name, vehicle=False):
     'Deadly (3)' -> ('Deadly (X)', 'Deadly (3)'); 'Flak (Light Automatic Cannon)' -> ('Flak', ...)."""
     shown = rule_key(name)
     base = re.sub(r'\s*\(.*$', '', shown).strip()
-    m = re.match(r'^(Deadly|Tesla Arc|Corrosive)\s*\(', shown)
+    m = re.match(r'^(Deadly|Tesla Arc|Corrosive)\s*(?:\(|D?\d)', shown)
     if m:
         return {'Deadly': 'Deadly (X)', 'Tesla Arc': 'Tesla Arc (X)', 'Corrosive': 'Corrosive (DX)'}[m.group(1)], shown
     if re.match(r'^HE\s*\(', shown):
@@ -153,7 +154,7 @@ def cat_id(name):
 
 def model_count(comp):
     # Count leading quantities ("1 NCO and 5 Soldiers"), not designations like "Grade 1" or "Mk 2".
-    nums = [int(n) for n in re.findall(r'(?<!Grade )(?<!Mk )(?<!Type )\b(\d+)\b', comp or '')]
+    nums = [int(n) for n in re.findall(r'(?<!Grade )(?<!Mk )(?<!Type )\b(\d+)(?:x)?\b', comp or '')]
     return sum(nums) if nums else 1
 
 
@@ -407,8 +408,16 @@ def gen_unit(w, fac, u, generic_rules, stats):
         write_profile(w, gid(uid, 'rift'), 'Rift Unit', PT_RIFT, 'Rift Unit', RIFT_CHARS, r)
     w.close('profiles')
     # Rules
-    inline = [r for r in u.get('special_rules', []) if r['text']]
-    generic = [r for r in u.get('special_rules', []) if not r['text']]
+    rules = []
+    for r in u.get('special_rules', []):
+        m = re.match(r'^(.+?) \((.{25,})\)$', r['name'])
+        if not r['text'] and m and canon_rule(m.group(1), vehicle)[0] not in RULEBOOK \
+                and m.group(1) not in ARMY_RULES.get(fac, {}):
+            # 'Light Schienenkanone (A Schienenkanone mounted on a Panther may not be Overloaded)'
+            r = {'name': m.group(1), 'text': m.group(2).rstrip('.') + '.'}
+        rules.append(r)
+    inline = [r for r in rules if r['text']]
+    generic = [r for r in rules if not r['text']]
     if inline:
         w.open('rules')
         for r in inline:
@@ -421,6 +430,13 @@ def gen_unit(w, fac, u, generic_rules, stats):
     if generic or std_weapons:
         w.open('infoLinks')
         for r in generic:
+            base = re.sub(r'\s*\(.*$', '', r['name']).strip()
+            army = next((a for a in ARMY_RULES.get(fac, {}) if a.lower() == base.lower()), None)
+            if army:
+                # an army special rule, e.g. the British 'Computational Systems'
+                w.leaf('infoLink', id=gid(uid, 'info', r['name']), name=r['name'], hidden='false',
+                       targetId=gid(fac, 'army-rule', army), type='rule')
+                continue
             k, shown = canon_rule(r['name'], vehicle)
             if k not in RULEBOOK:
                 print(f'WARNING {fac} {name}: rule {shown!r} is not in the rulebook', file=sys.stderr)
@@ -458,6 +474,19 @@ def gen_unit(w, fac, u, generic_rules, stats):
                 key = 'Replace ' + m.group(1)
         (grouped.setdefault(key, []) if key else simple).append(o)
     w.open('selectionEntries')
+    if not vehicle:
+        # the models the unit comes with, so New Recruit counts base + additional models
+        n = model_count(F.get('Composition'))
+        bid = gid(uid, 'base-models')
+        w.open('selectionEntry', id=bid, name=F.get('Composition') or name, hidden='false', collective='false',
+               import_='true', type='model')
+        w.open('constraints')
+        for kind in ('min', 'max'):
+            w.leaf('constraint', field='selections', scope='parent', value=n, percentValue='false', shared='true',
+                   includeChildSelections='false', includeChildForces='false', id=gid(bid, kind), type=kind)
+        w.close('constraints')
+        write_costs(w, 0)
+        w.close('selectionEntry')
     for o in simple:
         oid = gid(uid, 'opt', o['text'])
         is_add = re.match(r'^(Additional|Accompanied|Add up to)', o['text']) and o.get('per_model')
@@ -505,14 +534,14 @@ def gen_unit(w, fac, u, generic_rules, stats):
         generic_rules.add('Command Vehicle')
         w.open('selectionEntry', id=oid, name='Platoon Command Vehicle (gains the Command Vehicle special rule)',
                hidden='false', collective='false', import_='true', type='upgrade')
-        w.open('infoLinks')
-        w.leaf('infoLink', id=gid(oid, 'rule'), name='Command Vehicle', hidden='false',
-               targetId=gid('grule', 'Command Vehicle'), type='rule')
-        w.close('infoLinks')
         w.open('constraints')
         w.leaf('constraint', field='selections', scope='parent', value='1', percentValue='false', shared='true',
                includeChildSelections='false', includeChildForces='false', id=gid(oid, 'max'), type='max')
         w.close('constraints')
+        w.open('infoLinks')
+        w.leaf('infoLink', id=gid(oid, 'rule'), name='Command Vehicle', hidden='false',
+               targetId=gid('grule', 'Command Vehicle'), type='rule')
+        w.close('infoLinks')
         write_costs(w, 10)
         w.close('selectionEntry')
     # Squad upgrades: per-model cost x models (base + each additional model taken)
@@ -591,6 +620,7 @@ def gen_cat(fac, data, generic_rules, stats):
     w.open('catalogue', id=gid('cat-file', fac), name=fac, revision=REVISION, battleScribeVersion='2.03',
            library='false', gameSystemId=GAME_ID, gameSystemRevision=REVISION, authorName='Community',
            xmlns=CAT_NS)
+    ARMY_RULES[fac] = {r['name'] for r in data['army_rules']}
     w.open('selectionEntries')
     for u in data['units']:
         gen_unit(w, fac, u, generic_rules, stats)
@@ -610,6 +640,8 @@ def main(src, out):
     wpath = os.path.join(os.path.dirname(src), 'weapons.json')
     if os.path.exists(wpath):
         WEAPONS.update({x['name']: x for x in json.load(open(wpath, encoding='utf-8'))})
+    if WEAPONS:
+        WEAPONS.update({n: dict(name=n, **p) for n, p in EXTRA_WEAPONS.items()})
     rpath = os.path.join(os.path.dirname(src), 'rulebook.json')
     if os.path.exists(rpath):
         RULEBOOK.update(json.load(open(rpath, encoding='utf-8')))

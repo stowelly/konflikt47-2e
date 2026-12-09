@@ -27,37 +27,46 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">4 (including Rift Mastery)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Shinobi Kūkan no Tatsujin (Master of Shinobi Space). See page 5. Onryō Chōyaku (Onryō Leap). See page 5.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Energy Projections increased to +4 Pen (Shooting and Close Quarters).</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Loses Incorporeality special rule. All Shinobi Shadows in play are immediately removed.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
         <rule id="a045-8d34-13ca-3ca4" name="Energy Projections" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
-        </rule>
-        <rule id="edca-f73f-1aee-4150" name="Fearless Energy Projections" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
-        </rule>
-        <rule id="b976-0691-8845-4e5f" name="Horror to make use of the Energy Projections" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Kimura Tadaaki must exhaust a Rift Die in order to make a shooting attack using Energy Projections. In Close Quarters, he must exhaust a Rift Die to make use of the Energy Projections – note that if he does the effect lasts for a the entirety of a single Close Quarters sequence (i.e., a maximum of two rounds of Close Quarters). If he does not, he makes attacks as normal (i.e., three attacks total with no Penetration Modifier).</description>
         </rule>
         <rule id="f0a2-e468-bd9f-37d4" name="Incorporeality" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Kimura Tadaaki always receives a 3+ 'Incorporeality' save against any damage, which cannot be modified in any way. Kimura Tadaaki receives no benefits from being in Cover.</description>
         </rule>
       </rules>
       <infoLinks>
-        <infoLink id="945a-b568-49c2-1830" name="Deadly (3)" hidden="false" targetId="adff-5098-931a-044c" type="rule"/>
+        <infoLink id="945a-b568-49c2-1830" name="Deadly (3)" hidden="false" targetId="7eac-9eeb-685e-5856" type="rule"/>
         <infoLink id="4ac7-3777-23bd-7742" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
-        <infoLink id="d07a-4bdd-a2c6-6123" name="Fieldcraft Projections. In Close Quarters, he must exhaust a Rift Die" hidden="false" targetId="0bfc-4927-92cb-0b9e" type="rule"/>
+        <infoLink id="1e35-7ee9-26fb-c9fd" name="Fearless" hidden="false" targetId="1b90-ef1f-d5d6-abbb" type="rule"/>
+        <infoLink id="d58c-37f9-18a2-5cad" name="Fieldcraft" hidden="false" targetId="4a43-b4ae-67fd-f22c" type="rule"/>
+        <infoLink id="91ea-e626-d68b-5551" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
         <infoLink id="7303-5328-95df-5c44" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="b806-66ec-fbb4-2553" name="Energy Projections" hidden="false" targetId="53bc-ba42-a903-9f66" type="profile"/>
+        <infoLink id="860a-d0a4-2e91-8e12" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+        <infoLink id="5851-f886-fa55-5faa" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="d9b5-0d06-0e43-c323" name="Heroes" hidden="false" targetId="9742-c8cb-be5c-c609" primary="true"/>
+        <categoryLink id="d9b5-0d06-0e43-c323" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="true"/>
+        <categoryLink id="48cf-05e2-d614-08bf" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="adfc-7394-4335-1be5" name="1 Empire of Japan Hero" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5003-5e08-3a56-0bce" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4858-fe45-7e4b-0b64" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="159"/>
@@ -83,9 +92,19 @@
         <infoLink id="04e6-a26d-f131-8f0f" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c2be-9151-d400-5314" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="c2be-9151-d400-5314" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="true"/>
+        <categoryLink id="249a-489d-2ed9-e3e6" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="d62b-d8ef-ad70-50c2" name="1 Officer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cfde-afd3-cfe0-1f36" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="157f-2190-3ec1-0ff6" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="2ede-e59e-50f4-e6a1" name="Additional Soldiers with Pistols (No Mixed Quality)" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -121,6 +140,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="4fa8-ad57-e295-76d5" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="6daa-7ebc-a5a7-6409" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -130,6 +150,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="52f2-6261-d182-d85d" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="1a3a-12c2-9890-58d1" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -147,6 +170,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="0590-87a8-8580-6f58" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="e1d7-a02d-f552-c9ec" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="c329-d4a7-e088-9e11" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -218,17 +243,29 @@
       <infoLinks>
         <infoLink id="ced0-1fe8-3344-a5d3" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="fba8-df02-2c81-7128" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="0821-6078-7c77-c1b2" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="5123-9b81-6e3a-4e26" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="5123-9b81-6e3a-4e26" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="true"/>
+        <categoryLink id="b707-a337-f69b-191e" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="009d-f986-ad90-60d6" name="1 Officer in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cbbf-a6de-2bdc-84b9" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3f8d-ddbf-874c-4b98" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="c545-55ed-622d-a3d2" name="Additional Soldiers in Battle-Frame Grade 1 Heavy Powered Armour armed with SMGs" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="73a5-2eb8-7b3a-0400" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="957d-0a24-81c6-3d1a" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="c3d6-48f4-eefd-6350" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="22"/>
@@ -240,6 +277,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="b56d-0af8-9c6f-d422" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="8800-87c9-6013-8b3c" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -249,6 +287,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a435-e23f-20c2-8527" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0b14-e895-db03-b9c1" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -266,6 +307,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="90e8-d55c-4cf5-1f45" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="c58a-1191-58a2-2058" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="82d6-3bf4-fd0c-75db" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -327,20 +370,34 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="50c0-51c9-1cbe-29cb" name="Deadly (2)" hidden="false" targetId="0a5a-192c-a9c6-f300" type="rule"/>
+        <infoLink id="50c0-51c9-1cbe-29cb" name="Deadly (2)" hidden="false" targetId="7eac-9eeb-685e-5856" type="rule"/>
         <infoLink id="912c-1c4e-43e5-36ae" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="6260-8018-0e8d-075c" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="1356-7bcc-b6ce-b86e" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+        <infoLink id="d852-d2c4-ec39-7fbf" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="0a20-c408-93ba-edde" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="0a20-c408-93ba-edde" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="true"/>
+        <categoryLink id="cf44-19e1-066e-c877" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="56dc-bb77-8cca-45d0" name="1 Officer in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b47b-76a7-887c-c1cf" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9429-f5e9-7b71-a15b" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="e58c-0fb9-5bba-a8ec" name="Additional Soldiers in Assault-Frame Grade 1 Heavy Powered Armour armed with SMGs and Combat Blades" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7eb5-2d33-cbfa-f143" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="360d-0cfc-b024-9c1d" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="8835-42c6-77c9-ebfe" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+            <infoLink id="e6c9-5665-b40e-2454" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="26"/>
@@ -352,6 +409,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="6e0f-88b5-4e66-887e" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="7579-a41b-aba6-01e2" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -370,6 +428,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="7b3f-0f40-d183-a6df" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="bb1f-0a1f-0b77-d380" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="ef77-b557-1385-df4d" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -434,9 +494,20 @@
         <infoLink id="5794-4c83-aed0-d3a8" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="772b-66ff-59ab-d5a3" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="772b-66ff-59ab-d5a3" name="Platoon Commander" hidden="false" targetId="74c6-3af8-859b-9c6a" primary="true"/>
+        <categoryLink id="18db-7fca-7d64-3e89" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="2df4-b4cb-7042-ae7f" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="f187-8da7-4d27-eafe" name="1 Officer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9743-5509-9302-cabc" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="24d7-006d-1bbe-0987" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="006e-4cc9-22c5-0f54" name="Additional Soldiers armed with Pistols (No Mixed Quality)" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -472,6 +543,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="cef2-7132-774c-f65e" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="836e-07ad-fffc-19f0" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -481,6 +553,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="501c-bf32-148b-1ab5" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="9a6f-9104-0910-5d9b" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -498,6 +573,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="39e8-8c23-cd53-c066" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="4295-96d0-5a36-1cf5" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="22fc-c322-e51f-170c" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -569,17 +646,30 @@
       <infoLinks>
         <infoLink id="952f-abe5-2bed-bf88" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="c082-2e1c-d888-3e84" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="dfc4-66cc-4cc7-9aee" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="aa54-3d35-078c-1244" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="aa54-3d35-078c-1244" name="Platoon Commander" hidden="false" targetId="74c6-3af8-859b-9c6a" primary="true"/>
+        <categoryLink id="4025-9bb1-aa4b-4e38" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="5200-26e0-ca7d-0969" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="5b6f-4012-3fe0-013a" name="1 Officer in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ea23-76e0-e12b-215d" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="46f7-a989-98cb-94c1" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="64cf-63b0-f23e-ce99" name="Additional Soldiers in Battle-Frame Grade 1 Heavy Powered Armour armed with SMGs" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d053-2333-2538-1dec" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="6241-1857-2f97-98cc" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="17bd-d45a-0f14-7963" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="22"/>
@@ -591,6 +681,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="f383-0a10-30ca-3f18" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="eaa0-efaa-430e-74c4" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -600,6 +691,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="43b3-ce95-278e-1ac5" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="0164-5611-50f4-c772" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -617,6 +711,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="c9bd-543b-f195-c15e" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="5d8a-129d-1b22-896b" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="0c5c-a38d-3f5b-5e0c" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -678,20 +774,35 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="f5ca-068e-7301-c08e" name="Deadly (2)" hidden="false" targetId="0a5a-192c-a9c6-f300" type="rule"/>
+        <infoLink id="f5ca-068e-7301-c08e" name="Deadly (2)" hidden="false" targetId="7eac-9eeb-685e-5856" type="rule"/>
         <infoLink id="3887-5707-a568-1cb7" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="63b7-83ac-d90d-cad7" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="dd1a-111d-8908-2522" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+        <infoLink id="97d6-4497-bddf-85df" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="d89b-4db2-3c3a-6d21" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="d89b-4db2-3c3a-6d21" name="Platoon Commander" hidden="false" targetId="74c6-3af8-859b-9c6a" primary="true"/>
+        <categoryLink id="899c-31d8-e52c-5482" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="bfeb-3bc6-1878-8a8a" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="8875-2d39-c527-064d" name="1 Officer in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f26a-ebb8-8798-8097" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0147-a44e-eefe-d329" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="2405-9674-88eb-1448" name="Additional Soldiers in Assault-Frame Grade 1 Heavy Powered Armour armed with SMGs and Combat Blades" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6278-a519-b0d8-e848" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="80ef-0950-1e44-e6be" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="9ff7-998a-e344-441b" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+            <infoLink id="a90e-611e-49d7-45be" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="26"/>
@@ -703,6 +814,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="06cc-661b-fa8b-c3d8" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="9de1-1e42-4406-8b8d" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -721,6 +833,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="7f9f-9b80-8ffc-79e5" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="d075-101d-9395-4f98" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="c683-2bef-da22-0c5a" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -784,9 +898,9 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if carrying Type 10 Shiboru Rifles - see Konflikt '47 Rulebook, Page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Infiltration Platoon Commander may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Infiltration Platoon Commander may set up again anywhere on the table that is at least 6” from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Infiltration Platoon Commander may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Deadly (2) special rule.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
@@ -798,17 +912,32 @@
         <infoLink id="60e8-4289-b5d9-2068" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
         <infoLink id="0e49-6494-77ed-17a0" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
         <infoLink id="c29b-af5f-ed8c-315d" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+        <infoLink id="0824-4064-9a5d-a87a" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="7628-3586-e577-46be" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="77c7-207b-1791-79f4" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="77c7-207b-1791-79f4" name="Platoon Commander" hidden="false" targetId="74c6-3af8-859b-9c6a" primary="true"/>
+        <categoryLink id="ac7c-c906-e7d5-071c" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="e38d-3f8a-372d-f6ce" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="1900-3dfd-7721-19a1" name="1 Specialist Officer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="185d-3161-7dbf-5c11" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1429-b7b1-2195-0e6b" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="807d-36bc-db29-18f8" name="Additional Ghost Attack Soldiers armed with Type 10 Shiboru Rifles" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="16bd-974b-b860-79a5" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="949b-ea99-8060-3293" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+            <infoLink id="193a-e656-6282-fac0" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="62a5-dc1a-1794-cc2b" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
@@ -820,6 +949,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="31d1-fb13-669d-7f4a" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="b517-3962-e8fb-a833" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="-4"/>
@@ -829,6 +959,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5d6f-0179-3560-adf6" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="2189-2039-956f-7555" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -846,6 +979,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="a501-673e-8a61-5e20" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="72fc-5352-1ebe-1000" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="53ab-8597-4dd3-d665" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -911,9 +1046,20 @@
         <infoLink id="fa59-c68d-3d62-e591" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="94b5-22d5-2864-5691" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="94b5-22d5-2864-5691" name="Medic" hidden="false" targetId="5288-9167-c78c-02a4" primary="true"/>
+        <categoryLink id="6f6f-402c-69bf-8d35" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="7a8c-2989-d478-29df" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="21ff-166c-ff89-dbba" name="1 Medic" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13c2-1e1c-f6e5-85df" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0b91-33a4-7a76-a021" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="300d-c67d-97d9-9966" name="Additional Soldiers armed with Pistols" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -949,6 +1095,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="204c-d073-3966-51ac" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="1cfe-6b7b-a2be-f03f" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -1000,9 +1147,20 @@
         <infoLink id="f57c-ebb6-b19b-bc04" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="982a-f416-fee2-5ef6" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="982a-f416-fee2-5ef6" name="Forward Observer" hidden="false" targetId="6210-b2fc-d60f-61fd" primary="true"/>
+        <categoryLink id="7368-52d4-5611-0d31" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="2570-5c46-7f51-d560" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="2172-ecb9-ebde-78c6" name="1 Artillery Forward Observer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="34b3-add5-4b81-026a" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d0c4-4efa-c262-0195" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="d4e9-9387-f3c4-37ff" name="Additional Soldiers armed with Pistols" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -1038,6 +1196,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="6259-6618-921a-e320" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="2ac7-89bb-c797-954d" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -1089,9 +1248,20 @@
         <infoLink id="cf2f-4bad-0a06-7e18" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="44d2-8f4c-422a-3607" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="44d2-8f4c-422a-3607" name="Forward Observer" hidden="false" targetId="6210-b2fc-d60f-61fd" primary="true"/>
+        <categoryLink id="38b9-9050-b019-0a19" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="5d72-aa64-c908-641f" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="4108-9502-ae4b-592f" name="1 Air Force Forward Observer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2bad-1f59-2033-dcf6" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="68dd-4532-cf73-8793" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="a4fb-152a-1de1-679e" name="Additional Soldiers armed with Pistols" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -1127,6 +1297,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="4ec0-de8b-6e59-56bb" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="bf2f-19d4-3a61-2d27" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -1175,19 +1346,29 @@
       </profiles>
       <rules>
         <rule id="06e7-c6da-f7c4-3b99" name="HQ Choice" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>An Assault Platoon may include 0–1 Kempeitai Inspirational Officer.</description>
         </rule>
         <rule id="8137-ee09-06e4-4093" name="Strict Discipline" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Friendly units within 6" of a Kempeitai Officer may re-roll failed Order Tests. Furthermore, when a friendly Empire of Japan unit within 6" of a Kempeitai Officer rolls for the Green special rule, it may re-roll the D6.</description>
         </rule>
       </rules>
       <infoLinks>
         <infoLink id="f609-eb92-0c55-f699" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="9927-5ace-747a-2eb6" name="Headquarters" hidden="false" targetId="2766-5792-6715-87ac" primary="true"/>
+        <categoryLink id="9927-5ace-747a-2eb6" name="Company Commander" hidden="false" targetId="0b2e-3bff-097f-11cc" primary="true"/>
+        <categoryLink id="eb0b-2fe6-d7d3-cfe2" name="Company Commander (any)" hidden="false" targetId="f38a-ff1d-f83f-ab35" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="ddb1-5eb2-4271-7d9c" name="1 Inspirational Officer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a50b-dd16-10f9-b4f9" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4adc-46db-6e18-e939" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="e454-1819-067a-5cdb" name="Additional Soldiers armed with Pistols (No Mixed Quality)" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="12">
@@ -1223,6 +1404,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="fbbf-b63f-e0b9-ea7d" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="f1f6-3d6d-d060-47e1" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -1232,6 +1414,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ddb6-e7d2-3822-a77e" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="63b1-f4d5-5ba6-9c40" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -1286,9 +1471,22 @@
         <infoLink id="550f-5de9-7b14-2a13" name="Rifle" hidden="false" targetId="b7ad-b1ca-d7ed-0ec7" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="1976-b716-90eb-63f2" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="1976-b716-90eb-63f2" name="Basic Infantry Squad" hidden="false" targetId="488a-69b4-8000-b0b6" primary="true"/>
+        <categoryLink id="2278-951c-5fdf-9635" name="Basic or Advanced Infantry Squad" hidden="false" targetId="9d97-ad5a-8d6f-0f7b" primary="false"/>
+        <categoryLink id="36da-e047-2955-86bc" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="b12e-1990-dc5b-bb99" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="b197-df87-b7ae-aadc" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="574f-7f64-cff5-c96b" name="1 NCO and 6 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="7" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0f79-3b49-6978-7e00" type="min"/>
+            <constraint field="selections" scope="parent" value="7" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="49c4-69af-6a2c-31ea" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="9bdc-4cd3-75e6-009e" name="Additional Soldiers (No Mixed Quality)" hidden="false" collective="false" import="true" type="model">
           <modifiers>
             <modifier type="set" field="04d6-9444-c218-8681" value="7">
@@ -1315,6 +1513,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="5a8f-3231-936c-b5aa" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="c2a1-fa2f-654e-faec" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="4"/>
@@ -1326,6 +1525,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="fc90-3a52-7d1c-20e0" name="Rifle Grenade" hidden="false" targetId="2663-0625-487c-8979" type="profile"/>
+            <infoLink id="bc80-9e39-c93e-cebd" name="Indirect Fire" hidden="false" targetId="133b-054f-8db9-43fb" type="rule"/>
+            <infoLink id="1a7d-d299-8665-cb38" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="6"/>
@@ -1337,6 +1538,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="b3c7-b936-e4be-d00b" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="544a-edc5-674e-c44b" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
@@ -1348,6 +1550,9 @@
           </constraints>
           <infoLinks>
             <infoLink id="4634-2045-7c00-4681" name="Light Mortar" hidden="false" targetId="d0b5-2a45-625c-989b" type="profile"/>
+            <infoLink id="2c0f-d2fc-af4a-781b" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="dcae-30ba-31fa-fb8d" name="Indirect Fire" hidden="false" targetId="133b-054f-8db9-43fb" type="rule"/>
+            <infoLink id="67cf-054e-4a66-7b20" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
@@ -1359,6 +1564,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="5c0a-c65a-fab6-366a" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+            <infoLink id="f82e-fca0-5c72-52c2" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="765e-81f3-d2b2-7667" name="Flamethrower" hidden="false" targetId="83a1-4a21-e20e-a086" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
@@ -1368,6 +1575,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="acfd-c119-5027-d70a" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="b200-49e9-21dc-9449" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -1385,6 +1595,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="58eb-aac2-cef5-35e6" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="e08a-be4c-dff4-1cee" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="8f27-3709-b12c-4e21" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="35"/>
@@ -1516,16 +1728,31 @@
       </profiles>
       <rules>
         <rule id="0ee2-2211-f6bf-0dc5" name="Only Human" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Unlike other Rift units, a Shiboru Rifle Squad can benefit from the presence of a nearby Medic.</description>
         </rule>
       </rules>
       <infoLinks>
         <infoLink id="972f-5ed3-b10f-a213" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+        <infoLink id="6f82-218b-bc22-102e" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="a16e-3116-d44d-79b9" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="6b54-5620-a6d9-75ef" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="6b54-5620-a6d9-75ef" name="Basic Infantry Squad" hidden="false" targetId="488a-69b4-8000-b0b6" primary="true"/>
+        <categoryLink id="7fda-7732-57e1-1c5f" name="Basic or Advanced Infantry Squad" hidden="false" targetId="9d97-ad5a-8d6f-0f7b" primary="false"/>
+        <categoryLink id="7f2f-8179-59f8-4d3a" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="d00b-27bf-666b-2601" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="7c40-3f6f-09a8-800c" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="ab1d-5025-75cb-8637" name="1 NCO and 6 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="7" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="be0f-480f-57ce-0f6f" type="min"/>
+            <constraint field="selections" scope="parent" value="7" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="05d7-77b6-07b5-76f4" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="0de1-6030-e979-668b" name="Additional Soldiers" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a64f-6cdb-269d-a3ab" type="max"/>
@@ -1538,6 +1765,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="77db-6f08-47cc-a31b" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="ea18-56ec-ca10-1518" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -1555,6 +1785,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="3820-0c5a-98c0-97be" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="39e0-d8ff-54ce-105c" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="a236-b190-ba3f-3345" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="35"/>
@@ -1639,11 +1871,26 @@
       <infoLinks>
         <infoLink id="30e6-520a-c360-ec0a" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="9669-5cf7-bb03-56b2" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="2856-34db-1586-bb9b" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="b01b-4473-b6c3-a61c" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="b01b-4473-b6c3-a61c" name="Advanced Infantry Squad" hidden="false" targetId="38bd-d088-0310-3fe5" primary="true"/>
+        <categoryLink id="10b3-215c-c6f7-a1ee" name="Specialist or Advanced Infantry Squad" hidden="false" targetId="1303-64d4-d799-23a5" primary="false"/>
+        <categoryLink id="e5ea-d7ab-c797-acc9" name="Basic or Advanced Infantry Squad" hidden="false" targetId="9d97-ad5a-8d6f-0f7b" primary="false"/>
+        <categoryLink id="2ca3-5e18-02b8-29eb" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="816a-8d8b-8fbb-901d" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="7a37-88ff-afe6-3cd5" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="97cd-b61e-b002-ba04" name="1 NCO and 4 Soldiers in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="93dd-79cf-848d-ca9f" type="min"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f2d1-0278-7645-92d3" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="d3d2-9b06-60ff-ea58" name="Additional Soldiers in Battle-frame Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b9dd-ba23-6fb8-7a8d" type="max"/>
@@ -1658,6 +1905,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="668b-e9bd-5a21-0ae4" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="993a-db5e-358a-f405" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -1669,6 +1917,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="f982-4e37-90e8-16e0" name="Panzerschreck / Super Bazooka" hidden="false" targetId="6754-0b58-a062-918b" type="profile"/>
+            <infoLink id="546b-dc5b-1cb8-a914" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="dbed-17ee-d336-a0e6" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="66"/>
@@ -1678,6 +1928,9 @@
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b678-07f5-6f0b-b4a8" type="max"/>
           </constraints>
+          <infoLinks>
+            <infoLink id="22a6-b2f1-da8b-b40a" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
           </costs>
@@ -1696,6 +1949,9 @@
           <infoLinks>
             <infoLink id="16d6-b0d4-4cdf-4e1a" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
             <infoLink id="4cf2-3b85-797f-8fae" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+            <infoLink id="cc23-41d0-ea35-eaff" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+            <infoLink id="695b-a686-b36f-ae80" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="7bd1-2ff7-aeb5-8967" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
@@ -1714,6 +1970,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="82d3-e5a1-12f4-8b2f" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="920a-2c5c-6d3a-3a4d" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="fbb1-93c9-ebae-f953" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
@@ -1766,14 +2024,30 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="79cb-e72c-8954-7115" name="Deadly (2)" hidden="false" targetId="0a5a-192c-a9c6-f300" type="rule"/>
+        <infoLink id="79cb-e72c-8954-7115" name="Deadly (2)" hidden="false" targetId="7eac-9eeb-685e-5856" type="rule"/>
         <infoLink id="92a0-f56a-7ea9-0da2" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="548c-d6fc-6adb-b377" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="4a13-772d-1024-a028" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+        <infoLink id="fb41-4647-94e5-101d" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c826-9638-93e6-07eb" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="c826-9638-93e6-07eb" name="Advanced Infantry Squad" hidden="false" targetId="38bd-d088-0310-3fe5" primary="true"/>
+        <categoryLink id="3561-e586-cbdd-1c96" name="Specialist or Advanced Infantry Squad" hidden="false" targetId="1303-64d4-d799-23a5" primary="false"/>
+        <categoryLink id="c797-a530-3972-fd27" name="Basic or Advanced Infantry Squad" hidden="false" targetId="9d97-ad5a-8d6f-0f7b" primary="false"/>
+        <categoryLink id="69d7-7861-ee31-1e34" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="86ca-2da8-d34d-fad8" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="5d03-8a80-0e6e-7a5e" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="3ca3-438b-00a2-db42" name="1 NCO and 4 Soldiers in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7f98-b87d-86d7-a758" type="min"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a41-bc5d-8bfc-163e" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="e4d6-7f2c-9fbc-a7d0" name="Additional Soldiers in Assault-Frame Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="31fd-a58c-01ac-ba95" type="max"/>
@@ -1788,6 +2062,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="4fbc-a8bb-485a-9381" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="6bed-6074-b6a7-0d88" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -1807,6 +2082,9 @@
           <infoLinks>
             <infoLink id="ddab-9747-2730-9fd1" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
             <infoLink id="a5f3-8261-f90b-7063" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+            <infoLink id="6d1e-df58-0850-753c" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+            <infoLink id="0f0f-3632-4b7d-5277" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="1bd6-abce-4261-dc83" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
@@ -1825,6 +2103,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="0d65-b20e-fea3-29db" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="7ee4-360a-166a-db39" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="376d-a9b2-d568-2481" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
@@ -1869,16 +2149,16 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">The Dead Rise – Again! See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">The Dead Rise – Again! At any time, the squad can opt to exhaust a Rift Die to return D6 Shibito models to the unit previously removed as casualties. Returning models must be able to be placed in formation with the unit and not within 1" of an enemy unit – note that this means that the ability may not be used whilst the Shibito unit is engaged in Close Quarters combat. Models which cannot be placed are lost. A Shibito unit may not exceed its starting number of models using this ability.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Fast special rule.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">May not be given Run Orders, including for the purposes of making an Assault.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
         <rule id="fbc0-4b13-4cd0-31b0" name="Limited Intelligence" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Shibito may never capture, control, or pick up Objectives (including Intelligence Markers) in scenarios that use them. Their presence still prevents enemy units from capturing or controlling Objectives if within 3".</description>
         </rule>
       </rules>
       <infoLinks>
@@ -1886,11 +2166,25 @@
         <infoLink id="a068-7944-4482-6e01" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
         <infoLink id="926d-8737-5f0e-23b1" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
         <infoLink id="4c4e-ef1a-eb43-09cc" name="Tough Fighters" hidden="false" targetId="f895-36c5-0d26-f7cf" type="rule"/>
+        <infoLink id="fe9a-b75b-66eb-e01d" name="Fists" hidden="false" targetId="5387-ee30-a1cd-490f" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c555-f73b-6971-3489" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="c555-f73b-6971-3489" name="Specialist Infantry Squad" hidden="false" targetId="5207-a864-abc5-cc1d" primary="true"/>
+        <categoryLink id="1782-35d9-153d-2a94" name="Specialist or Advanced Infantry Squad" hidden="false" targetId="1303-64d4-d799-23a5" primary="false"/>
+        <categoryLink id="42ad-de70-1a5d-0738" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="e65b-f0fd-e726-a9dd" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="c7ad-a702-7af6-48d5" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="7d69-4ecd-0ae8-c3a9" name="6 Shibito" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="67a7-a0d6-262d-1ba8" type="min"/>
+            <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="94a3-43f6-8d8f-10d3" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="72f8-05c1-99a3-4128" name="Additional Shibito" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff95-006a-25a4-be0c" type="max"/>
@@ -1923,9 +2217,9 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if carrying Type 10 Shiboru Rifles – see Konflikt ’47 rulebook, page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Attack Squad may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Attack Squad may set up again anywhere on the table that is at least 6" from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Attack Squad may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Deadly (2) special rule.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
@@ -1937,11 +2231,26 @@
         <infoLink id="a1ae-d034-2970-6345" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
         <infoLink id="0bb4-f553-ac66-8873" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
         <infoLink id="f49e-a770-533c-0931" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+        <infoLink id="6ed5-41a0-e51a-3a72" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="4f69-026d-b0f6-d37e" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="9411-fbe9-95dd-5622" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="9411-fbe9-95dd-5622" name="Specialist Infantry Squad" hidden="false" targetId="5207-a864-abc5-cc1d" primary="true"/>
+        <categoryLink id="2a44-20ac-9cd3-2782" name="Specialist or Advanced Infantry Squad" hidden="false" targetId="1303-64d4-d799-23a5" primary="false"/>
+        <categoryLink id="6ac1-5f01-61dc-3f6c" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="744f-0449-ff49-b76b" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="35f7-2426-131e-1b8e" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="8010-c40b-fd2e-294a" name="1 NCO and 4 Ghost Attack Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="93c1-080a-78d3-7964" type="min"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a058-b145-1728-6fa2" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="79d0-0d5b-f298-7826" name="Additional Ghost Attack Soldiers" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f086-bba5-c266-6992" type="max"/>
@@ -1956,6 +2265,9 @@
           </constraints>
           <infoLinks>
             <infoLink id="a6c7-2189-d9c2-1b13" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+            <infoLink id="e39e-c07a-df0c-1c44" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+            <infoLink id="7103-17aa-be4f-4c8f" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="b2f5-62f7-a4a4-6be9" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="2"/>
@@ -1974,6 +2286,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="22e2-9fd7-ccb4-38f4" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="1f66-3d49-4a4c-6399" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="86a0-8076-287a-5d21" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
@@ -2023,6 +2337,10 @@
           <infoLinks>
             <infoLink id="56be-c0a9-a21a-627c" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
             <infoLink id="78cc-892b-0093-f78c" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="5d9e-b33f-9ebe-6cf5" name="Combat Blade" hidden="false" targetId="c76a-de0b-ff6d-b795" type="profile"/>
+            <infoLink id="f4c1-58d9-0bdc-81c9" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="4440-39e5-41ea-985a" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
+            <infoLink id="9249-4edd-1c0e-7360" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="-10"/>
@@ -2052,25 +2370,39 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Kage no Kōgeki (Shadow Attack). See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Kage no Kōgeki (Shadow Attack). When declaring an Assault and issued a Run Order, a Shadow Warrior Squad may make use of this Enhancement. If it does, it may charge any enemy unit within its Line of Sight, regardless of the distance to that unit. If it does so it must make a Morale Check. If the Morale Check is failed, the Shadow Warrior Squad is destroyed. If the Morale Check is passed, then the Shadow Warrior Squad may assault the target unit. Move the closest model into base contact with the closest model in the target unit by the shortest possible route, before placing the other models in base contact as you would for a normal Assault. The target may react by firing as normal, however, any unit called upon to make a Morale Test as a result of the Shadow Warrior Squad's Horror rule applies a –1 modifier to the result. Any reaction fire is resolved before the Shadow Warrior Squad moves into base contact for the purposes of establishing any Cover – in an exception to the normal Assault rules, weapons with a maximum range of 6" or less may not be used in reaction fire during the use of this Enhancement. Targets of a Kage no Kōgeki can never benefit from a Defensive Position Bonus. This Assault move will not normally trigger any Ambush Orders, the only exception is if the target unit itself is on an Ambush Order. Exhaust the Shadow Warrior Squad's Rift Die after it has completed its Run Order. Note that if locked in Close Quarters, the Rift Die will exhaust after the second round of Close Quarters is resolved.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Deadly (3) special rule replaced with Deadly (4) special rule.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="af1b-3169-b4bd-0d95" name="Deadly (3)" hidden="false" targetId="adff-5098-931a-044c" type="rule"/>
+        <infoLink id="af1b-3169-b4bd-0d95" name="Deadly (3)" hidden="false" targetId="7eac-9eeb-685e-5856" type="rule"/>
         <infoLink id="b602-ad34-d4b4-991d" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
         <infoLink id="9c9e-b4e7-6d91-f72c" name="Fieldcraft" hidden="false" targetId="4a43-b4ae-67fd-f22c" type="rule"/>
         <infoLink id="82ef-d8f7-1311-a9aa" name="Hard to Kill" hidden="false" targetId="694a-b17b-db62-d338" type="rule"/>
         <infoLink id="9b59-5cec-1329-1d14" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
         <infoLink id="19ee-655c-5063-024b" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="3f87-28db-5d22-52cb" name="Various Close Combat Weapons" hidden="false" targetId="ea9c-0775-2ced-e205" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="82d1-c3a6-3f71-ffa4" name="Infantry" hidden="false" targetId="f3a3-2277-7808-2250" primary="true"/>
+        <categoryLink id="82d1-c3a6-3f71-ffa4" name="Specialist Infantry Squad" hidden="false" targetId="5207-a864-abc5-cc1d" primary="true"/>
+        <categoryLink id="accd-8eb5-f38b-9231" name="Specialist or Advanced Infantry Squad" hidden="false" targetId="1303-64d4-d799-23a5" primary="false"/>
+        <categoryLink id="c913-9688-b467-834c" name="Infantry Squad" hidden="false" targetId="0d15-f4dc-4511-3da1" primary="false"/>
+        <categoryLink id="6e8f-f607-5087-7ae8" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="a6f3-e36d-8f14-14e1" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="f886-1614-69a7-a403" name="1 NCO and 4 Shadow Warriors" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="22c7-d4c6-7095-d56e" type="min"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a189-33f0-1471-992e" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="f247-fde6-4050-b183" name="Additional Shadow Warriors" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f211-eee6-1b55-7a9f" type="max"/>
@@ -2092,6 +2424,8 @@
           </constraints>
           <infoLinks>
             <infoLink id="5ce3-c126-438e-324f" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="ef85-04c4-64d3-964e" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="25f7-0c5a-173a-d15f" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
@@ -2135,11 +2469,25 @@
       </profiles>
       <infoLinks>
         <infoLink id="b656-5032-738c-e183" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="ab09-7823-1a91-a900" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="4db3-4e7f-5cc7-5ae3" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="5853-5de8-d8c6-a3f5" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="5853-5de8-d8c6-a3f5" name="Machine Gun Team" hidden="false" targetId="7e3b-3975-44ef-0cf0" primary="true"/>
+        <categoryLink id="0f75-3c61-46e8-be1e" name="Machine Gun or Mortar Team" hidden="false" targetId="45e9-2430-bc26-4a75" primary="false"/>
+        <categoryLink id="3b2d-2713-29d5-6660" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="87e9-8bc5-dcd8-87f4" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="6b28-d0f9-467a-1453" name="3 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b3d4-5cdc-f0ba-6d6b" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5774-1cf5-681a-fdc2" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="8ccf-bb54-78a3-724c" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="05e2-2cc3-396d-d0a3">
@@ -2188,11 +2536,23 @@
       </profiles>
       <infoLinks>
         <infoLink id="7413-fa89-5cc9-c3da" name="Anti-tank Rifle" hidden="false" targetId="517a-2ffd-f191-bfc4" type="profile"/>
+        <infoLink id="11db-e957-2346-1ec6" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="bc9d-582d-aac6-e67b" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="bc9d-582d-aac6-e67b" name="Anti-tank Team" hidden="false" targetId="b43a-f6d1-09a7-462e" primary="true"/>
+        <categoryLink id="85f4-3041-db85-9194" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="bb7a-64bb-b392-5bf5" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="ec50-6253-47c7-232e" name="2 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="998a-d5f3-cc89-2710" type="min"/>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="77a8-3d04-ba11-e9e8" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="cd55-eacc-ec61-0e48" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="9ebb-3208-9e57-2994">
@@ -2243,17 +2603,32 @@
         <infoLink id="4a15-786d-d84a-995d" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
         <infoLink id="5b77-3a55-f670-937a" name="Panzerschreck / Super Bazooka" hidden="false" targetId="6754-0b58-a062-918b" type="profile"/>
         <infoLink id="4125-f51f-9b14-dcac" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+        <infoLink id="e3fd-4ee8-c6a9-6248" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="becf-d440-3609-3c60" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
+        <infoLink id="1a02-cb74-ae16-feca" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="663d-1c39-42d6-637b" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="663d-1c39-42d6-637b" name="Anti-tank Team" hidden="false" targetId="b43a-f6d1-09a7-462e" primary="true"/>
+        <categoryLink id="2d34-9987-8642-a3c2" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="831b-df0f-0b6c-a6c5" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="b813-6aa9-e3e8-4975" name="2 Soldiers in Grade 1 Heavy Powered Armour" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="33cf-5918-476e-f5fc" type="min"/>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e069-07bf-39af-286e" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="7275-9478-6b2b-2ba5" name="Replace SMG with LMG" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4091-3b62-571b-b947" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="c3a5-cfaa-1ce0-ba7b" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="3ec4-f526-036a-e580" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="11"/>
@@ -2292,7 +2667,7 @@
       </profiles>
       <rules>
         <rule id="1f29-aeb0-4c5a-8749" name="Only Human (if armed with Type 10 Shiboru Rifle)" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>Unlike other Rift units, a Sniper Team can benefit from the presence of a nearby Medic.</description>
         </rule>
       </rules>
       <infoLinks>
@@ -2302,15 +2677,28 @@
         <infoLink id="cbb0-9fd7-db6a-4332" name="Pistol" hidden="false" targetId="f581-3b57-2562-ca5d" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="03d2-535f-eb48-cd64" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="03d2-535f-eb48-cd64" name="Sniper Team" hidden="false" targetId="87aa-7eff-0674-865a" primary="true"/>
+        <categoryLink id="5aab-b7fb-83fd-c2d7" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="3e66-bf74-832b-0eeb" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="b5ac-1217-c15f-fd23" name="2 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="979d-55bd-bfef-fc49" type="min"/>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="21a1-c7b8-f0a1-0dcd" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="d8db-4c63-b4cd-6cef" name="Replace the Team Leader’s Rifle with a Type 10 Shiboru Rifle (Retains the benefits of the Sniper rule)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="775a-2688-b5dc-94b3" type="max"/>
           </constraints>
           <infoLinks>
             <infoLink id="7ffc-e28b-d20b-15ff" name="Type 10 Shiboru Rifle" hidden="false" targetId="543c-b9ef-7e8c-2e97" type="profile"/>
+            <infoLink id="cd2a-bb47-201e-6efc" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="4ed6-43f4-d3c1-25bc" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="8"/>
@@ -2333,6 +2721,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="1cd9-1f12-62fb-87d9" name="Submachine Gun (SMG)" hidden="false" targetId="04f6-e7b6-ca8d-f294" type="profile"/>
+            <infoLink id="dc64-c25a-41b4-f25f" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
@@ -2381,11 +2770,26 @@
       </profiles>
       <infoLinks>
         <infoLink id="164e-23b6-3530-7563" name="Light Mortar" hidden="false" targetId="d0b5-2a45-625c-989b" type="profile"/>
+        <infoLink id="94a1-f644-c6cc-7d9c" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="2630-34b5-a01d-1cdb" name="Indirect Fire" hidden="false" targetId="133b-054f-8db9-43fb" type="rule"/>
+        <infoLink id="40f5-abc6-4188-9c18" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c79f-6d79-1217-b46b" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="c79f-6d79-1217-b46b" name="Light Mortar Team" hidden="false" targetId="e4db-ec56-4958-5883" primary="true"/>
+        <categoryLink id="115f-dcb9-d04f-bd8d" name="Machine Gun or Mortar Team" hidden="false" targetId="45e9-2430-bc26-4a75" primary="false"/>
+        <categoryLink id="2570-dfa9-644c-9cd4" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="9195-28e6-c79a-0bf5" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="b56c-4862-30d3-5332" name="2 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e36d-16ee-12b2-c8c9" type="min"/>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a7c3-aca6-905a-104f" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="dc39-011a-3eeb-23ee" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="583a-b3fc-dd6e-637b">
@@ -2434,11 +2838,27 @@
       </profiles>
       <infoLinks>
         <infoLink id="157f-7963-85d5-75e0" name="Medium Mortar" hidden="false" targetId="4c54-56b9-d976-12c0" type="profile"/>
+        <infoLink id="2ec1-d020-d971-732d" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="d5bd-04dc-96d0-5f05" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="7feb-2125-0265-4d03" name="Indirect Fire" hidden="false" targetId="133b-054f-8db9-43fb" type="rule"/>
+        <infoLink id="6fcd-4dd5-81f3-85af" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="1c12-21cb-e64e-4105" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="1c12-21cb-e64e-4105" name="Mortar Team" hidden="false" targetId="5ef7-4ca0-be1f-7e49" primary="true"/>
+        <categoryLink id="0055-6000-dcdc-efa0" name="Machine Gun or Mortar Team" hidden="false" targetId="45e9-2430-bc26-4a75" primary="false"/>
+        <categoryLink id="db4b-ad1d-4adc-c206" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="e590-ca5c-5c77-8ccc" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="8bbb-99f6-5621-7f57" name="3 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9c76-a5b3-8517-d21c" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ace1-ba26-b3d9-c406" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="2cdb-31e8-5fa9-947a" name="If taken as Regular or Veteran, may take a Spotter" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8a3a-a2b8-c4bb-3f84" type="max"/>
@@ -2495,11 +2915,27 @@
       </profiles>
       <infoLinks>
         <infoLink id="af5f-d284-cc8f-0a4d" name="Heavy Mortar" hidden="false" targetId="c963-bc7e-de06-c5db" type="profile"/>
+        <infoLink id="b64f-b0f4-12c8-f232" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="6b73-6730-e361-7531" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="1609-c996-c3bb-face" name="Indirect Fire" hidden="false" targetId="133b-054f-8db9-43fb" type="rule"/>
+        <infoLink id="6c0a-f9c1-396b-42ec" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="8bfb-1a3b-7b11-bf9c" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="8bfb-1a3b-7b11-bf9c" name="Mortar Team" hidden="false" targetId="5ef7-4ca0-be1f-7e49" primary="true"/>
+        <categoryLink id="7b42-3402-499b-87b9" name="Machine Gun or Mortar Team" hidden="false" targetId="45e9-2430-bc26-4a75" primary="false"/>
+        <categoryLink id="e027-f9f2-59f9-2b52" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="fc07-627a-cf15-282c" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="5d20-0c80-812e-5efc" name="4 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d44f-68d9-fad1-90fe" type="min"/>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4378-7303-a405-e51a" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="1b70-f68d-62bc-d511" name="If taken as Regular or Veteran, may take a Spotter" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ab8f-8010-fadd-8a3e" type="max"/>
@@ -2556,11 +2992,24 @@
       </profiles>
       <infoLinks>
         <infoLink id="35c8-d7ef-9dbf-51fd" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+        <infoLink id="3640-5f7e-d2b7-8f95" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="0af0-6bf3-60c3-64d4" name="Flamethrower" hidden="false" targetId="83a1-4a21-e20e-a086" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="4d6d-16bb-bde9-1c7e" name="Infantry Teams" hidden="false" targetId="c690-72bb-6f09-e7b2" primary="true"/>
+        <categoryLink id="4d6d-16bb-bde9-1c7e" name="Flamethrower Team" hidden="false" targetId="92e2-2798-f926-66d1" primary="true"/>
+        <categoryLink id="13ea-a59e-6ec0-b105" name="Infantry unit" hidden="false" targetId="40c9-4fbf-f7b5-8b6f" primary="false"/>
+        <categoryLink id="ba65-5f12-6fde-62af" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="9424-7824-ed79-b74a" name="2 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="12df-90b9-c811-d1d6" type="min"/>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2b4c-7c7f-9087-597a" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="217f-4a54-34ed-749f" name="Anti-tank Grenades (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5c4a-28cc-1ed4-fa3c" type="max"/>
@@ -2612,11 +3061,25 @@
       </profiles>
       <infoLinks>
         <infoLink id="5a37-76cf-6702-3456" name="Light Howitzer" hidden="false" targetId="4aa2-30b6-bdbd-26ff" type="profile"/>
+        <infoLink id="4ffe-6a4d-333f-4cf5" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="291d-39e5-c5ba-c880" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="8b51-fa79-e6f9-74a8" name="Howitzer" hidden="false" targetId="9eba-17e4-0dba-cac9" type="rule"/>
+        <infoLink id="a660-851f-f752-6dd9" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="34e9-54a0-5fc3-3024" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
+        <categoryLink id="34e9-54a0-5fc3-3024" name="Field Artillery, Anti-aircraft, or Anti-tank Gun" hidden="false" targetId="17c5-7cf5-2dfe-29dd" primary="true"/>
+        <categoryLink id="9a63-399e-b996-e4df" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="5f9c-6b0b-9b19-5446" name="3 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="273b-8fdf-7b90-4bfe" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3525-a916-ed09-8e88" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="df99-7ac7-9d45-4888" name="Add a Gun Shield" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7fd-2ca9-031e-8911" type="max"/>
@@ -2673,11 +3136,25 @@
       </profiles>
       <infoLinks>
         <infoLink id="c5d5-2dbc-76f6-63a8" name="Medium Howitzer" hidden="false" targetId="e9d8-82e1-7c3b-7166" type="profile"/>
+        <infoLink id="8aef-b6a8-41e5-f86a" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="4ead-366f-da35-f072" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="cdc7-0c87-b304-de5d" name="Howitzer" hidden="false" targetId="9eba-17e4-0dba-cac9" type="rule"/>
+        <infoLink id="fa95-768c-6ad0-22c3" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2d4a-3dbf-1435-e3fa" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
+        <categoryLink id="2d4a-3dbf-1435-e3fa" name="Field Artillery, Anti-aircraft, or Anti-tank Gun" hidden="false" targetId="17c5-7cf5-2dfe-29dd" primary="true"/>
+        <categoryLink id="b190-b6a4-7b8f-8a92" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="8956-6138-f701-c52d" name="4 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c22b-1c1b-5500-f7f9" type="min"/>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="484e-8782-c2eb-4813" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="488f-7de9-cf38-72a6" name="If taken as Regular or Veteran, may take a Spotter" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="19f6-4b3b-c233-2adf" type="max"/>
@@ -2742,11 +3219,25 @@
       </profiles>
       <infoLinks>
         <infoLink id="4eab-18fc-9aa3-0ab5" name="Heavy Howitzer" hidden="false" targetId="0ec4-8f3c-62fc-8610" type="profile"/>
+        <infoLink id="bc0b-309e-1b1f-920f" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="4aec-4660-2e9f-81aa" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="2cec-4851-49ed-d831" name="Howitzer" hidden="false" targetId="9eba-17e4-0dba-cac9" type="rule"/>
+        <infoLink id="e003-48e2-b1ea-3d9f" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="711f-7c47-2e01-aa31" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
+        <categoryLink id="711f-7c47-2e01-aa31" name="Field Artillery, Anti-aircraft, or Anti-tank Gun" hidden="false" targetId="17c5-7cf5-2dfe-29dd" primary="true"/>
+        <categoryLink id="178c-d36d-efcc-9e21" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="f50f-8e99-85e2-c457" name="5 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e15-d17c-4944-199b" type="min"/>
+            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b173-8873-0fa9-95e9" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="581d-edc2-9dff-903b" name="If taken as Regular or Veteran, may take a Spotter" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9fc1-4162-739d-0702" type="max"/>
@@ -2812,11 +3303,25 @@
       <infoLinks>
         <infoLink id="7588-11db-0e97-5e09" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
         <infoLink id="beb2-bd07-becf-935f" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
+        <infoLink id="9354-e042-2746-b20e" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="547e-2767-0f02-fcaf" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="dfdd-61b8-8458-1047" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+        <infoLink id="6b84-5e40-2653-bc7a" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="9ebe-d9fe-d9ad-df43" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
+        <categoryLink id="9ebe-d9fe-d9ad-df43" name="Field Artillery, Anti-aircraft, or Anti-tank Gun" hidden="false" targetId="17c5-7cf5-2dfe-29dd" primary="true"/>
+        <categoryLink id="ccfb-04dc-ac05-1009" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="40cf-98f3-d76d-d1f1" name="3 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a8e-eb32-c973-317f" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13ce-5a96-be5f-11be" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="78a5-32d7-54b0-9cf5" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="3fb5-7929-bcb1-daea">
@@ -2866,11 +3371,25 @@
       <infoLinks>
         <infoLink id="59b3-cdd7-51dc-6a33" name="Gun Shield" hidden="false" targetId="9931-7d40-0e7d-ab47" type="rule"/>
         <infoLink id="ae8f-688c-f87f-a459" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+        <infoLink id="78c8-d7f2-e0af-ab5a" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="b092-3ac6-f310-5220" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="7a26-3a68-09f7-acdb" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+        <infoLink id="dd64-f77c-73ab-f147" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="895f-b8ad-3851-ee63" name="Artillery and Anti-tank Guns" hidden="false" targetId="7c0b-c97f-9d7f-9dee" primary="true"/>
+        <categoryLink id="895f-b8ad-3851-ee63" name="Field Artillery, Anti-aircraft, or Anti-tank Gun" hidden="false" targetId="17c5-7cf5-2dfe-29dd" primary="true"/>
+        <categoryLink id="0f9a-7754-cc7c-7862" name="Infantry or Artillery unit" hidden="false" targetId="c721-b1cf-46e0-9c1a" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="3a7e-7fa0-69ef-062e" name="3 Soldiers" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4b55-50d8-5d5f-e6de" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9205-5961-a86a-57df" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="b3b8-dd1d-bf37-743a" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="2ef5-ef85-ff1d-7e90">
@@ -2921,11 +3440,25 @@
         <infoLink id="4333-3250-af9f-3f87" name="Multi-legged" hidden="false" targetId="f8e8-a474-2ed4-52e3" type="rule"/>
         <infoLink id="4c56-d669-7342-96ea" name="Recce" hidden="false" targetId="b7a8-22e9-6cb1-0a31" type="rule"/>
         <infoLink id="28ed-12f1-0945-ec81" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="f8e3-8114-782c-e893" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="8be3-507f-f875-2162" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="16ad-eed4-90f2-afad" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
+        <categoryLink id="16ad-eed4-90f2-afad" name="Armoured Walker" hidden="false" targetId="8753-cb51-d08d-c40f" primary="true"/>
+        <categoryLink id="9251-79da-cbb2-adf5" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="97ef-dfb8-0a4b-ca7e" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d39f-0b59-d3cb-2d6e" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="54dd-980b-c3e0-b491" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="6136-2c95-7043-37df" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="4085-3db4-b133-89d2">
@@ -2978,15 +3511,31 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="e0e7-9524-8f9f-7824" name="Multi-Legged" hidden="false" targetId="6b50-671e-4887-fa02" type="rule"/>
+        <infoLink id="e0e7-9524-8f9f-7824" name="Multi-Legged" hidden="false" targetId="f8e8-a474-2ed4-52e3" type="rule"/>
         <infoLink id="5d3a-ad2d-86b8-0660" name="Recce" hidden="false" targetId="b7a8-22e9-6cb1-0a31" type="rule"/>
         <infoLink id="bc1f-6eb5-88ae-ac66" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
         <infoLink id="099e-fd92-51fa-4047" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="f4aa-bcad-5a05-87ca" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="6561-7f1f-b09a-2d0f" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="09f4-9726-8e88-3d4f" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+        <infoLink id="3a30-92b4-25b2-9e3a" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="594c-4046-438a-1024" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
+        <categoryLink id="594c-4046-438a-1024" name="Armoured Walker" hidden="false" targetId="8753-cb51-d08d-c40f" primary="true"/>
+        <categoryLink id="bc65-6430-bdcf-b8ef" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="6338-3077-dfe2-27cc" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="264b-0b05-feaf-f7ae" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="db77-9c0c-4f37-2d27" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="58ce-a940-fcb4-cf9e" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="27bd-2185-4a9f-110c">
@@ -3015,6 +3564,10 @@
             <selectionEntry id="1f68-fe6c-5c09-a840" name="Replace Forward-facing Light Anti-tank Gun with Type 61 Light Shiboru Cannon" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
                 <infoLink id="2aba-f48a-5598-1a6d" name="Type 61 Light Shiboru Cannon" hidden="false" targetId="3cbd-92ed-b638-0324" type="profile"/>
+                <infoLink id="9e77-3f54-0396-91d9" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="80a8-a1cd-a96c-8283" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="7518-9c6e-42b2-3252" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+                <infoLink id="a89b-b262-ac04-ebcf" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="60"/>
@@ -3054,15 +3607,31 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="028a-c34e-f5eb-5fa4" name="Multi-Legged" hidden="false" targetId="6b50-671e-4887-fa02" type="rule"/>
+        <infoLink id="028a-c34e-f5eb-5fa4" name="Multi-Legged" hidden="false" targetId="f8e8-a474-2ed4-52e3" type="rule"/>
         <infoLink id="c5f4-a7e7-83a1-70a1" name="Recce" hidden="false" targetId="b7a8-22e9-6cb1-0a31" type="rule"/>
         <infoLink id="a08a-2bdb-db19-62d5" name="Type 61 Light Shiboru Cannon" hidden="false" targetId="3cbd-92ed-b638-0324" type="profile"/>
         <infoLink id="3383-4a61-0627-53dd" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="a625-d5f3-dfb0-f45e" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="00f1-efa4-7917-4b61" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="a958-1bb0-6963-9e1e" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="e3f4-d070-96ad-89e0" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="ab37-f6d0-dc1c-e463" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
+        <categoryLink id="ab37-f6d0-dc1c-e463" name="Armoured Walker" hidden="false" targetId="8753-cb51-d08d-c40f" primary="true"/>
+        <categoryLink id="851c-b976-b656-ff6b" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="edaa-3c77-9c5d-4e5b" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4900-1c41-38ac-c3a2" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="692f-a83f-0cb8-a145" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="de97-eb7c-00da-bddd" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="3257-5c13-55dd-6661">
@@ -3105,18 +3674,34 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="9570-d182-bee7-1664" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="9570-d182-bee7-1664" name="Two-legged" hidden="false" targetId="6065-ebfa-523f-e3cb" type="rule"/>
         <infoLink id="a7a3-f529-04e5-3d34" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
         <infoLink id="581c-d74c-075d-03fe" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+        <infoLink id="d04d-ca32-a69a-59b5" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="dac6-d6bc-2b2f-2c53" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="5729-d1e7-7175-71c4" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
+        <infoLink id="a518-4a94-4a42-d004" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="1d1f-9e48-9340-491b" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
+        <categoryLink id="1d1f-9e48-9340-491b" name="Armoured Walker" hidden="false" targetId="8753-cb51-d08d-c40f" primary="true"/>
+        <categoryLink id="e02e-2a36-9522-1bd0" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="d5ac-7710-ddba-6ace" name="Gain the Recce special rule" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5667-8dcc-e5f6-7bbf" type="max"/>
           </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="ebf4-f3ce-f3e3-2b25" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3302-6d38-270d-a91c" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="16f3-049d-fe09-aa07" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
           </costs>
@@ -3131,6 +3716,9 @@
             <selectionEntry id="9fbd-afcd-6b23-5ef0" name="Replace Forward-facing Medium Anti-Tank Gun with Light Rocket System" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
                 <infoLink id="3c24-fbe7-f3d2-752f" name="Light Rocket System" hidden="false" targetId="d1d1-ee0f-ca21-8d09" type="profile"/>
+                <infoLink id="89e0-db15-4487-0349" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="3e9a-ba01-1017-c865" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="839c-1f2e-45af-d88c" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-40"/>
@@ -3162,28 +3750,33 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if equipped with any Shiboru Cannon – see Konflikt ’47 rulebook, page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Ghost Engine. See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
-            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">See the Empire of Japan army list (Warlord Games, November 2026).</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Ghost Engine. After executing an Advance, Run, or Fire Order an Onryō may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the Onryō is destroyed. If the Morale Check is passed, the Onryō may set up again anywhere on the table that is at least 12” from any enemy unit, and at least 6” from any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. An Onryō may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">The Onryō may make use of the Ghost Engine Active Rift Enhancement before executing an Advance, Run, or Fire Order.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">May not be issued Advance or Run orders.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
           </characteristics>
         </profile>
       </profiles>
       <rules>
         <rule id="6dbf-ac1b-d248-1cdf" name="Piercing Blade (only if equipped with a Walker Combat Blade)" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>When engaged in Close Quarters against an Enemy Vehicle unit an Onryō equipped with a Walker Combat Blade may make use of this special rule. The Onryō may not make attacks with its Legs, but the bonus for each of its functioning Arms is increased to +3. Note that the Onryō's Legs still add their +1 Modifier to the final roll, if they are still functional.</description>
+        </rule>
+        <rule id="d92c-21d0-c849-8e3a" name="Sweeping Strike (only if equipped with a Walker Combat Blade)" hidden="false">
+          <description>When Overrunning an enemy Infantry or Artillery unit, an Onryō equipped with a Walker Combat Blade may make a Sweeping Strike instead of its usual attacks. Make a number of rolls to hit equivalent to the number of models in the overrun unit. Hits are scored on a 5+. Any hits scored have a +4 Pen modifier.</description>
         </rule>
         <rule id="e2ca-d846-739f-3ae7" name="Vengeance in Death" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>If an Onryō ever suffers a Knocked Out result or would be abandoned by its crew, any Infantry or Artillery unit within 6" of the Onryō immediately suffers D3 hits with a +2 Pen Modifier, with no Cover Saves allowed, and D2 Pin Markers – roll for each affected unit separately. Casualties can trigger a Morale Check as if from a shooting attack. Then remove the Onryō from the battlefield (it does not become a Wreck).</description>
         </rule>
       </rules>
       <infoLinks>
-        <infoLink id="cb6f-5bdb-f549-8ba4" name="Sweeping Strike (only if equipped with a Walker Combat Blade) – When Overrunning an enemy Infantry or Artillery unit, an Onryō equipped with a Walker Combat Blade may make a Sweeping Strike instead of its usual attacks. Make a number of rolls to hit equivalent to the number of models in the overrun unit. Hits are scored on a 5+. Any hits scored have a +4 Pen modifier." hidden="false" targetId="280f-e105-5284-1ffe" type="rule"/>
-        <infoLink id="bc21-0027-6531-e570" name="Two-legged" hidden="false" targetId="24a3-2075-4807-7322" type="rule"/>
+        <infoLink id="bc21-0027-6531-e570" name="Two-legged" hidden="false" targetId="6065-ebfa-523f-e3cb" type="rule"/>
         <infoLink id="30da-8f62-8958-b478" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+        <infoLink id="d868-f26c-c188-1bb2" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="e0f2-ee07-ddfe-e793" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="d2cf-bfe5-ed81-d3ee" name="Walkers" hidden="false" targetId="dce6-cfcd-1b0c-c348" primary="true"/>
+        <categoryLink id="d2cf-bfe5-ed81-d3ee" name="Armoured Walker" hidden="false" targetId="8753-cb51-d08d-c40f" primary="true"/>
+        <categoryLink id="c404-126d-61ec-0c3b" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="4c71-632f-c035-1b08" name="Replace Arm-mounted Twin HMGs with Type 61 Light Shiboru Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -3192,6 +3785,10 @@
           </constraints>
           <infoLinks>
             <infoLink id="6de3-0e38-591f-75d9" name="Type 61 Light Shiboru Cannon" hidden="false" targetId="3cbd-92ed-b638-0324" type="profile"/>
+            <infoLink id="7055-3be9-0226-6e6b" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="1c37-825a-39e5-3a1d" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+            <infoLink id="67da-0f98-6644-dd22" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="7283-68b7-a5e4-ce80" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="30"/>
@@ -3203,6 +3800,10 @@
           </constraints>
           <infoLinks>
             <infoLink id="d6e8-d384-6a4c-106b" name="Type 61 Light Shiboru Cannon" hidden="false" targetId="3cbd-92ed-b638-0324" type="profile"/>
+            <infoLink id="ea31-876e-7a76-8bfa" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="d09c-0995-e31c-774a" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+            <infoLink id="3b19-cded-da00-c3be" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="878d-4b20-a959-6b4c" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="90"/>
@@ -3214,9 +3815,24 @@
           </constraints>
           <infoLinks>
             <infoLink id="c7e5-8099-ff97-4693" name="Type 99 Shiboru Cannon" hidden="false" targetId="8591-5944-c583-81ec" type="profile"/>
+            <infoLink id="ccbe-52e9-80ac-3de7" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="a0a4-f0b6-f72a-4325" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+            <infoLink id="629b-1f30-a5bd-a63e" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="9163-4bff-49b1-2789" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="50"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="dac6-921d-b942-8dd3" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="062e-1be9-17bd-35e4" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="125e-c5ab-d9ec-6f24" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -3252,17 +3868,33 @@
       </profiles>
       <rules>
         <rule id="2d2a-f53c-6106-c95a" name="Rear-facing Turret Mounted Machine Gun" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>In a single Game Turn, the Rear-facing MMG may only fire into the opposite Arc of Fire to the turret’s main or Co-axial weapon.</description>
         </rule>
       </rules>
       <infoLinks>
         <infoLink id="a0ee-95bd-8197-5bbf" name="Type 61 Light Shiboru Cannon" hidden="false" targetId="3cbd-92ed-b638-0324" type="profile"/>
         <infoLink id="dfe8-67ba-559f-9bd0" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="9ad0-c110-725d-0f70" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="2844-4973-4b54-02dc" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="356c-9e22-098d-363a" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="d9e4-bc69-10ff-472b" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="5e5a-400d-dad1-70be" name="Tanks" hidden="false" targetId="076a-2853-aedb-a60e" primary="true"/>
+        <categoryLink id="5e5a-400d-dad1-70be" name="Vehicle" hidden="false" targetId="1721-338a-8927-1d90" primary="true"/>
+        <categoryLink id="2466-d523-f34e-d469" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="d642-c80c-31b7-02e7" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="667b-d1a9-553d-c342" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="fe6f-ac1d-6d4b-3a4e" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="faa2-5e0e-0814-98e5" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="7d61-290e-65b9-36cf">
@@ -3297,6 +3929,10 @@
               <infoLinks>
                 <infoLink id="3219-a761-3e5a-4c82" name="Type 99 Shiboru Cannon" hidden="false" targetId="8591-5944-c583-81ec" type="profile"/>
                 <infoLink id="b2b7-43c2-e0dd-e011" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+                <infoLink id="ea3d-44c0-02b3-a4e9" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="05a2-9d66-ef10-ce01" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="1c0f-3695-fe4b-ad4b" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+                <infoLink id="32a6-141a-1c95-6f52" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
@@ -3305,6 +3941,10 @@
             <selectionEntry id="4577-c677-4ed8-6ba9" name="Replace Turret-mounted Type 61 Light Shiboru Cannon with Medium Anti-Tank Gun" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
                 <infoLink id="0f4a-988e-090d-736b" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+                <infoLink id="0043-b311-9f14-b9d0" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="622b-ed00-7436-fe28" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="e659-453e-b8ff-8f94" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+                <infoLink id="33b9-d7df-3228-c14c" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-40"/>
@@ -3345,17 +3985,33 @@
       </profiles>
       <rules>
         <rule id="31bb-3e44-1173-1ed6" name="Rear-facing Turret Mounted Machine Gun" hidden="false">
-          <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+          <description>In a single Game Turn, the Rear-facing MMG may only fire into the opposite Arc of Fire to the turret’s main or Co-axial weapon.</description>
         </rule>
       </rules>
       <infoLinks>
         <infoLink id="5407-8876-e199-9fea" name="Type 99 Shiboru Cannon" hidden="false" targetId="8591-5944-c583-81ec" type="profile"/>
         <infoLink id="3838-c32e-0023-4d31" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
+        <infoLink id="df7f-a83a-da52-9f8e" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="d13f-8bac-a17d-ff96" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+        <infoLink id="85b4-8544-819d-5c7d" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="adcf-1417-7d23-7ee4" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2402-8974-ce12-f343" name="Tanks" hidden="false" targetId="076a-2853-aedb-a60e" primary="true"/>
+        <categoryLink id="2402-8974-ce12-f343" name="Vehicle" hidden="false" targetId="1721-338a-8927-1d90" primary="true"/>
+        <categoryLink id="341c-2f31-6e47-ad5e" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="c073-555d-8e6d-7dea" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8455-c5ea-dd32-4c96" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="31f7-1e1e-b78d-3e9f" name="Command Vehicle" hidden="false" targetId="a185-1a5c-78e5-b144" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="e71d-3d78-ab5f-f708" name="Quality" hidden="false" collective="false" import="true" defaultSelectionEntryId="101d-7634-5529-2242">
@@ -3389,6 +4045,10 @@
             <selectionEntry id="a478-6943-9bb1-6b9a" name="Replace Turret-mounted Type 99 Shiboru Cannon with Medium Anti-Tank Gun" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
                 <infoLink id="7d49-4847-d9cc-b499" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
+                <infoLink id="b80f-391b-6b64-2c98" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="3a2f-e236-7e8e-65da" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="805a-de61-23b0-8e7a" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+                <infoLink id="5373-513b-a69e-9959" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="-60"/>
@@ -3397,6 +4057,10 @@
             <selectionEntry id="8533-f203-cf36-0770" name="Replace Turret-mounted Type 99 Shiboru Cannon with Dual-barrelled Type 99 Shiboru Cannon –When rolling to hit with a Dual-barrelled Type 99 Shiboru Cannon, you may re-roll any misses." hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
                 <infoLink id="cf56-b656-6cb4-166b" name="Type 99 Shiboru Cannon" hidden="false" targetId="8591-5944-c583-81ec" type="profile"/>
+                <infoLink id="3054-b266-d659-f64e" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="1bd2-a02f-34e8-8048" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="3902-7fc1-7944-7213" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+                <infoLink id="d6fb-990a-cf1a-a870" name="Crush" hidden="false" targetId="3b2c-1f93-82f0-ab48" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
@@ -3426,7 +4090,7 @@
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="cd1e-0dd8-e79b-4dc6" name="Transports and Tows" hidden="false" targetId="5603-1d69-6627-f29f" primary="true"/>
+        <categoryLink id="cd1e-0dd8-e79b-4dc6" name="Transport Vehicle or Tow" hidden="false" targetId="7e43-e078-b049-442f" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="4ac3-7ca8-d8d0-685a" name="Add a Forward-facing Pintle-mounted LMG" hidden="false" collective="false" import="true" type="upgrade">
@@ -3435,6 +4099,7 @@
           </constraints>
           <infoLinks>
             <infoLink id="2339-849d-7574-709d" name="Light Machine Gun (LMG)" hidden="false" targetId="4395-30a8-3685-9575" type="profile"/>
+            <infoLink id="6aa7-968f-6cb3-c6d5" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
@@ -3487,7 +4152,7 @@
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink id="62c1-251b-b08e-5822" name="Transports and Tows" hidden="false" targetId="5603-1d69-6627-f29f" primary="true"/>
+        <categoryLink id="62c1-251b-b08e-5822" name="Transport Vehicle or Tow" hidden="false" targetId="7e43-e078-b049-442f" primary="true"/>
       </categoryLinks>
       <selectionEntries>
       </selectionEntries>
@@ -3523,16 +4188,16 @@
   </selectionEntries>
   <rules>
     <rule id="3f4f-094d-62d0-426c" name="Death Before Dishonour" hidden="false">
-      <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+      <description>Many Japanese soldiers and officers continue to believe that a display of will through personal sacrifice will win the war for the Empire. An appropriate offer in blood at least ensures a spiritual victory. All Empire of Japan Infantry and Artillery units have the Fanatics special rule, and automatically pass Morale Checks for being assaulted by enemy Vehicles. Furthermore, Empire of Japan units may re-roll failed Order Tests when attempting to Assault.</description>
     </rule>
     <rule id="95b9-42de-3943-00ec" name="From Nowhere" hidden="false">
-      <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+      <description>With lessons well-learned from the attritional war in the Western Pacific, the Japanese make good use of the terrain to launch well-timed, close quarters attacks before withdrawing into prepared positions. Empire of Japan Infantry units on Ambush may Ambush Charge enemies that move within 12", rather than the usual 6". This still counts as a Surprise Charge. If the Ambush Charge goes over Rough Ground or Obstacles, or the ambushing unit begins in Rough Ground, the Ambush Charge distance is reduced to the Advance rate of the assaulting unit.</description>
     </rule>
     <rule id="f923-6399-de99-5969" name="Shadow Work" hidden="false">
-      <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+      <description>Rift-tech advances in stealth technology are several cuts above traditional camouflage, enabling them to blend with the shadows before launching their furious attacks. If deemed to be in Cover from enemy shooting, Empire of Japan units on Ambush Orders improve their Cover Save by +1.</description>
     </rule>
     <rule id="5f12-b893-0e44-b412" name="Secrets Of Iwo Jima" hidden="false">
-      <description>See the Empire of Japan army list (Warlord Games, November 2026).</description>
+      <description>The development and deployment of new distinct designs of Rift-tech, flies in the face of the Empire’s increasingly tenuous relationship with their former Axis allies, leading to questions as to the source of all of this new knowledge, if they are unaided by a Rift of their own… Empire of Japan Rift units attempting an Outflanking Manoeuvre may be ordered onto the table from Turn 2 onwards, rather than from Turn 3 onwards, entering the table from any point on the owning player's DZE or the left/right edge of the table (as written down during deployment). Furthermore, Japanese Rift units attempting an Outflanking Manoeuvre do not suffer the -1 modifier to the Order Test for moving onto the table from Reserve.</description>
     </rule>
   </rules>
 </catalogue>
