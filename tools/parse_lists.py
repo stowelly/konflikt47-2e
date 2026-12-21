@@ -14,7 +14,7 @@ FOOTER = re.compile(r'Permission to download|^\s*(January|February|March|April|M
 SEG = re.compile(r'\S(?:.*?\S)?(?=\s{3,}|\s*$)')
 LABELS = ('Unit Composition', 'Team Composition', 'Unit Type', 'Base Size', 'Standard Weapons',
           'Standard Weapon', 'Transport', 'Tow')
-SECTION = re.compile(r'^\s*(SPECIAL RULES|RIFT UNIT(?: \([^)]*\))?|HERO STATISTICS|OPTIONS|'
+SECTION = re.compile(r'^\s*(SPECIAL RULES|RIFT UNIT(?: \([^)]*\))?|HERO STATISTICS|OPTIONS?|'
                      r'(?:SQUAD|TEAM|VEHICLE) UPGRADES)\b')
 NUM = re.compile(r'^([+\-–]?)\s*(\d+)$')
 QNUM = re.compile(r'^(Inexperienced|Regular|Veteran):?\s+([+\-–]?\d+)$')
@@ -80,6 +80,12 @@ def group_bullets(lines):
         if i in owner:
             items[owner[i]].append(l)
             continue
+        # an unbulleted line that opens a new option ('Replace X with a Medium' above '• Radium Cannon')
+        # belongs to the bullet right below it, not to the option above
+        if i not in bullets and nxt_b == i + 1 and any(b < i for b in bullets) \
+                and re.match(r'(Replace|Add|Remove|Gain|Upgrade)\s', l.replace('•', ' ').strip()):
+            items[nxt_b].append(l)
+            continue
         if i not in bullets and nxt_b is not None and (l.strip().startswith('Inexperienced') or (
                 l.rstrip().endswith(',') and nxt_b == i + 1
                 and rows[nxt_b].split('•', 1)[1].strip()[:1].islower())):
@@ -91,12 +97,15 @@ def group_bullets(lines):
 
 
 def parse_item(item_lines, limit_col=None):
-    text, cost, qcost, limit, alt, choices = [], None, {}, None, None, {}
+    text, cost, qcost, limit, alt, choices, starred = [], None, {}, None, None, {}, False
     for l in item_lines:
         for c, s in segments(l.replace('•', ' ')):
             m, q = NUM.match(s), QNUM.match(s)
             if limit_col and c >= limit_col - 8 and (m or s.lower() in ('any', 'all', '-', '–')):
                 limit = s
+            elif re.match(r'^[+\-–]?\d+\s*/\s*[+\-–]?\d+\*$', s):
+                cost = int(s.split('/')[0].strip().replace('–', '-'))  # '+4/+3*': the starred cost is footnoted
+                starred = True
             elif re.match(r'^[+\-–]?\d+\s*/\s*[+\-–]?\d+$', s):
                 alt = [int(x.strip().replace('–', '-')) for x in s.split('/')]
             elif re.match(r'^[+\-–]?\d+ each$', s):
@@ -130,6 +139,8 @@ def parse_item(item_lines, limit_col=None):
         out['alternatives'] = alt
     if choices:
         out['choices'] = choices
+    if starred:
+        out['starred'] = True
     return out
 
 
@@ -208,6 +219,7 @@ def parse_unit(lines, name, req_idx, end_idx):
         m = SECTION.match(l)
         if m:
             cur = m.group(1).strip()
+            cur = 'OPTIONS' if cur == 'OPTION' else cur  # a single option is headed 'OPTION'
             sections[cur] = {'header': l, 'lines': []}
             continue
         if cur:
@@ -262,8 +274,15 @@ def parse_unit(lines, name, req_idx, end_idx):
             per_model = 'per model' in v['header']
             lc = v['header'].find('Limit')
             u['options'] = []
-            for it in group_bullets(v['lines']):
+            # '* +3 if Tough Fighters Squad Upgrade taken' under a cost like '+4/+3*'
+            notes = [re.match(r'^\*\s*([+\-–]?\d+)\s+if (.+?) Squad Upgrade taken', l.strip()) for l in v['lines']]
+            note = next((n for n in notes if n), None)
+            lines = [l for l, n in zip(v['lines'], notes) if not n]
+            for it in group_bullets(lines):
                 o = dict(parse_item(it, lc if lc > 0 else None), per_model=per_model)
+                if note and o.get('starred'):
+                    o['cost_if_upgrade'] = {'upgrade': note.group(2), 'cost': int(note.group(1).replace('–', '-'))}
+                o.pop('starred', None)
                 if 'choices' in o:  # "may take one of the following Hero stat points: Guts +10 / Luck +15"
                     for stat, c in o.pop('choices').items():
                         u['options'].append(dict(o, text=f'+1 {stat}', cost=c, exclusive_group=o['text']))

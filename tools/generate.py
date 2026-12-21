@@ -12,23 +12,24 @@ from xml.sax.saxutils import escape, quoteattr
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from weapons import EXTRA as EXTRA_WEAPONS, match, option_weapons  # noqa: E402
 import platoons as PL  # noqa: E402
+import errata  # noqa: E402
 
 GST_NS = 'http://www.battlescribe.net/schema/gameSystemSchema'
 CAT_NS = 'http://www.battlescribe.net/schema/catalogueSchema'
 GAME_NAME = "Konflikt '47 (2nd Edition)"
 REVISION = 1
-SOURCE = 'Warlord Games army lists, November 2026'
+SOURCE = 'Warlord Games army lists, December 2026'
 
 FACTIONS = {
-    'K47_Army-List_Axis_NOV_2026.txt': 'Axis',
-    'K47_Army-List_British-Commonwealth_NOV_2026-1.txt': 'British Commonwealth',
-    'K47_Army-List_Japan_NOV_2026.txt': 'Empire of Japan',
-    'K47_Army-List_Soviet_NOV_2026-1.txt': 'Soviet Bloc',
-    'K47_Army-List_US_NOV_2026.txt': 'United States',
+    'K47_Army-List_Axis_DEC_2026.txt': 'Axis',
+    'K47_Army-List_British-Commonwealth_DEC_2026.txt': 'British Commonwealth',
+    'K47_Army-List_Japan_DEC_2026.txt': 'Empire of Japan',
+    'K47_Army-List_Soviet_DEC_2026.txt': 'Soviet Bloc',
+    'K47_Army-List_USA_DEC_2026.txt': 'United States',
 }
 
 GENERIC_NOTE = "See the Konflikt '47 rulebook."
-LIST_NOTE = 'See the {fac} army list (Warlord Games, November 2026).'
+LIST_NOTE = 'See the {fac} army list (Warlord Games, December 2026).'
 PUBLIC = False
 WEAPONS = {}  # chart name -> profile, loaded from source/weapons.json
 RULEBOOK = {}  # rule name -> {'text', 'page', 'weapon'}, loaded from source/rulebook.json
@@ -123,7 +124,7 @@ ROMAN = {'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'IIC'}
 SPECIAL_WORDS = {'PZ.KPFW.': 'Pz.Kpfw.', 'PZ.KPFL.': 'Pz.Kpfl.', 'SD.KFZ.': 'Sd.Kfz.', 'AUSF.': 'Ausf.',
                  'MK': 'Mk', 'PANZER.': 'Panzer', 'MIT': 'mit', 'OF': 'of', 'THE': 'the', 'AND': 'and',
                  'IN': 'in', 'VON': 'von', 'DER': 'der', 'B': 'B', 'FOR': 'for', 'HMG': 'HMG', 'MMG': 'MMG',
-                 'PIAT': 'PIAT', 'QLT': 'QLT', 'US': 'US', 'US6': 'US6', 'GAZ': 'GAZ', 'IV': 'IV'}
+                 'PIAT': 'PIAT', 'QLT': 'QLT', 'US': 'US', 'US6': 'US6', 'GAZ': 'GAZ', 'IV': 'IV', 'SSF': 'SSF'}
 
 
 def title(name):
@@ -501,6 +502,19 @@ def gen_unit(w, fac, u, generic_rules, stats):
         cost = o.get('cost', cbq.get('Regular', next(iter(cbq.values()))) if cbq else 0)
         w.open('selectionEntry', id=oid, name=o['text'], hidden='false', collective='false', import_='true',
                type='model' if is_add else 'upgrade')
+        cif = o.get('cost_if_upgrade')
+        up_ids = [gid(uid, 'up', x['text']) for x in u.get('upgrades', [])
+                  if cif and x['text'].lower().startswith(cif['upgrade'].lower())]
+        if up_ids:  # e.g. SMGs cost +3 rather than +4 when the squad takes Tough Fighters
+            w.open('modifiers')
+            w.open('modifier', type='set', field=COST, value=cif['cost'])
+            w.open('conditions')
+            w.leaf('condition', field='selections', scope=uid, value='1', percentValue='false',
+                   shared='true', includeChildSelections='true', includeChildForces='false',
+                   childId=up_ids[0], type='atLeast')
+            w.close('conditions')
+            w.close('modifier')
+            w.close('modifiers')
         if cbq and quality_ids:
             w.open('modifiers')
             for q, c in cbq.items():
@@ -645,7 +659,7 @@ def main(src, out):
         WEAPONS.update({n: dict(name=n, **p) for n, p in EXTRA_WEAPONS.items()})
     rpath = os.path.join(os.path.dirname(src), 'rulebook.json')
     if os.path.exists(rpath):
-        RULEBOOK.update(json.load(open(rpath, encoding='utf-8')))
+        RULEBOOK.update(errata.apply(json.load(open(rpath, encoding='utf-8'))))
     generic = set()
     report = {}
     for f, fac in FACTIONS.items():

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <gameSystem id="79af-78f5-85b2-5ede" name="Konflikt '47 (2nd Edition)" revision="1" battleScribeVersion="2.03" authorName="Community" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
-  <readme>Generated from Warlord Games army lists, November 2026 and the Konflikt '47 rulebook (2025). Each Platoon is a force: add an Assault Platoon first, then any other Platoons and a Company Command.</readme>
+  <readme>Generated from Warlord Games army lists, December 2026 and the Konflikt '47 rulebook (2025). Each Platoon is a force: add an Assault Platoon first, then any other Platoons and a Company Command.</readme>
   <publications>
-    <publication id="0e23-6873-b2f3-b34d" name="Warlord Games army lists, November 2026"/>
+    <publication id="0e23-6873-b2f3-b34d" name="Warlord Games army lists, December 2026"/>
     <publication id="43a6-4c2e-2216-675b" name="Konflikt '47 Rulebook (2025)"/>
   </publications>
   <costTypes>
@@ -646,7 +646,7 @@ Crush weapons that roll hits with all of their shots automatically inflict one a
 If a Vehicle model is hit by all of the shots from a Crush weapon add the Pen values together (including the bonus hit) and roll for damage as a single hit with that Pen modifier.</description>
     </rule>
     <rule id="7eac-9eeb-685e-5856" name="Deadly (X)" publicationId="43a6-4c2e-2216-675b" page="102" hidden="false">
-      <description>Some combatants are extremely formidable at close quarters due to a variety of enhancements such as preternatural speed or strength. When in Close Quarters combat, Deadly models roll X number of dice as indicated in brackets to damage. For instance, Deadly (2) models would roll two dice each in Close Quarters combat.
+      <description>Some combatants are extremely formidable at close quarters due to a variety of enhancements such as preternatural speed or strength. When in Close Quarters combat, Deadly (X) models roll X number of dice as indicated in brackets to damage Infantry or Artillery units, or X number of dice as indicated in brackets to hit Vehicle units. For instance, Deadly (2) models would roll two dice each in Close Quarters combat.
 
 If a unit of Deadly models wins an Assault and scores damage against an Armoured Vehicle, determine the damage results as for weapons with a Pen value of +1 or more (rather than automatically rolling on the Superficial Damage Results Table).
 
@@ -699,7 +699,7 @@ When firing Flak, measure the range between the shooter and target ignoring ever
 Do not roll to damage the aircraft, instead just tally up the number of hits scored in total by all Flak weapons that fired at it. If this total is 7 or more, then the aircraft has been shot down or forced to abort the attack – the aircraft marker or model is removed. Otherwise, proceed with the ground attack as normal.</description>
     </rule>
     <rule id="83a1-4a21-e20e-a086" name="Flamethrower" publicationId="43a6-4c2e-2216-675b" page="79" hidden="false">
-      <description>Hits from Flamethrowers allow no Cover Saves. This makes Flamethrowers especially effective against troops in Bunkers or behind Cover, as well as troops on a Down Order, which is not a good defence against flaming liquids being sprayed over the area. When shooting with a Flamethrower, roll a single die to hit as normal, but if you score a hit, it is multiplied into D6 hits (or D6+1 hits in the case of a Vehicle-mounted Flamethrower).
+      <description>Hits from Flamethrowers allow no Cover Saves. This makes Flamethrowers especially effective against troops in Bunkers or behind Cover, as well as troops on a Down Order, which is not a good defence against flaming liquids being sprayed over the area. When shooting with a Flamethrower, roll a single die to hit as normal, but if you score a hit, it is multiplied into D6 hits in the case of an Infantry Flamethrower, or D6+1 hits in the case of a Vehicle Flamethrower.
 
 Flamethrowers always hit the Top Armour of Vehicles – this represents the tendency of burning liquid to seep through hatches and other openings. Also, Flamethrowers don’t rely on kinetic energy to penetrate a target’s armour, so their Pen is not modified by range.
 
@@ -707,7 +707,7 @@ Any unit hit by a Flamethrower takes 1 Pin Marker because it has been hit, and a
 
 Any unit firing a Flamethrower (whether Infantry or Vehicle) also receives 1 Pin Marker, whether they hit or missed the target. This represents the danger and confusion these weapons inflict on the operators themselves. A unit hit by a Flamethrower must make a Morale Check once firing has been worked out and Pin Markers allocated, regardless of the number of casualties caused, and even if none were caused. A unit failing this check is destroyed immediately – its morale completely shattered. Vehicles failing their Morale Check in this way are abandoned and considered destroyed.
 
-After a model fires an Infantry Flamethrower, roll a D6. On a result of 1 or 2, the Flamethrower has run out of fuel and is now useless. If this happens, the model carrying the Flamethrower counts as being armed with a Pistol instead for the remainder of the game.
+After an Infantry model fires an Infantry Flamethrower, roll a D6. On a result of 1 or 2, the Flamethrower has run out of fuel and is now useless. If this happens, the model carrying the Flamethrower counts as being armed with a Pistol instead for the remainder of the game.
 
 After shooting with a Vehicle-mounted Flamethrower, roll a D6 (or a die for each Flamethrower fired, if the Vehicle has more than one). On a result of 1 or 2, that Flamethrower has run out of fuel and is now useless. This does not otherwise affect the Vehicle.
 
@@ -717,6 +717,8 @@ When rolling on the Damage Effects Chart (see page 119) against a Vehicle equipp
       <description>Whether through leathery pinions or personal jet packs, several units are capable of taking flight across short distances on the battlefield. Such units can use powered leaps to quickly clear intervening obstacles without leaving themselves as a tempting target by hovering in the air for too long. When using Flight, models move up to 12" on an Advance Order and 18" on a Run Order, and ignore all terrain while moving including Obstacles (unless they are specifically configured to counter Flight). If, when using Flight, a unit Runs, it must land in Open Ground at the end of its move; if an Advance move is used, it may land in Rough Ground. A unit with Flight is not obliged to make use of this special rule – for instance, if it wishes to make an Assault against a unit in Rough Ground, which is not normally accessible using a Run Order whilst using Flight. In these cases they move as per normal infantry of their type.
 
 Flight units have special rules for entering and exiting Buildings (see the Buildings section on page 133 for more details). In the case of Buildings with a flat roof, a Flight unit can move directly onto it from any direction.
+
+Units using Flight can be targeted by Ambush Fire as normal, but may usually only be subject to an Ambush Charge at the beginning or end of their move; i.e., they either begin or end their movement within 6" of an enemy unit on Ambush. The exception is if the Ambushing unit also has the Flight special rule, in which case it may interrupt a unit moving using Flight at any point if it comes within 6".
 
 A Flight unit moving onto the table from Reserve using Run or Advance Orders can deploy directly to any point on the tabletop by dropping from above. The Flight unit may not move any further as part of the same Order if it deploys in this way. The arrival location must be in Open Ground, and arriving models may not be placed within 1" of friendly or enemy models.
 
@@ -783,7 +785,7 @@ A Hyper Velocity shot gets an additional +1 ‘to hit’ modifier and +1 Pen. Hy
 
 Furthermore, when a hit is scored with a Hyper Velocity shot, it may punch straight through the target unit into a second unit behind. When measuring for range as normal (i.e. to the closest visible model in the target unit), extend the measurement in a 1" wide straight line 12" beyond. If this line crosses another unit (friend or foe), then it may also be impacted.
 
-Determine whether there is a second target unit before the first unit reacts, including any use of the Recce special rule. Roll to hit this second unit as if it had been targeted by a normal attack from the firing weapon (i.e. the second attack does not benefit from Hyper Velocity). A second unit targeted in this way cannot react in any way.
+Determine whether there is a second target unit before the first unit reacts, including any use of the Recce special rule. Roll to hit this second unit as if it had been targeted by a normal attack from the firing weapon (i.e. the second attack does not benefit from Hyper Velocity), with the exception that it also ignores Cover Saves. A second unit targeted in this way cannot react in any way.
 
 Overload. A Hyper Velocity weapon Overloaded by exhausting a Surging Rift Die gains +2 ‘to hit’ and +2 Pen, but the firing unit suffers D3 Pin Markers afterwards as a consequence.</description>
     </rule>
@@ -827,6 +829,8 @@ When fired against Vehicles, Hits from Indirect Fire weapons always strike the v
       <description>Some Vehicles have the ability to jump considerable distances with the aid of boosters or gravity repulsors. A Vehicle can choose to use Jump movement when on Run or Advance Orders. A Vehicle using Jump movement may only pivot once at the beginning of its movement but then ignores all terrain while moving.
 
 If a Vehicle using Jump movement is on a Run Order it must land in Open Ground at the end of its move, if an Advance Order is used it may land in Rough Ground.
+
+Units using Jump can be targeted by Ambush Fire as normal, but may usually only be subject to an Ambush Charge at the beginning or end of their move; i.e., they either begin or end their movement within 6" of an enemy unit on Ambush. The exception is if the Ambushing unit has the Flight special rule, in which case it may interrupt a unit moving using Jump at any point if it comes within 6".
 
 A Jump Vehicle moving onto the table from Reserve using Run or Advance Orders can deploy directly to any point on the battlefield by dropping from above. The Jump Vehicle may not move any further in the same Order if it deploys in this way. The arrival point must be in Open Ground and arriving models may not be placed within 1" of friendly or enemy models.
 
@@ -878,7 +882,7 @@ Recce Vehicles cannot react with an Escape if they are towing anything, or if th
 Rift weapons don’t rely on kinetic energy to penetrate a target’s armour, so their Pen is not modified by range.</description>
     </rule>
     <rule id="e21c-5de3-c552-17c8" name="Shaped Charge" publicationId="43a6-4c2e-2216-675b" page="85" hidden="false">
-      <description>The warhead of these rocket-propelled grenades can take out any Tank it strikes head-on. These are very powerful weapons that don’t rely on velocity to penetrate armour, so they never gain the +1 Pen for Point-blank range.
+      <description>The warhead of these rocket-propelled grenades can take out any Tank it strikes head-on. These are very powerful weapons that don’t rely on velocity to penetrate armour, so their Pen is not modified by range.
 
 Advanced lightweight armour incorporated into Powered Armour and Walkers has proved well able to absorb hits from Shaped Charge weapons with considerably less damage. Halve the Pen value (rounding up) of Shaped Charge weapons when rolling to damage Walkers and Powered Armour. Vehicles that have upgraded their Tracks to Legs do not benefit from this rule.</description>
     </rule>
@@ -948,7 +952,7 @@ If the target unit consists of a single model, all hits from Tesla Arc weapons f
 Overload. A Tesla Arc can be Overloaded by exhausting a Surging Rift Die to create double the normal number of Tesla Arcs, but the firing unit suffers D6-2 Tesla Arc hits from its own weapon(s) after the attack has been resolved. Vehicles use their own Top Armour Value during an Overload.</description>
     </rule>
     <rule id="f895-36c5-0d26-f7cf" name="Tough Fighters" publicationId="43a6-4c2e-2216-675b" page="106" hidden="false">
-      <description>Some troops excel at close quarters fighting; whether because of special selection or training, like commando units, potent close quarters weapons like SMGs, or sheer temperament. When Tough Fighters are fighting at Close Quarters they roll 1 additional die when rolling for damage.</description>
+      <description>Some troops excel at close quarters fighting; whether because of special selection or training, like commando units, potent close quarters weapons like SMGs, or sheer temperament. When Tough Fighters are fighting at Close Quarters against Infantry or Artillery units they roll 1 additional die when rolling for damage.</description>
     </rule>
     <rule id="d2ae-bdf9-aab6-420b" name="Turn on the Spot" publicationId="43a6-4c2e-2216-675b" page="130" hidden="false">
       <description>These Vehicles are so small and agile that they can Turn on the Spot, enabling them to reverse at full speed when executing a Run Order, and finish the move facing in the direction of travel.</description>
@@ -1431,6 +1435,14 @@ Overload. A Tesla Arc can be Overloaded by exhausting a Surging Rift Die to crea
         <characteristic name="Shots" typeId="94ac-f019-a547-1544">1</characteristic>
         <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+5</characteristic>
         <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Team, Fixed, Anti-tank Gun, HE (1"), Rift Weapon; Corrosive D3</characteristic>
+      </characteristics>
+    </profile>
+    <profile id="e057-b1bc-dd38-9e66" name="Zvukovoy Avtomat (Vehicle)" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">
+      <characteristics>
+        <characteristic name="Range" typeId="c603-cda3-fb20-d6b7">12"</characteristic>
+        <characteristic name="Shots" typeId="94ac-f019-a547-1544">3</characteristic>
+        <characteristic name="Pen" typeId="1020-3de2-80be-aa6f">+1</characteristic>
+        <characteristic name="Special Rules" typeId="108a-d95b-bfc8-077c">Assault, Rift Weapon; Shockwave</characteristic>
       </characteristics>
     </profile>
     <profile id="53bc-ba42-a903-9f66" name="Energy Projections" hidden="false" typeId="5182-ad03-a642-e639" typeName="Weapon">

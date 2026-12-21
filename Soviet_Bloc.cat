@@ -7,7 +7,7 @@
           <characteristics>
             <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Hero (May be used as a Company Commander) (Veteran)</characteristic>
             <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f">1 Heroic Officer</characteristic>
-            <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c">Drugov – 25mm</characteristic>
+            <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c">Drugov – 40mm</characteristic>
             <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">Drugov – Assault Rifle, Teeth and Claws (+2 Pen at Close Quarters) / Ursus Bodyguards – Teeth and Claws (+2 Pen at Close Quarters)</characteristic>
             <characteristic name="Movement" typeId="f791-84c4-be1d-df26">6" 12"</characteristic>
             <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">7+</characteristic>
@@ -79,6 +79,78 @@
       </selectionEntries>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="160"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2c51-a9de-e361-d342" name="Svetlana Volkova and “Nina”" hidden="false" collective="false" import="true" type="unit" publicationId="0e23-6873-b2f3-b34d">
+      <profiles>
+        <profile id="cda5-719b-9536-fb63" name="Svetlana Volkova and “Nina”" hidden="false" typeId="8ecf-8a8f-f881-aeb3" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Hero (Veteran)</characteristic>
+            <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f">1 Heroic Sniper (Svetlana) and Assistant (“Nina”)</characteristic>
+            <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c">32mm</characteristic>
+            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">Svetlana – PTRS-46 Pulya-Poykbi / “Nina” – Assault Rifle</characteristic>
+            <characteristic name="Movement" typeId="f791-84c4-be1d-df26">6" 12"</characteristic>
+            <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">6+</characteristic>
+            <characteristic name="Morale Value" typeId="86f0-2499-f029-612d">10</characteristic>
+            <characteristic name="Transport" typeId="6557-c4b8-d8bf-1d7d"></characteristic>
+            <characteristic name="Tow" typeId="27d4-8b9e-09b4-97ac"></characteristic>
+          </characteristics>
+        </profile>
+        <profile id="c2f6-ae81-69f2-3b5b" name="Svetlana Volkova and “Nina”" hidden="false" typeId="c990-fb9e-f68d-7510" typeName="Hero Statistics">
+          <characteristics>
+            <characteristic name="Guts" typeId="f025-0039-363a-37ba">2</characteristic>
+            <characteristic name="Rift Mastery" typeId="c4f3-73fa-39b7-0312"></characteristic>
+            <characteristic name="Luck" typeId="6b5e-3e3d-d3cb-6195">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="02b9-4e55-050b-0131" name="Rift Unit" hidden="false" typeId="5307-7b1b-64b7-e299" typeName="Rift Unit">
+          <characteristics>
+            <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
+            <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Practised Eye. When executing a Fire Order and using the Mode a profile, Svetlana may make use of this enhancement before rolling to hit. The PTRS-46 gains the Anti-tank Gun special rule and gains an additional +1 Pen for this attack. If a Vehicle is hit by this attack and the die roll to damage equals its Damage Value, roll on the Full Damage Results Table. Exhaust Svetlana’s Rift Die after the Fire Order has been resolved. Note that “Nina” may not make use of this Enhancement if Svetlana has been removed as a casualty.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Svetlana’s PTRS-46 Pulya-Poykbi gains the Assault special rule when using the Mode a profile. This Surging Bonus only applies whilst “Nina” remains in play.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">May only execute Down or Rally Orders.</characteristic>
+            <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="c009-8f22-4f02-2df8" name="Daughter of the Motherland" hidden="false">
+          <description>Whilst “Nina” remains in play, this unit ignores negative to hit modifiers resulting from Pin Markers. If “Nina” is ever removed as a casualty, Svetlana’s Damage Value is reduced to 5+.</description>
+        </rule>
+        <rule id="6e81-06c9-5202-150f" name="Lessons of Stalingrad" hidden="false">
+          <description>Enemy models with the Sniper special rule may not pick Svetlana as a casualty after having successfully rolled to hit and damage.</description>
+        </rule>
+        <rule id="1b31-26a9-35b2-4996" name="Modified PTRS-46" hidden="false">
+          <description>When using the Mode a weapon profile, Svetlana’s PTRS-46 gains the Sniper rule with the exception that it does not gain the Team Weapon special rule; its range becomes 36" when using the scope. If “Nina” is ever removed as a casualty, Svetlana may not execute Run Orders, and may not fire the weapon on an Advance Order.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="e5df-9608-38ad-ce36" name="Fieldcraft" hidden="false" targetId="4a43-b4ae-67fd-f22c" type="rule"/>
+        <infoLink id="0fb8-ecf3-e59d-4950" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="5c38-4387-9521-dc1c" name="PTRS-46 Pulya-Poykbi (Mode a)" hidden="false" targetId="b110-37ee-9815-cbcc" type="profile"/>
+        <infoLink id="6d57-b139-c033-9046" name="PTRS-46 Pulya-Poykbi (Mode b)" hidden="false" targetId="9eac-6e61-4405-470c" type="profile"/>
+        <infoLink id="9fd8-7c81-0e29-9e82" name="Assault Rifle" hidden="false" targetId="0160-5e1b-9ee5-c9b3" type="profile"/>
+        <infoLink id="a51b-15bd-fecb-4bd8" name="Mode" hidden="false" targetId="e93a-f15a-044e-8cfc" type="rule"/>
+        <infoLink id="f28e-71d5-189f-8a93" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="4f3b-6c5b-9281-e761" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="true"/>
+        <categoryLink id="d8db-3293-70dc-af91" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="996b-a3e7-5bb7-7220" name="1 Heroic Sniper (Svetlana) and Assistant (“Nina”)" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a834-10cf-f930-4289" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="81b8-f262-ed7b-c6ee" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="04d6-9444-c218-8681" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="3b9b-0b9a-e83c-cf9a" name="Company Commander – Officer" hidden="false" collective="false" import="true" type="unit" publicationId="0e23-6873-b2f3-b34d">
@@ -1225,6 +1297,13 @@
           </costs>
         </selectionEntry>
         <selectionEntry id="e94b-7e3e-e512-e98b" name="Replace Rifle with SMG" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="04d6-9444-c218-8681" value="3">
+              <conditions>
+                <condition field="selections" scope="0e36-1186-a1b7-62a9" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c0eb-6f89-c523-e392" type="atLeast"/>
+              </conditions>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="92cd-1a40-40ab-98b6" type="max"/>
           </constraints>
@@ -1746,7 +1825,7 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Killing Mist. When issued an Order a Moroz Gul Squad can opt to create an icy mist around themselves for the remainder of the Game Turn. This confers the Moroz Gul Squad Light Cover that moves with the unit. Killing Mist negates any Defensive Position bonus if the Moroz Gul Squad assaults in the same turn. If assaulting models in Open Ground the Moroz Gul Squad resolves their damage and casualties are removed before the enemy has a chance to retaliate. If a Moroz Gul squad uses Killing Mist exhaust its Rift Die after it has executed its Order.</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Killing Mist. When issued an Order a Moroz Gul Squad can opt to create an icy mist around themselves for the remainder of the Game Turn. This confers the Moroz Gul Squad Soft Cover that moves with the unit. Killing Mist negates any Defensive Position bonus if the Moroz Gul Squad assaults in the same turn. If assaulting models in Open Ground the Moroz Gul Squad resolves their damage and casualties are removed before the enemy has a chance to retaliate. If a Moroz Gul squad uses Killing Mist exhaust its Rift Die after it has executed its Order.</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain +1 Pen in Close Quarters.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">May not be issued Run Orders.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
@@ -3446,32 +3525,24 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f24b-48b0-77f3-e82b" type="max"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry id="9ce2-f1af-8a42-4b93" name="Replace Twin Forward-facing HMGs with Infantry Flamethrower" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="c955-3fda-17c8-7350" name="Replace Twin Forward-facing HMGs with Flamethrower (Vehicle)" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
-                <infoLink id="32ce-4b71-2472-a0ba" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
-                <infoLink id="7daa-6556-a904-33fc" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
-                <infoLink id="9231-606a-b14b-47b8" name="Flamethrower" hidden="false" targetId="83a1-4a21-e20e-a086" type="rule"/>
+                <infoLink id="0808-7a4c-81c8-525c" name="Flamethrower (Vehicle)" hidden="false" targetId="eab6-db4b-6b50-140a" type="profile"/>
+                <infoLink id="8c71-d6fd-bd09-2c22" name="Flamethrower" hidden="false" targetId="83a1-4a21-e20e-a086" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="10"/>
               </costs>
             </selectionEntry>
-          </selectionEntries>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="55c3-e6ef-50a4-1fa4" name="Replace Twin Forward- HMGs" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="269f-b538-b04c-3948" type="max"/>
-          </constraints>
-          <selectionEntries>
-            <selectionEntry id="2eff-b7eb-de9d-39a8" name="Replace Twin Forward- HMGs with Zvukovoy Avtomat" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="922e-6791-2033-5db1" name='Replace Twin Forward-facing HMGs with Zvukovoy Avtomat (Vehicle) – A Vehicle-mounted Zvukovoy Avtomat has a range of 12" rather than 6"' hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
-                <infoLink id="4232-33d7-60e4-5f40" name="Zvukovoy Avtomat" hidden="false" targetId="eb90-6b5a-b8b3-38ab" type="profile"/>
-                <infoLink id="501e-6cc4-b211-c6e0" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
-                <infoLink id="36ad-faf9-83fa-5733" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
-                <infoLink id="9935-473e-83f1-f3fb" name="Shockwave" hidden="false" targetId="7310-1319-b342-0b13" type="rule"/>
+                <infoLink id="4ec8-46fe-9ed9-2d2b" name="Zvukovoy Avtomat (Vehicle)" hidden="false" targetId="e057-b1bc-dd38-9e66" type="profile"/>
+                <infoLink id="0646-32be-8721-58f0" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+                <infoLink id="b4e5-7b1b-fa37-67e8" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+                <infoLink id="6968-3686-9420-e2c7" name="Shockwave" hidden="false" targetId="7310-1319-b342-0b13" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="-5"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>

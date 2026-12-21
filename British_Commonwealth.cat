@@ -3816,14 +3816,6 @@
         <categoryLink id="dce7-a1c3-e3f7-b595" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="8f84-b86e-f38d-6c40" name='Radium Cannon – A Medium Radium Cannon has the following weapon profile: Type Range Shots Pen Special Rules Medium Radium Team, Fixed, Anti-tank Gun, HE (1"), 30" 1 +5 Cannon Rift Weapon; Corrosive D3' hidden="false" collective="false" import="true" type="upgrade">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7ba-9c3c-70e4-aa91" type="max"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="04d6-9444-c218-8681" value="-40"/>
-          </costs>
-        </selectionEntry>
         <selectionEntry id="3514-a29a-de85-b21b" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6afd-8ab7-18c9-ccb0" type="max"/>
@@ -3842,17 +3834,35 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="df85-5457-b537-ee7d" type="max"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry id="d549-c71b-6bd7-7bb5" name="Replace Forward-facing Medium Rocket System with Twin HMGs mounted to each Arm Replace Hull-mounted M17 Tesla Cannon with a Medium" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="98fc-f3cb-fb28-4496" name="Replace Forward-facing Medium Rocket System with Twin HMGs mounted to each Arm – Arm-mounted HMGs do not halve their Shots value for being mounted on a Vehicle, A Percival armed with HMGs may not make Close Quarters attacks with its Arms" hidden="false" collective="false" import="true" type="upgrade">
               <infoLinks>
-                <infoLink id="8edc-26b1-a390-d3b4" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
-                <infoLink id="ce82-86aa-87f8-57ee" name="M17 Tesla Cannon" hidden="false" targetId="00f8-d576-5405-fbf3" type="profile"/>
-                <infoLink id="c168-da65-7d22-392d" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
-                <infoLink id="7f7f-a2b7-5773-c7b0" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
-                <infoLink id="5a02-b490-50cb-1c6d" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
-                <infoLink id="ac75-cb78-1edd-f4b5" name="Tesla Arc" hidden="false" targetId="fba7-4921-e3c4-9147" type="rule"/>
+                <infoLink id="5dfd-80d0-1c02-d228" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+                <infoLink id="f10b-812c-4c97-6b4c" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="979c-f3a0-9f40-8f74" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="04d6-9444-c218-8681" value="105"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="4952-61d0-49b7-3bde" name="Replace Hull-mounted M17 Tesla Cannon" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c57b-4e23-9372-8398" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="e37b-6325-69e9-473a" name='Replace Hull-mounted M17 Tesla Cannon with a Medium Radium Cannon – A Medium Radium Cannon has the following weapon profile: Type Range Shots Pen Special Rules Medium Radium Team, Fixed, Anti-tank Gun, HE (1"), 30" 1 +5 Cannon Rift Weapon; Corrosive D3' hidden="false" collective="false" import="true" type="upgrade">
+              <infoLinks>
+                <infoLink id="ccc5-0990-81b2-6941" name="Medium Radium Cannon" hidden="false" targetId="2321-e872-ffff-e0c8" type="profile"/>
+                <infoLink id="4b06-c4af-1df5-7839" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+                <infoLink id="79ac-e1c8-46e9-a5da" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+                <infoLink id="a6b3-4047-5abf-b4bd" name="Anti-tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+                <infoLink id="5c45-12db-2859-c209" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
+                <infoLink id="5282-e57d-b595-145a" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+                <infoLink id="a6eb-2c86-14dc-994e" name="Corrosive D3" hidden="false" targetId="ad1e-b066-7a59-a884" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="-40"/>
               </costs>
             </selectionEntry>
           </selectionEntries>

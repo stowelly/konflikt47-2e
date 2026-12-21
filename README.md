@@ -1,21 +1,29 @@
 # Konflikt '47 (2nd Edition) – BattleScribe / New Recruit data
 
 Community data for Warlord Games' *Konflikt '47* (2025 edition), generated from the
-free army lists published in **November 2026**:
+free army lists published on **11 December 2026**, with the **FAQ & Errata v1.5 (December 2026)** applied:
 
 | Catalogue | Source PDF | Units |
 |---|---|---|
-| `Axis.cat` | K47_Army-List_Axis_NOV_2026 | 60 |
-| `British_Commonwealth.cat` | K47_Army-List_British-Commonwealth_NOV_2026 | 50 |
-| `Empire_of_Japan.cat` | K47_Army-List_Japan_NOV_2026 | 41 |
-| `Soviet_Bloc.cat` | K47_Army-List_Soviet_NOV_2026 | 42 |
-| `United_States.cat` | K47_Army-List_US_NOV_2026 | 58 |
+| `Axis.cat` | K47_Army-List_Axis_DEC_2026 | 60 |
+| `British_Commonwealth.cat` | K47_Army-List_British-Commonwealth_DEC_2026 | 50 |
+| `Empire_of_Japan.cat` | K47_Army-List_Japan_DEC_2026 | 41 |
+| `Soviet_Bloc.cat` | K47_Army-List_Soviet_DEC_2026 | 43 |
+| `United_States.cat` | K47_Army-List_USA_DEC_2026 | 59 |
 
 Weapon profiles come from Warlord's free **Konflikt '47 Quick Reference** (7 October 2025, v2). Special rules text
-and the Force Selection (Platoon) rules come from the **Konflikt '47 rulebook** (2025).
+and the Force Selection (Platoon) rules come from the **Konflikt '47 rulebook** (2025), which Warlord now gives away as a
+free PDF. Everything the build reads is free from
+[warlord-community.warlordgames.com/konflikt-47-army-lists](https://warlord-community.warlordgames.com/konflikt-47-army-lists/)
+(the army lists, the FAQ & Errata and a link to the rulebook PDF) and konflikt47.com (the Quick Reference).
 
-**This repository holds Warlord Games' rules text and must stay private.** The army lists are licensed for personal
-use only and the rulebook is a paid product. `./build.sh --public` builds a copy without the text.
+The rulebook's errata from the FAQ & Errata are applied to the rule text by `tools/errata.py`: Flamethrower,
+Hyper Velocity, Shaped Charge, Deadly (X), Tough Fighters, Flight and Jump. The FAQ's other answers are clarifications,
+not rule changes, and aren't in the data.
+
+**This repository holds Warlord Games' rules text and must stay private.** The rulebook and army lists are free to
+download, but they're still Warlord's copyright, and the army lists are licensed for personal use only, so the text
+can't be republished. `./build.sh --public` builds a copy without the text.
 
 Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the repo, following the BSData template. Built from scratch, not from the first-edition BSData files.
 
@@ -61,7 +69,7 @@ is being confirmed with the New Recruit community, so the repo has no release pa
 ## Rebuilding
 
 Needs `pdftotext` (poppler), Python 3 and PyMuPDF (`pip install pymupdf`). Put the army list PDFs, the Quick
-Reference PDF and `Konflikt_47_Core_Rulebook_2025.pdf` in `source/`, then:
+Reference PDF and the free rulebook PDF (saved as `Konflikt_47_Core_Rulebook_2025.pdf`) in `source/`, then:
 
 ```bash
 ./build.sh            # full text, for this private repo
@@ -71,7 +79,7 @@ Reference PDF and `Konflikt_47_Core_Rulebook_2025.pdf` in `source/`, then:
 Pipeline: `pdftotext -layout` → `tools/parse_lists.py` (PDF text → `source/units.json`) →
 `tools/parse_weapons.py` (Quick Reference → `source/weapons.json`) → `tools/parse_rulebook.py` (rulebook →
 `source/rulebook.json`, reading the two-column pages with `tools/rulebook_text.py`) → `tools/generate.py` (JSON → `.gst`/`.cat`,
-weapon names matched by `tools/weapons.py`) → `tools/validate.sh` (schema, then `tools/check_refs.py` for unique IDs and resolvable references, then
+weapon names matched by `tools/weapons.py`, rulebook errata applied by `tools/errata.py`) → `tools/validate.sh` (schema, then `tools/check_refs.py` for unique IDs and resolvable references, then
 `tools/simulate.py`, which prices sample builds from the XML and compares them with hand-totalled PDF costs).
 IDs come from a hash of each unit's and option's name, so they don't change between rebuilds; existing
 rosters keep working when the points change.
@@ -82,3 +90,12 @@ rosters keep working when the points change.
 - Japan, Flamethrower Team: the PDF prints the team's weapons under *Unit Type*. The parser sets the type to *Flamethrower Team*.
 - Rules beside a second column (Kimura's *Energy Projections – (See right)*) take their text from that column.
 - Japanese names: the PDF font drops macrons (*Onryō* comes out as "ONRYO-"). The generator fixes these names.
+- Starred costs with a footnote (the December 2026 Soviet and Japanese *Replace Rifle with SMG +4/+3\** — "\* +3 if Tough
+  Fighters Squad Upgrade taken"): the option costs +4, and +3 once the squad takes Tough Fighters. The footnote isn't
+  added to the text of the option above it.
+- A single option headed *OPTION* (the Type 7 Sasori's Light Anti-tank Gun) is read like *OPTIONS*.
+- An unbulleted line that starts a new option just above its bullet (the Percival's *Replace Hull-mounted M17 Tesla
+  Cannon with a Medium* / *• Radium Cannon*) belongs to that option, not to the one above it.
+- Weapons a vehicle option adds as *(Vehicle)* (the DM-40 Molot's Flamethrower and Zvukovoy Avtomat) link the
+  vehicle profiles. The Zvukovoy Avtomat (Vehicle) has its own 12" profile in `tools/weapons.py`, as the army list
+  gives it.

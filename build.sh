@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild the BattleScribe data from Warlord's army list PDFs.
 # Usage: ./build.sh [--public]    (put the K47_Army-List_*.pdf files, the Konflikt47_Quick_Reference_*.pdf and
-#                                  the Konflikt_47_Core_Rulebook_2025.pdf in source/ first; needs pdftotext and PyMuPDF)
+#                                  the free rulebook PDF saved as Konflikt_47_Core_Rulebook_2025.pdf in source/ first; needs pdftotext and PyMuPDF)
 #   --public  leave Warlord's rules text out of the data (names, stats, points, options and page references only)
 set -euo pipefail
 cd "$(dirname "$0")"

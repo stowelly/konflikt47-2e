@@ -898,7 +898,7 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if carrying Type 10 Shiboru Rifles - see Konflikt '47 Rulebook, Page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Infiltration Platoon Commander may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Infiltration Platoon Commander may set up again anywhere on the table that is at least 6” from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Infiltration Platoon Commander may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Infiltration Platoon Commander may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Infiltration Platoon Commander may set up again anywhere on the table that is more than 6” from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Infiltration Platoon Commander may use this enhancement whilst locked in Close Quarters.</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Deadly (2) special rule.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
@@ -1508,6 +1508,13 @@
           </costs>
         </selectionEntry>
         <selectionEntry id="235d-27a7-2107-b11c" name="Replace Rifle with SMG" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="04d6-9444-c218-8681" value="3">
+              <conditions>
+                <condition field="selections" scope="7165-cae9-f8f7-0c9a" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c6b7-0849-1248-50ff" type="atLeast"/>
+              </conditions>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="85a3-52f1-de08-3044" type="max"/>
           </constraints>
@@ -2217,7 +2224,7 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if carrying Type 10 Shiboru Rifles – see Konflikt ’47 rulebook, page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Attack Squad may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Attack Squad may set up again anywhere on the table that is at least 6" from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Attack Squad may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Bon Odori (Spirit Dance). After executing an Advance, Run, or Fire Order a Ghost Attack Squad may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the unit is destroyed. If the Morale Check is passed, then the Ghost Attack Squad may set up again anywhere on the table that is more than 6" from any enemy unit and any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. A Ghost Attack Squad may use this enhancement whilst locked in Close Quarters.</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Deadly (2) special rule.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
@@ -2370,7 +2377,7 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Kage no Kōgeki (Shadow Attack). When declaring an Assault and issued a Run Order, a Shadow Warrior Squad may make use of this Enhancement. If it does, it may charge any enemy unit within its Line of Sight, regardless of the distance to that unit. If it does so it must make a Morale Check. If the Morale Check is failed, the Shadow Warrior Squad is destroyed. If the Morale Check is passed, then the Shadow Warrior Squad may assault the target unit. Move the closest model into base contact with the closest model in the target unit by the shortest possible route, before placing the other models in base contact as you would for a normal Assault. The target may react by firing as normal, however, any unit called upon to make a Morale Test as a result of the Shadow Warrior Squad's Horror rule applies a –1 modifier to the result. Any reaction fire is resolved before the Shadow Warrior Squad moves into base contact for the purposes of establishing any Cover – in an exception to the normal Assault rules, weapons with a maximum range of 6" or less may not be used in reaction fire during the use of this Enhancement. Targets of a Kage no Kōgeki can never benefit from a Defensive Position Bonus. This Assault move will not normally trigger any Ambush Orders, the only exception is if the target unit itself is on an Ambush Order. Exhaust the Shadow Warrior Squad's Rift Die after it has completed its Run Order. Note that if locked in Close Quarters, the Rift Die will exhaust after the second round of Close Quarters is resolved.</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Kage no Kōgeki (Shadow Attack). When declaring an Assault and issued a Run Order, a Shadow Warrior Squad may make use of this Enhancement. If it does, it may charge any enemy unit within its Line of Sight, regardless of the distance to that unit. If it does so it must make a Morale Check. If the Morale Check is failed, the Shadow Warrior Squad is destroyed. If the Morale Check is passed, then the Shadow Warrior Squad may assault the target unit. Move the closest model into base contact with the closest model in the target unit by the shortest possible route, before placing the other models in base contact as you would for a normal Assault. The target may react by firing as normal, however, any unit called upon to make a Morale Test as a result of the Shadow Warrior Squad's Horror rule applies a –1 modifier to its Morale Value. Any reaction fire is resolved before the Shadow Warrior Squad moves into base contact for the purposes of establishing any Cover – in an exception to the normal Assault rules, weapons with a maximum range of 6" or less may not be used in reaction fire during the use of this Enhancement. Targets of a Kage no Kōgeki can never benefit from a Defensive Position Bonus. This Assault move will not normally trigger any Ambush Orders, the only exception is if the target unit itself is on an Ambush Order. Exhaust the Shadow Warrior Squad's Rift Die after it has completed its Run Order. Note that if locked in Close Quarters, the Rift Die will exhaust after the second round of Close Quarters is resolved.</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Deadly (3) special rule replaced with Deadly (4) special rule.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast and Fieldcraft special rules.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
@@ -3621,6 +3628,21 @@
         <categoryLink id="851c-b976-b656-ff6b" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="210a-c699-f60e-7470" name="Replace Forward-facing Type 61 Light Shiboru Cannon with Light Anti-tank Gun" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6ba1-8013-aa4a-5bd3" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="c4f7-2fbe-6848-f0b8" name="Light AT Gun" hidden="false" targetId="058c-b9a6-1c7c-07ad" type="profile"/>
+            <infoLink id="a8a4-4b33-ee36-4102" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="d11e-83ab-a29c-efcb" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
+            <infoLink id="75a1-741a-f50e-e984" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
+            <infoLink id="6883-0fc6-3a4e-79ac" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="-60"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="edaa-3c77-9c5d-4e5b" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4900-1c41-38ac-c3a2" type="max"/>
@@ -3750,7 +3772,7 @@
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
             <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">1 (or 2 if equipped with any Shiboru Cannon – see Konflikt ’47 rulebook, page 83 for Crush)</characteristic>
-            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Ghost Engine. After executing an Advance, Run, or Fire Order an Onryō may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the Onryō is destroyed. If the Morale Check is passed, the Onryō may set up again anywhere on the table that is at least 12” from any enemy unit, and at least 6” from any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. An Onryō may use this enhancement whilst locked in Close Quarters.</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Ghost Engine. After executing an Advance, Run, or Fire Order an Onryō may exhaust one of its Rift Dice to remove itself from the battlefield (retaining its Order Die, Rift Dice, and any Pin Markers). If it does so it must make a Morale Check. If the Morale Check is failed, the Onryō is destroyed. If the Morale Check is passed, the Onryō may set up again anywhere on the table that is at least 12" from any enemy unit, and more than 6" from any Objective (including Intelligence Markers, enemy Bases etc.). Note that when set up again, this can trigger enemy units on Ambush. An Onryō may use this enhancement whilst locked in Close Quarters.</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">The Onryō may make use of the Ghost Engine Active Rift Enhancement before executing an Advance, Run, or Fire Order.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">May not be issued Advance or Run orders.</characteristic>
             <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>

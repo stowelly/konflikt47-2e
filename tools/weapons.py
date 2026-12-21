@@ -30,6 +30,7 @@ ALIASES = [
     (r'Maschinen Schwere', ['Maschinen Schwere']),
     (r'Schwerefeld Projektor', ['Schwerefeld Projektor']),
     (r'(?:Light )?Schienenkanone', ['Schienenkanone']),
+    (r'Zvukovoy Avtomat \(Vehicle\)', ['Zvukovoy Avtomat (Vehicle)']),
     (r'Zvukovoy Avtomat', ['Zvukovoy Avtomat']),
     (r'Zvukovoy Proeyektor', ['Zvukovoy Proeyektor']),
     (r'Type 10 Shiboru Rifles?', ['Type 10 Shiboru Rifle']),
@@ -52,7 +53,7 @@ ALIASES = [
     (r'Bazookas?', ['Bazooka']),
     (r'PIATs?', ['PIAT (Projector, Infantry, Anti-Tank)']),
     (r'Panzerfausts?|ATRDs?|RPG-1s?|PRIAMs?', ['Panzerfaust / RPG-1 / ATRD / PRIAM']),
-    (r'Vehicle Flamethrower', ['Flamethrower (Vehicle)']),
+    (r'Vehicle Flamethrower|Flamethrower \(Vehicle\)', ['Flamethrower (Vehicle)']),
     (r'(?:Infantry )?Flamethrowers?', ['Flamethrower (Infantry)']),
     (r'Heavy Machine Guns?|HMGs?', ['Heavy Machine Gun (HMG)']),
     (r'Medium Machine Guns?|MMGs?', ['Medium Machine Gun (MMG)']),
@@ -65,10 +66,13 @@ ALIASES = [
     (r'Rifles?', ['Rifle']),
 ]
 CQ = 'Close Quarters only'
-# name -> profile, for weapons printed in the army lists (November 2026); Pen is the Close Quarters bonus.
+# name -> profile, for weapons printed in the army lists (December 2026); Pen is the Close Quarters bonus.
 EXTRA = {
     'Medium Radium Cannon': {'Range': '30"', 'Shots': '1', 'Pen': '+5',
                              'Special Rules': 'Team, Fixed, Anti-tank Gun, HE (1"), Rift Weapon; Corrosive D3'},
+    # DM-40 Molot option (December 2026): the vehicle-mounted version has a range of 12" rather than 6"
+    'Zvukovoy Avtomat (Vehicle)': {'Range': '12"', 'Shots': '3', 'Pen': '+1',
+                                   'Special Rules': 'Assault, Rift Weapon; Shockwave'},
     'Energy Projections': {'Range': '6"', 'Shots': '3', 'Pen': '+3', 'Special Rules': 'Assault, Rift Weapon'},
     'Combat Blade': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+1', 'Special Rules': CQ},
     'Teeth and Claws': {'Range': 'Close Quarters', 'Shots': '–', 'Pen': '+2', 'Special Rules': CQ},
@@ -104,5 +108,6 @@ def match(text):
 
 def option_weapons(text):
     """Weapons an option adds: the part after 'with'/'Add', or after 'take', not the weapon being replaced."""
+    text = re.split(r'\s[–—]\s', text or '')[0]  # leave out a note after a dash ('… – A Vehicle-mounted X has …')
     m = re.search(r'\b(?:with|Add|take|takes|gain)\b(.*)', text, re.I)
     return match(m.group(1)) if m else []

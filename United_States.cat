@@ -26,7 +26,7 @@
         <profile id="0dd9-532c-fa49-cc40" name="Rift Unit" hidden="false" typeId="5307-7b1b-64b7-e299" typeName="Rift Unit">
           <characteristics>
             <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
-            <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">2 (including Rift Mastery)</characteristic>
+            <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">2 (including Heavy Tesla Rifle and Rift Mastery; see the Konflikt ’47 rulebook, page 84, for Tesla Arc)</characteristic>
             <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Tesla Gauntlet. In Close Quarters combat, before any dice are rolled, Samuels can use his Tesla Gauntlet to gain a +D6 Pen modifier to any damage rolls he makes. He also gains the Tank Hunters special rule. If the result of the first round of Close Quarters is a draw, Samuels retains these benefits for the second round of fighting. If Samuels uses the Tesla Gauntlet enhancement exhaust one of his Rift Dice after that Close Quarters sequence is resolved (i.e., before another Order Die is drawn after two rounds of Close Quarters, if Samuels finds himself locked in combat).</characteristic>
             <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Gain Deadly (2) special rule.</characteristic>
             <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast special rule.</characteristic>
@@ -197,6 +197,124 @@
       </selectionEntries>
       <costs>
         <cost name="pts" typeId="04d6-9444-c218-8681" value="68"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="e0f1-ca12-c4d7-9125" name="Captain Leo Bianchi, Special Service Force (SSF)" hidden="false" collective="false" import="true" type="unit" publicationId="0e23-6873-b2f3-b34d">
+      <profiles>
+        <profile id="d494-1821-280f-d4a6" name="Captain Leo Bianchi, Special Service Force (SSF)" hidden="false" typeId="8ecf-8a8f-f881-aeb3" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Hero (Veteran)</characteristic>
+            <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f">1 Hero</characteristic>
+            <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c">32mm</characteristic>
+            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">Heavy Tesla Rifle / Paragon Close Combat Weapon (confers Deadly (2) and +1 Pen at Close Quarters)</characteristic>
+            <characteristic name="Movement" typeId="f791-84c4-be1d-df26">Whilst Fast: 8" 16"; Otherwise: 6" 12"</characteristic>
+            <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">6+</characteristic>
+            <characteristic name="Morale Value" typeId="86f0-2499-f029-612d">10</characteristic>
+            <characteristic name="Transport" typeId="6557-c4b8-d8bf-1d7d"></characteristic>
+            <characteristic name="Tow" typeId="27d4-8b9e-09b4-97ac"></characteristic>
+          </characteristics>
+        </profile>
+        <profile id="9278-0eb2-0ab5-cd67" name="Captain Leo Bianchi, Special Service Force (SSF)" hidden="false" typeId="c990-fb9e-f68d-7510" typeName="Hero Statistics">
+          <characteristics>
+            <characteristic name="Guts" typeId="f025-0039-363a-37ba">2</characteristic>
+            <characteristic name="Rift Mastery" typeId="c4f3-73fa-39b7-0312"></characteristic>
+            <characteristic name="Luck" typeId="6b5e-3e3d-d3cb-6195">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile id="0d3b-53fd-e71a-df4f" name="Rift Unit" hidden="false" typeId="5307-7b1b-64b7-e299" typeName="Rift Unit">
+          <characteristics>
+            <characteristic name="Condition" typeId="fb1c-f6cb-4a34-e1bf"></characteristic>
+            <characteristic name="Rift Dice" typeId="92ce-0c81-5844-4ab9">2 (including Heavy Tesla Rifle; see Konflikt ’47 rulebook, page 84 for Tesla Arc)</characteristic>
+            <characteristic name="Active Rift Enhancement" typeId="1875-9bde-a889-e676">Timed Strike. When issued a Fire or Advance Order, Leo Bianchi may make use of this Enhancement. Any enemy units targeted by shooting attacks from Leo Bianchi’s unit during this Order may not react in any way. After the shooting attack has been fully resolved, any targeted units go Down (retrieve an Order Die from the Dice Bag if they do not already have one). If this Enhancement is used, exhaust one of Leo Bianchi’s Rift Dice after he has executed his Order.</characteristic>
+            <characteristic name="Surging Bonus" typeId="4cc1-ff1b-c1f7-1d8c">Enemy units within 12" of Leo Bianchi’s unit suffer –1 to their Morale Value.</characteristic>
+            <characteristic name="Exhausted Penalty" typeId="f6be-b3fb-25da-b694">Lose Fast special rule.</characteristic>
+            <characteristic name="Notes" typeId="4104-1780-eab6-2afe"></characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="1cdc-c6f3-0ea6-be36" name="Fanatics" hidden="false" targetId="e2a3-03b1-27ef-ed1e" type="rule"/>
+        <infoLink id="8e6d-99c9-de6b-1ab4" name="Fast" hidden="false" targetId="e79a-f07f-76ec-ffa7" type="rule"/>
+        <infoLink id="bc65-121e-49f6-50c6" name="Heavy" hidden="false" targetId="3bcc-f536-c1ed-c40c" type="rule"/>
+        <infoLink id="3abe-fbfb-700f-aeef" name="Horror" hidden="false" targetId="eef8-541f-a01b-7183" type="rule"/>
+        <infoLink id="1cc0-4187-9352-7711" name="Infiltrator" hidden="false" targetId="8109-14cc-58e7-d4c4" type="rule"/>
+        <infoLink id="f4c9-e494-0424-7f10" name="Tank Hunters" hidden="false" targetId="8d2c-3a4d-6162-f126" type="rule"/>
+        <infoLink id="c495-686c-2420-7ecf" name="Heavy Tesla Rifle (Charge mode)" hidden="false" targetId="1c1a-2b62-fb89-94e9" type="profile"/>
+        <infoLink id="4446-68dd-43b4-3d37" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" targetId="ae80-9d06-5945-c96e" type="profile"/>
+        <infoLink id="485c-6fab-568e-4fe2" name="Mode" hidden="false" targetId="e93a-f15a-044e-8cfc" type="rule"/>
+        <infoLink id="f6ec-ea11-0cf8-b345" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+        <infoLink id="2673-8f36-bc37-4262" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+        <infoLink id="22f8-6e86-b9df-43e0" name="Tesla Arc" hidden="false" targetId="fba7-4921-e3c4-9147" type="rule"/>
+        <infoLink id="4095-52e1-12db-a0f0" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="b276-c005-ce01-5754" name="Hero" hidden="false" targetId="cdcb-ad08-1637-e26e" primary="true"/>
+        <categoryLink id="e20c-645b-f399-fc8a" name="Hero (any)" hidden="false" targetId="612d-61d3-acea-4edf" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="39a5-ceda-e2b9-b493" name="1 Hero" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="49b5-24eb-8e05-e2e2" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3079-f6e3-019f-2178" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="00a4-37f1-7357-edec" name="May be accompanied by Paragons armed with Heavy Tesla Rifles" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="58a9-4cd1-790a-f279" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="c92d-b0d3-c911-c50a" name="Heavy Tesla Rifle (Charge mode)" hidden="false" targetId="1c1a-2b62-fb89-94e9" type="profile"/>
+            <infoLink id="2e11-6290-8c36-2a57" name="Heavy Tesla Rifle (Pulse mode)" hidden="false" targetId="ae80-9d06-5945-c96e" type="profile"/>
+            <infoLink id="2d77-5f0b-11c9-b423" name="Mode" hidden="false" targetId="e93a-f15a-044e-8cfc" type="rule"/>
+            <infoLink id="e743-2543-90d6-cb98" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="c335-53e3-2e83-9d2f" name="Rift Weapon" hidden="false" targetId="0e99-cac0-5349-fef1" type="rule"/>
+            <infoLink id="2f18-470e-f20c-fa8f" name="Tesla Arc" hidden="false" targetId="fba7-4921-e3c4-9147" type="rule"/>
+            <infoLink id="f7bb-6e27-c077-e220" name="Assault" hidden="false" targetId="298b-7b6d-5875-5aaf" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="36"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8dd4-be65-d357-8245" name="Replace Heavy Tesla Rifle with Infantry Flamethrower" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ab79-c76c-b7b7-d46f" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="7870-3d76-ae9a-d2dd" name="Flamethrower (Infantry)" hidden="false" targetId="1446-10d7-70f6-61a2" type="profile"/>
+            <infoLink id="98e5-7eef-0a9e-03c5" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
+            <infoLink id="4a84-4f2d-792e-3866" name="Flamethrower" hidden="false" targetId="83a1-4a21-e20e-a086" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="20"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="122e-9874-5d18-2d74" name="Accompanying Paragons may take a Paragon Close Combat Weapon – Confers Deadly (2) and +1 Pen at Close Quarters" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f28d-386a-062b-ba8e" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="4"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3f14-c3d3-361d-ffe9" name="ATRDs (whole unit)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aa8d-c4eb-7b95-ab8d" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="6060-0b19-37a6-d05b" name="Panzerfaust / RPG-1 / ATRD / PRIAM" hidden="false" targetId="e57e-d47f-95ff-7059" type="profile"/>
+            <infoLink id="31f4-5552-1318-65e0" name="Anti-tank Launchers" hidden="false" targetId="2e2c-1172-6abf-b5f6" type="rule"/>
+            <infoLink id="1786-82fa-9356-48a6" name="Shaped Charge" hidden="false" targetId="e21c-5de3-c552-17c8" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="5"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="pts" typeId="04d6-9444-c218-8681" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="1ed6-1e8f-83d4-fd74" name="Company Commander – Officer" hidden="false" collective="false" import="true" type="unit" publicationId="0e23-6873-b2f3-b34d">
@@ -4521,7 +4639,7 @@
             <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Medium Walker (2 Legs)</characteristic>
             <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f"></characteristic>
             <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c"></characteristic>
-            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">1x Hull-mounted Medium Anti-tank Gun / 1x Hull-mounted MMG / 1x Pintle-mounted HMG / Left and Right Arms</characteristic>
+            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">1x Hull-mounted Medium Anti-tank Gun / 1x HMG covering the Front and Right Arcs / 1x Forward-facing, Hull-mounted MMG / Left and Right Arms</characteristic>
             <characteristic name="Movement" typeId="f791-84c4-be1d-df26">Up to 12" 12"–24"</characteristic>
             <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">9+</characteristic>
             <characteristic name="Morale Value" typeId="86f0-2499-f029-612d">Reg 9 / Vet 10</characteristic>
@@ -4544,8 +4662,8 @@
       <infoLinks>
         <infoLink id="c17b-b1ae-9200-490b" name="Two-legged" hidden="false" targetId="6065-ebfa-523f-e3cb" type="rule"/>
         <infoLink id="bd50-ec9c-0dfa-6706" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
-        <infoLink id="637f-fa0f-951c-e137" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
         <infoLink id="48e9-9fee-0dcb-e888" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+        <infoLink id="637f-fa0f-951c-e137" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
         <infoLink id="508f-a77b-b182-0a10" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
         <infoLink id="bb9f-8a8c-780d-5800" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
         <infoLink id="6c38-e8ef-81fd-01c2" name="Anti-Tank Gun" hidden="false" targetId="3813-2992-3be5-9d35" type="rule"/>
@@ -4577,12 +4695,12 @@
           <selectionEntries>
             <selectionEntry id="e598-2ee8-b66b-afd8" name="Regular" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="265"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="260"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="17bc-82fd-16b8-f241" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="318"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="312"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -4671,7 +4789,7 @@
             <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Medium Walker (2 Legs)</characteristic>
             <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f"></characteristic>
             <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c"></characteristic>
-            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">1x Hull-mounted Medium Anti-tank Gun / 1x Hull-mounted MMG / 1x Pintle-Mounted HMG / Forward-facing Medium Rocket System (The Medium Rocket System is mounted across both Arms; / a Bruin II may not make Close Quarters attacks with its Arms)</characteristic>
+            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">1x Hull-mounted Medium Anti-tank Gun / 1x HMG covering the Front and Right Arcs / 1x Forward-facing, Hull-mounted MMG / Forward-facing Medium Rocket System (The Medium Rocket System is mounted across both Arms; / a Bruin II may not make Close Quarters attacks with its Arms)</characteristic>
             <characteristic name="Movement" typeId="f791-84c4-be1d-df26">Up to 12" 12"–24"</characteristic>
             <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">9+</characteristic>
             <characteristic name="Morale Value" typeId="86f0-2499-f029-612d">Reg 9 / Vet 10</characteristic>
@@ -4691,8 +4809,8 @@
       <infoLinks>
         <infoLink id="87bd-3799-9d59-c3ef" name="Two-legged" hidden="false" targetId="6065-ebfa-523f-e3cb" type="rule"/>
         <infoLink id="c0f2-4ef3-8e26-e7c8" name="Medium AT Gun" hidden="false" targetId="1d6f-87fb-9724-f603" type="profile"/>
-        <infoLink id="79f1-575b-5724-0c16" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
         <infoLink id="235b-bd59-16e7-e11d" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+        <infoLink id="79f1-575b-5724-0c16" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
         <infoLink id="c10d-34b1-a8de-3bdb" name="Medium Rocket System" hidden="false" targetId="c017-c700-2e0f-f2fe" type="profile"/>
         <infoLink id="df53-ab9e-24ef-ee34" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
         <infoLink id="04bf-5f78-739e-da2b" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
@@ -4725,12 +4843,12 @@
           <selectionEntries>
             <selectionEntry id="efe4-0375-f050-6776" name="Regular" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="305"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="300"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3d45-8a10-e93d-a012" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="366"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="360"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -4812,7 +4930,7 @@
             <characteristic name="Unit Type" typeId="bb8a-4727-8a56-0ce7">Medium Walker (2 Legs)</characteristic>
             <characteristic name="Composition" typeId="ca08-7b6b-5357-c32f"></characteristic>
             <characteristic name="Base Size" typeId="ffd2-f2ca-f47a-6e1c"></characteristic>
-            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">Left and Right Arms each mounting a Light Automatic Cannon and Twin / HMGs (Arm-mounted HMGs do not halve their Shots value for being mounted / on a Vehicle; a Kodiak II may not make Close Quarters attacks with its Arms)</characteristic>
+            <characteristic name="Standard Weapons" typeId="c497-588f-fa7e-a997">Left and Right Arms each mounting a Light Automatic Cannon and Twin / HMGs (Arm-mounted HMGs do not halve their Shots value for being mounted / on a Vehicle; a Kodiak II may not make Close Quarters attacks with its Arms) / 1x HMG covering the Front and Right Arcs / 1x Forward-facing, Hull-mounted MMG</characteristic>
             <characteristic name="Movement" typeId="f791-84c4-be1d-df26">Up to 12" 12"–24"</characteristic>
             <characteristic name="Damage Value" typeId="7cd2-ec54-e92c-8c55">9+</characteristic>
             <characteristic name="Morale Value" typeId="86f0-2499-f029-612d">Reg 9 / Vet 10</characteristic>
@@ -4822,10 +4940,10 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink id="4bbe-ee43-6d2a-f45f" name="Reinforced Front Armour" hidden="false" targetId="7e19-4a59-4f30-6e22" type="rule"/>
         <infoLink id="7b40-d6f4-cc77-1396" name="Two-legged" hidden="false" targetId="6065-ebfa-523f-e3cb" type="rule"/>
         <infoLink id="ff6c-a4c0-efcd-30c6" name="Light Automatic Cannon" hidden="false" targetId="718c-53f9-ee62-86b7" type="profile"/>
         <infoLink id="3e90-054f-e4e3-d9c9" name="Heavy Machine Gun (HMG)" hidden="false" targetId="b90b-44e5-6eca-bd06" type="profile"/>
+        <infoLink id="a3fa-b0ab-b42a-9ac6" name="Medium Machine Gun (MMG)" hidden="false" targetId="eadf-b84b-de17-72bc" type="profile"/>
         <infoLink id="5ca9-ba7c-ff68-07a3" name="Team" hidden="false" targetId="6acf-3b99-19a3-b6b8" type="rule"/>
         <infoLink id="ec8c-8f46-2838-985b" name="Fixed" hidden="false" targetId="fc21-c2c0-a95d-ce9d" type="rule"/>
         <infoLink id="6cfe-f101-ad46-eafc" name="HE" hidden="false" targetId="86d5-2195-8fe6-8b22" type="rule"/>
@@ -4835,6 +4953,14 @@
         <categoryLink id="4f01-37fa-17fd-4f4e" name="Armoured Walker or Vehicle" hidden="false" targetId="86b1-c039-e601-991b" primary="false"/>
       </categoryLinks>
       <selectionEntries>
+        <selectionEntry id="8be4-92a5-9d93-edc8" name="Remove the Hull-mounted MMG and gain the Reinforced Front Armour special rule" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13b8-e8e6-2f08-ba46" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="04d6-9444-c218-8681" value="25"/>
+          </costs>
+        </selectionEntry>
         <selectionEntry id="06b2-6981-f278-02b0" name="Platoon Command Vehicle (gains the Command Vehicle special rule)" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6d0-f657-6846-5d6a" type="max"/>
@@ -4856,12 +4982,12 @@
           <selectionEntries>
             <selectionEntry id="4c20-530c-4ebc-9ba5" name="Regular" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="370"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="365"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="5aba-8eff-85ec-dac3" name="Veteran" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="04d6-9444-c218-8681" value="444"/>
+                <cost name="pts" typeId="04d6-9444-c218-8681" value="438"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
