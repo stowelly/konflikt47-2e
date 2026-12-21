@@ -21,9 +21,9 @@ The rulebook's errata from the FAQ & Errata are applied to the rule text by `too
 Hyper Velocity, Shaped Charge, Deadly (X), Tough Fighters, Flight and Jump. The FAQ's other answers are clarifications,
 not rule changes, and aren't in the data.
 
-**This repository holds Warlord Games' rules text and must stay private.** The rulebook and army lists are free to
-download, but they're still Warlord's copyright, and the army lists are licensed for personal use only, so the text
-can't be republished. `./build.sh --public` builds a copy without the text.
+The data includes the rules text from Warlord Games' free rulebook and army lists, which remain © Warlord Games.
+This is an unofficial fan project, not endorsed by Warlord Games. `./build.sh --public` builds a copy without the
+text (names, stats, points, options and page references only).
 
 Game system: `Konflikt_47_2e.gst`. The data files sit at the top level of the repo, following the BSData template. Built from scratch, not from the first-edition BSData files.
 
@@ -72,7 +72,7 @@ Needs `pdftotext` (poppler), Python 3 and PyMuPDF (`pip install pymupdf`). Put t
 Reference PDF and the free rulebook PDF (saved as `Konflikt_47_Core_Rulebook_2025.pdf`) in `source/`, then:
 
 ```bash
-./build.sh            # full text, for this private repo
+./build.sh            # full text, as committed here
 ./build.sh --public   # without Warlord's text
 ```
 
